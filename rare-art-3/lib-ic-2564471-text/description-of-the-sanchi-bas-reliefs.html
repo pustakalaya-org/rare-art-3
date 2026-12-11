@@ -1,0 +1,743 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-2564471-text/description-of-the-sanchi-bas-reliefs.html">
+<link rel="prev" href="sanchi-topes.html">
+<link rel="next" href="inscriptions.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. DESCRIPTION OF THE SANCHI BAS-RELIEFS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-description-of-the-sanchi-bas-reliefs" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. DESCRIPTION OF THE SANCHI BAS-RELIEFS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhilsa Topes or Buddhist Monuments of Central India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhilsa-topes.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHILSA TOPES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-sakya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LIFE OF SAKYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith-of-sakya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FAITH OF SAKYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-synod.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FIRST SYNOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHRONOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-synod.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND SYNOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-schisms.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BUDDHIST SCHISMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-of-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PROGRESS OF BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reign-of-asoka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. REIGN OF ASOKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-synod.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THIRD SYNOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rise-and-fall-of-the-indo-scythians.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. RISE AND FALL OF THE INDO-SCYTHIANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gupta-dynasty.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE GUPTA DYNASTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="decline-and-fall-of-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. DECLINE AND FALL OF BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="building-and-dedication-of-topes.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BUILDING AND DEDICATION OF TOPES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanchi-topes.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SANCHI TOPES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. DESCRIPTION OF THE SANCHI BAS-RELIEFS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="description-of-the-sanchi-bas-reliefs.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. DESCRIPTION OF THE SANCHI BAS-RELIEFS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-description-of-the-sanchi-bas-reliefs" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 DESCRIPTION OF THE SANCHI BAS-RELIEFS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="inscriptions.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. INSCRIPTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-of-the-sanchi-tope-no-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OPENING OF THE SANCHI TOPE, NO. 1
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-2-tope-sanchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. NO. 2 TOPE.—SANCHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inscriptions-no-2-tope-sanchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. INSCRIPTIONS.—NO. 2 TOPE.—SANCHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-of-no-2-tope-sanchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. OPENING OF NO. 2 TOPE. —SANCHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-3-tope-sanchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. NO. 3 TOPE.—SANCHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sonari-topes.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SONARI TOPES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-2-tope-sonari.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. NO. 2 TOPE.—SONARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="topes-of-satdhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TOPES OF SATDHARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="topes-at-bhojpur.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TOPES AT BHOJPUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="andher-topes.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ANDHER TOPES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbols-of-buddha-dharma-and-sangha.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. SYMBOLS OF BUDDHA, DHARMA, AND SANGHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-description-of-the-sanchi-bas-reliefs" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 DESCRIPTION OF THE SANCHI BAS-RELIEFS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-description-of-the-sanchi-bas-reliefs">Chapter 15: DESCRIPTION OF THE SANCHI BAS-RELIEFS<a class="headerlink" href="#chapter-15-description-of-the-sanchi-bas-reliefs" title="Permanent link">&para;</a></h1>
+<h2 id="151-description-of-the-sanchi-bas-reliefs">15.1 DESCRIPTION OF THE SANCHI BAS-RELIEFS<a class="headerlink" href="#151-description-of-the-sanchi-bas-reliefs" title="Permanent link">&para;</a></h2>
+<p>faces of the architraves, and upon the front and inner faces of the gateway pillars. The outer faces of the pillars are ornamented with flowers, garlands, and other devices, which need not be detailed. I will begin with the pillar of the eastern gate, and follow in my description the course of the sun round by the south, and west towards the north. The bas-reliefs on the pillars are divided into compartments, which I have numbered from top to bottom. The lowest compartments of the inner faces of all the pillars are occupied by large figures of porters or doorkeepers, some with spears, some with chaoris, &amp;c.*</p>
+<p>EASTERN GATEWAY.</p>
+<p>Ruowt Prutan—Faroxt Face. I. Palace Scene.—Audience Hall—Upper apartment of palace. Two royal personages seated with several attendants.<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">1</a></sup> II. Palace Scene.— Women dancing before the hing.</p>
+<p>Raja seated on a morha, or throne, in the palacehall, holding the vajra, or thunderbolt, in his right hand, and in his left a gourd. Two attendants behind him hold the chatta and chaori, both being insignia of royalty. On his right is seated either the heir-apparent or the prime minister, attended by two chaori and chatta bearers. On the king’s left are two Nachnis, or dancing women, who are dancing to the sound of two sérangis (or lutes) and two drums. TIL. IV. and V. are the same repeated.</p>
+<p>The whole of this front of the pillar represents a six-storied palace. ach story is supported on a front of four octagonal pillars, with bell-shaped capitals surmounted by recumbent winged horses.</p>
+<p>Rroat Pinnan—Inner Face, I. Adoration of tree—Royal figures paying their adorations to a tree. II. Dream of Maya.—Maya, the mother of Buddha, represented asleep, and the Chidanta elephant touching her feet with his trunk. Below her the Prince Siddhartha is passing through the city gate of Kapila in a chariot drawn by two horses. He is preceded by musicians, and attended by elephant riders and horsemen. The rear of the procession is inside the city. In front are three figures with joined hands adoring a holy Bo-tree enclosed in a square Buddhist railing.</p>
+<p>This second compartment is one of the most interesting bas-reliefs at Sanchi. The upper portion represents the dream of Maya the Queen of Suddhodana, Raja of Kapila. She dreamed that she was touched by a Chédanta elephant, which the wise men interpreted as a divine conception. It thus’ represents the incarnation of the last mortal Buddha, Sikya Sinha.</p>
+<p>The lower portion represents the last act in the life of the Prince Siddhartha, before he took the vows of asceticism. It is in fact the last of the “four predictive signs.”* On emerging from the city in his chariot, S4kya saw. some healthy, well-clad persons wearing the peculiar robe of those dedicated to religion. These are the three ascetics paying their adoration to the Bo-tree.</p>
+<p>EASTERN GATE.</p>
+<p>Lert Prooan—Faost Face. I. Adoration of Symbol of Dharma.—Temple containing the symbol or monogram of Dharma on an altar; over which some fabulous Ainnaras are waving garland? and making offerings. On each side of the temple are two royal or lay<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">2</a></sup></p>
+<p>personages with hands joined in adoration (see</p>
+<p>Plate XXXII. for symbols of Dharma). II. Boat Scene.—Sékya’s Nirvéna.—A_ boat is represented on the ocean; containing three persons;</p>
+<p>one rower, one steersman, and one passenger, all of whom are clad in the costume of the</p>
+<p>_ higher ranks of Buddhist ascetics. In the right and left upper corners there are trees; and seattered about in the waters there are lotus flowers, alligators, ducks, and shells. On the shore below are represented four figures also in a religious garb; one with dishevelled hair and uplifted arms; and the others, who wear caps, with hands clasped together in attitudes of devotion. In the right hand corner below is a tree with an altar.*</p>
+<p>This scene I have already described in my account of Sikya’s death. The passenger is, I think, Sikya Muni, who is represented, after the attainment of Niredna, or freedom from transmigration, as being wafted over the waters which are said to surround this transitory world. The figures on the shore are a Bhikshu of the lower grade, bewailing the departure of Sakya with dishevelled hair and uplifted arms, which, from the accounts given in the Pali_<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">3</a></sup> annals, would seem to have been the customary manner of expressing grief at that period. The other figures are Bhikshus who had attained the higher grade of Arahat, and who comforted themselves with the reflection that “ all transitory things are perishable.” The difference of rank is known by the bare head of the mourner, and the capped heads of the others; a distinction which still prevails in Tibet, where the lower grades Ge-thsul and Chhos-pa invariably go bare-headed, whilst all the Lamas (or higher grades), including the Grand Lima himself, have their heads covered. Ill. Prince in chariot leaving Kapila.—Gate and walls of city. Chariot with three persons leaving</p>
+<p>-the city, followed by elephant riders and horsemen, who are represented inside the city. Beyond the walls there are an altar and two royal or lay personages standing before it with hands joined in adoration. The three figures im the chariot are the king, the driver, and the chaort holder.</p>
+<p>This scene probably represents another of the “ four predictive signs;” and the figures at the altar may be intended either for the sick or aged persons, whom Sakya met before he became an ascetic.</p>
+<p>EASTERN GATE.</p>
+<p>Lert Pintnan—Inner Face. I. Kitchen Scene.—To the right is the city gate, and a man carrying a banghy, or small load, suspended by ropes from both ends of a pole. Beyond him are two women, naked to the waist;</p>
+<p>one stooping to fill her water jar from a tank or stream, and the other with a water jar under her left arm. On their right is a male personage, also naked to the waist, his loins and thighs covered in the folds of a dhoti, standing with hands joined in adoration before an altar. On the left of the compartment there is a very lively kitchen scene. A woman, naked to the waist, is huskmg corn in a large wooden mortar, with a two-handed pestle. A second woman is seated winnowing the corn from the chaff in a flat shovel-shaped basket. A third woman is standing at a four-legged table rolling out chapattis, or unleayened cakes; and a fourth woman is seated grinding spices or condiments on the ail, or “flat stone,” with a déat or round muller.</p>
+<p>Behind her, seated on the ground, is the Raja, or master of the household; and in the background are two houses with dome-shaped roofs.</p>
+<p>The lower portion of the compartment is filled with goats, sheep, and oxen.*</p>
+<p>This scene is one of the most curious and interesting of all the Sanchi bas-reliefs. Women only are employed in all the domestic occupations: in drawing water, in husking and winnowing the corn, and in<sup id="fnref:p244-1"><a class="footnote-ref" href="#fn:p244-1">4</a></sup> the cooking of food. The last fact is noticed by Quintus Curtius, who, speaking of the Indian king; says: “ Women prepare his food.”* The mortar and two-handed pestle are the same as those in use at the present day in India. The mortar (okdli) is exactly the same as the Greek ‘yan, and the Roman pila; and the pestle (musar) is the same as the Greek xéravoy, and the Roman pilum. The primitive method of winnowing represented in the above scene is still used in India; and it recalls one of the blessings of the prophet promised to the children of Israel:+ “The oxen likewise, and the young asses that ear the ground, shall eat clean provender which hath been winnowed with the shovel and with the fan.” Bishop Lowth reads, “ winnowed with the van and the sieve.” But shovel is the nearest descriptive word in English for the present winnowing-basket, which does not seem to differ, even in the slightest, from the ancient one represented in the bas-relief, LI. Worship of the Supreme Buddha as Flame.—</p>
+<p>Temple with altar inside, and a small yessel filled with fire, behind which a five-headed néga, or snake, forms a canopy. Flames issue from two windows in the roof of the temple.t To the left,<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">5</a></sup><sup id="fnref:p245-2"><a class="footnote-ref" href="#fn:p245-2">6</a></sup></p>
+<p>three figures in the dress of arhatas, with caps on their heads; their right hands raised, and gourds or water-vessels in their left hands. To the right, five figures, in the same religious costume, with both hands joined in adoration. In the lower corner, to the right, a small hut roofed with leaves; before or in which a very holy arhata is seated on a mat, with only the sangliiti, or kilt, about his loms.* His uttarasanghéti, or cape, is hanging up inside the house.</p>
+<p>Apparently he is in deep abstraction, for a cord is passed round his waist and knees as if to keep him from losing his position. In front stands another arhata, with hands joined in supplication to the holy ascetic. Behind the last ascetic there is a fire-vessel, and some instruments, apparently a spoon, a ladle, and a pair of pincers.</p>
+<p>In the foreground is a sheet of water filled with lotus flowers, wild ducks, and shells. One ascetic is bathing, a second is filling his water-vessel, and two others are coming down to the water with jars. The intermediate space is occupied by an elephant and several buffaloes,</p>
+<p>At first sight this scene has every appearance of genuine fire-worship. But is Buddhism has nothing in common either with sun-worship or fire-worship, — some other explanation must be sought for the scene of this bas-relief. According to the modern Budose Plate XV., fig. 1, of this work, for an ascetic and his dhists of Nepal, Varrocuana, or “ Light,” is supposed to oceupy the centre of every chaitya dedicated to Adi Buddha. Amongst the numerous titles of Buddha contained in the Tibetan works, are “ the universally radiant sun,” and “ the chief lamps of all the regions of space.”* A common name also for Buddha was Chaklu, or “the eye.” In all these titles, “light” is considered as a mere attribute of the all-seeing Buddha. “ Adi-Buddha was never seen,” said Mr. Hodgson’s old Bauddha friend: “ he is light.”+ Now, as light could not be represented, the sculptor was obliged to seek some form which should be typical of it. In the present instance he has selected flame, and in another instance, as we shall see in the next bas-relief, he has taken a pair of eyes. Both are sources of light, and therefore types of the All-seeing. The Sambhu Purdna, indeed, distinctly states that Buddha was manifested in the shape of flame{ (jyoti-rupya, or “ flame-formed”). From these statements it is clear that the fire itself was not worshipped by the Buddhists, but was looked upon simply as the visible type of the All-seeing. This explanation is fully confirmed by the occurrence of other symbols in temples of the same description, both at Sanchi and at Gya, and by the total absence of image-worship. Indeed at this time the Buddhists would appear to have repudiated image-worship, and<sup id="fnref:p247-1"><a class="footnote-ref" href="#fn:p247-1">7</a></sup><sup id="fnref:p247-2"><a class="footnote-ref" href="#fn:p247-2">8</a></sup> to have paid all their adoration to symbols of Buddha and of Dharma, and to Topes and trees which had been dedicated to Buddha. III. Tope dedicated to the Supreme Buddha. Ascetic</p>
+<p>Life in the Woods.—A Tope marked with horizontal layers of masonry, and decorated with a pair of eyes, one placed above the other. The</p>
+<p>Tope is surrounded by a square Buddhist railing.* Background of various trees, amongst which the plantain is easily distinguishable. To see the left, a hermit naked to the waist is bringing in a pile of faggots on his shoulder; a second is carrying a banghy, or pole, with baskets slung at the ends by ropes. A third is seated on a mat, and is apparently feeding a fire kept in a small vessel, A fourth is seated in the same way, and is fanning a fire in a similar vessel. &lt;A fifth is fanning an empty-looking vessel, but which may be supposed to contain some hot embers that could be fanned into flame. To the right, two other ascetics are engaged in splitting a log of wood with large felling axes.</p>
+<p>It appears to me that this scene is intended to represent the fewness of the wants of ascetic life. Each hermit is employed in looking after his own wants, which would seem to be limited to the collection of a small quantity of firewood. At first sight I thought that this scene represented the building of a wooden<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">9</a></sup> Tope ; but the Tope is finished, and the whole of the figures are ascetics. It is possible that they may be preparing small huts for their own residence similar to that shown in the last bas-relief. The neighbourhood of the Tope makes this supposition highly probable, as it was the usual custom of the Buddhist hermits to congregate around their Topes. The chaitya in this scene is evidently dedicated to the Supreme Buddha, as I have explained in my account of the last bas-relief.</p>
+<p>EASTERN GATE.</p>
+<p>Ancnitnaves—F ont. I. Worship of Topes.— Upper.— Numerous figures paying their adoration to Topes. Il. Procession of Buddha's Feet.—Middle.—To the left a city gate into which a procession is entering. In the centre a sacred tree, and to the right a chariot behind which are the holy impressions of Buddha’s feet. III. Worship of Tree —Lower.— Procession advaneing to the worship of a tree in a small Temple.</p>
+<p>Ancurrnaves—Rean. I. Worship of Trees.— Upper.— Numerous figures paying their adoration to trees. Il. Worship of Trees by Animals. — Middle. —</p>
+<p>Various animals, such as Rams, Buffaloes, Lions,</p>
+<p>Vultures, and others not identified, together with the Naga Raja, or King of the Snakes, are all paying their adoration to a tree. III. Worship of Tope by Elephants. — Lower. —</p>
+<p>Several Elephants are perambulating &amp; Tope with garlands.</p>
+<p>This scene, 1 think, represents 4 tradition preserved by F'a Hian relative to the Tope at Lan-Mo, or Ramagrima.* “In this sterile and solitary place. there are no men to sweep and to water; but you may there see continually herds of elephants which take water in their trunks to water the round, and which, collecting all sorts of flowers and perfumes, perform the service of the tower. There were Tao- \:8E (Rationalists) from various countries who had come to perform their devotions at this tower. They met the elephants, and overcome with terror, colcealed themselves among the trees, whence they witnessed the elephants performing the duty according to the law. The Tao-ssE were greatly affected to observe how, though there was no one to attend to the service of the tower, it was nevertheless kept watered and swept. The Tao-sse thereupon abandoned their grand precepts, and returning became Shami, Of themselves they plucked up the grass and the trees, levelled the ground, and kept the place neat and clean. They exerted themselves to convert the king, and induce him to found an establishment of eccle-<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">10</a></sup> siastics, as well as to erect a temple. There is at present a habitation of ecclesiastics. This happened not long ago, and tradition has transmitted it to the present time.” The expression “ not long ago” must mean three or four centuries, otherwise the story could scarcely be said to have been transmitted by tradition. At any rate the story illustrated the bas-relief; and proves that there was a belief prevalent at that period that elephants had somewhere paid their devotions to a Tope. See the description of the lower architrave, Western Gateway, front face.</p>
+<p>SOUTH GATEWAY.</p>
+<p>Rient Purtan—Faost Face. I. Triple Symbol of Dharma.—A temple supported on pillars, and containing an altar on which are placed three symbols or monograms of</p>
+<p>Dharma.* II. Scene in Palace. — King seated with his two wives. Four other females, two seated (wives of less rank), and two standing (attendants). ’ TII. Casket Scene in Palace.—The king with his family and ministers seated in the foreground to the left. In the centre a relic-casket, with two attendants holding the chatta and chaori over it. To the left, a seated female beating a drum, and a female dancer naked to the waist with her arms stretched before her in a peculiar<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">11</a></sup></p>
+<p>oe ed manner, still practised in India. In the back — ground two male figures, and one female figure with a round cap similar to those worn by the</p>
+<p>Kashmiri women of the present day. To the right numerous figures, all standing. Two in</p>
+<p>‘es hee the foreground with hands joined in adoration appear to be the Raja and his ministers. They are naked to the waist; but are literally covered with necklaces, armlets, and bracelets.* I. Worship of Topes.—Upper.—Three Topes, the middle one bearing the inscription No. 190, with the name of Sut SAraKarnt. On each of the bosses of this architrave, immediately over the pillars, are two men riding oxen. The oxen are regularly caparisoned for riding. The nosestring is passed through the nostrils, and, twisted together to avoid the eyes; the ends are then passed outside the horns, where they are secured from slipping by a head-band. Of the figures on the right boss, one carries a A lotus, and the other a relic-box. Those of the left boss both carry trays containing some indescribable object. Between this boss and the end volute a led horse’ is represented passing through a temple gateway of two architraves.</p>
+<p>The horse is attended by two figures, one carrying a chaori, and the other a vessel exactly resembling a tea-pot. Il. Worship of Tope.—Middle.—A Tope with in-<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">12</a></sup></p>
+<p>scription in two lines (No. 191). Kinnaras with garlands. King in a chariot with driver and chaori-bearer, attended by elephant riders. III. A siege and Relic Procession. — Lower. —A part of this interesting scene has been made known by James Prinsep;* but the architraye is broken, and the portion to the right of the boss, which has not been published, seems to complete the story, although it forms a different compartment. The scene in the middle of the architrave represents a besieged city. The battlements, the city gate, and the upper stories of the houses, are filled with defenders, who are shooting arrows and hurling stones upon the assailants below. The attack is carried on with arrows only ; but as several of the besiegers are covered with long shields, they were no doubt farnished with swords, One horseman and several elephant riders appear on the left, with two standard-bearers.</p>
+<p>To the right of the boss, the king appears in his chariot, attending an elephant, which bears a relic-box on its head, covered by the honorary chatta. The siege represented in this scene was probably undertaken for the purpose of gaining possession of some holy relic, which the king is carrying off to the right. The dresses of the soldiers are remarkable,<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">13</a></sup> and the mode of fastening the quiver to the back is very peculiar and picturesque. The quiver is fastened to the right shoulder, and the fastenings, which are apparently leather straps, are passed over both shoulders, crossed in front, and carried to the back, where they were probably passed through a ring in the end of the quiver, and then carried to the front and again crossed, the ends being secured by loops to the upper straps.* The only apparent clothing is a kilt; but there was no doubt a tight fitting jacket of some kind to cover the body. The whole costume has a striking resemblance to that of the Highlanders of Scotland.,</p>
+<p>The swords throughout the Sinchi sculptures are all short and broad. A specimen, hanging by one of the porter’s sides, is given in Plate XXXII, fig. 2. It agrees exactly with the description of Megasthenes: + “ All wear swords of a vast breadth, though searce exceeding three cubits in length. When they engage in close fight, they grasp these with both their hands that the blow may be stronger.”</p>
+<p>The whole account of Megasthenes, although three hundred years earlier in date than the Siinchi bas-reliefs, is still partially applicable, and may be quoted as much to show the changes which had taken place in that period as to illustrate the military equipments<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">14</a></sup><sup id="fnref:p254-2"><a class="footnote-ref" href="#fn:p254-2">15</a></sup> of the sculptures. In the time of Megasthenes, “ the infantry usually carried a bow of the same length with the bearer.” This agrees with the bas-reliefs, which represent nearly all the foot soldiers as archers; but the less ancient bows are much shorter than the bearers, and do not appear to have been more than four feet in length. Most of the bows appear to be straight pieces of dambu, but a few have the double curve, with a straight hand-piece in the middle, similar to the modern ornamental bows of buffulo’s horn. “ Their arrows,” says Megasthenes, “ are little less than three cubits long, and fly with such force that neither shield nor breast-plate, nor any armour, is strong enough to withstand them.”* The arrows in the bas-reliefs appear to be from 3 to 5 feet in length. “Some of them,” he adds, “use darts instead of arrows.” In one of the bas-reliefs a soldier covered by u shield is represented holding a dart horizontally ready to launch it forward. The same dart is placed in one of the porter's hands at the western gate. “Upon their left arms they wear something resembling pelte, made of raw hides, rather narrower than their bodies, but nearly as long.” The most usual shield represented in the bas-reliefs is long and narrow, and rounded at top. It covers the bearer from the head to the knee, and must therefore have been about 34 feet in length and 14 in breadth. In<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">16</a></sup> the time of Megasthenes, however, it was fully five feet in length. “The shields of the cavalry were smaller than those of the infantry.” This is the case throughout the bas-reliefs, in which the horseman’s shield is always about two feet in length. It is very peculiar in form, being shaped like a bell with a very wide mouth, and much rounded at bottom. The usual ornament of the shields both for horse and foot was a double cross, the St. George and the St. Andrew; but a cavalry shield on the western gate bears only a crescent and two stars.*</p>
+<p>WESTERN GATEWAY.</p>
+<p>Riauat Prtan—Frost Face. Trial of the Bow.—A river ; archer on the left bank shooting at a rock on the right bank, from which water is gushing forth. A monkey is leaping across the river to a tree on the left bank. Two figures seated under a tree; one with a bare head and clad in a a dhott, the other richly dressed. Below, the prince on horseback, attended by a chatta-bearer, a fluteplayer, 2 bowman, and others in procession.</p>
+<p>This story is also mentioned by Fa Hian,f who the scene of action beyond the walls of the city of Kapila. There the Prince Siddharta “ drew<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">17</a></sup><sup id="fnref:p256-2"><a class="footnote-ref" href="#fn:p256-2">18</a></sup> a bow, and the arrow flying to the south-west struck the ground at the distance of thirty &amp; (five miles), and caused a spring of water to gush forth. In after times the people built wells on this spot to supply travellers with drinking water.” M. Remusat* has given a long account of this popular story from the Chinese works; and it is curious to compare this with the original story preserved in the P4li annals of Ceylon. These annals, which were carried to Ceylon by Mahendra, the son of Asoka, in B.C. 240, give the following account:—f “ When Prince Siddharta had reached the age of sixteen, his father demanded the daughters of the neighbouring chiefs in marriage for his son; but they all refused, because the Prince, though handsome, had not been taught any martial accomplishment, and was, therefore, incapable of controlling women. The Prince inquired “ What accomplishment is it necessary for me to exhibit?” His father replied, “ To string the bow which requires a thousand persons to bind.” “ Bring the bow,” said the prince. The bow was brought to him, and he, while still seated, “ twisted the bowstring round his great toe, and drawing it with his toe, strung the bow; and taking the bow in his left hand, and drawing the string with his right, let it (the cord) fly. The whole town started, and to the inquiry, “ What noise is this?” the answer was, « The clouds are rolling with thunder ;” some others<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">19</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">20</a></sup> observed, “ Ye know nothing about it; it is not the rolling of thunder: it is the ringing of the bow which requires the strength of a thousand persons, which the great archer, the prince endowed with a halo around his person, has rung.” The Sahkya princes on hearing of this, from that circumstance alone, commencing to rejoice, were highly gratified.</p>
+<p>The great mortal then inquired “ What more should be done?” They replied, “ It is requisite that an iron target eight inches thick should be pierced with an arrow.” Having pierced it, he said, “ What else?” “ It is requisite that a plant of the Arsané tree four inches thick should be pierced.” Haying transfixed that, “ What else should be done?” “Then carts filled with sand and with straw.” The great elect, then transpiercing the straw cart, drove the arrow one usabhan deep into the -water, and eight usabdni into the earth. They then said, “ It will be requisite to pierce a horse-hair, guided by the mark afforded by the suspended fruit of the wating@no” (which is attached to the hair.) Replying, “ Hang it up at the distance of one yéjanan,” he shot his arrow in a direction which was as dark, under the obscurity of dense clouds, as if it were night, and pierced the horse-hair, which at the distance of one yéjanan, was indicated only by the watingano, which was suspended from it, and it entered the earth. If fully related, these were not all that the great mortal exhibited on that day to the world, in proof of his aceomplishments in martial deeds. -Thereupon the Sakya tribes sent their daughters superbly decorated. There were forty thousand dancing and singing girls. The princess (who was afterwards) the mother of Rahulo, became the head queen.”</p>
+<p>In this story there is nothing about the gushing forth of the water, which must therefore be an addition of after times, between B.c. 240 and A.D. 80, when the Sinchi gateways were erected. The Chinese account also refers the shooting to the oceasion of Prince Siddharta’s marriage: but his brothers Thino-tha (or Devadatta) and Nan-the (or Nanda) are brought to compete with him in the trial of archery. “ First an iron target was placed at the distance of 10 li, and so on to seven targets. The shafts of the most renowned archers went no further than the first target. Thiao-tha having drawn, shot beyond it and reached the second. Nan-the surpassed this, and pierced through the third. The other archers being unable to shoot so far, the prince broke all the bows of those who had shot before him; not one was equal to his strength. The king then said to his attendants, ‘ My ancestors possessed a bow, which is now in the temple of the Gods; go, bring it. They went to fetch the bow, which required two men to carry. Noman in that assembly could lift it. When the prince shot with it, the twang of the string was heard forty li. The bent bow hurled the shaft so as to pass through the seven targets. He shot again, and the arrow having passed the targets, pierced the earth, and caused a spring of water to gush forth. At the third shot he pierced the seven targets, and reached the mountains of the iron girdle. The whole assembly wondered at this unheard-of prodigy. All who had come to partake in the sports were overcome, and returned confounded.” The figure shooting must be Sikya himself: the two personages seated under the tree are perhaps his two brothers, Devadatta and Nanda. The figure on horseback is the Prince returning in the very manner related in the Chinese account. “The Prince having thus obtained complete victory, the bells were rung, the drums beaten, and amidst vocal and instrumental music, he mounted his horse, and returned to the Palace.” Il. Worship of Tree. — A tree with bunches of berries (perhaps a Pipal tree), with a terrace round it. To right and left Kinnaras and figures riding winged lions. In front, twelve royal or lay personages with uplifted faces and joined hands raised in adoration to the tree. Ill. Worship of Tree—Tufted tree with Kinnaras as above; but the tree is a different species, perhaps a Mango. In front nine figures with</p>
+<p>- hands simply joined in adoration.</p>
+<p>The worship of trees did not escape the notice of Alexander’s followers, for Quintus Curtius* says, “They ” (the Indians) “contemplate as Deities what-<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">21</a></sup> ever their ancestors worshipped, particularly trees, to wound which is a capital crime.” IV. Lions.—Three Lions.</p>
+<p>WESTERN GATE.</p>
+<p>Riognt Proran—Iwnen Face. I. Gateway.— Worship of Tree.—Gateway, with one architrave, slightly arched, and similar to those of the gateways themselves. Inside the gateway a tree before which male and female figures are paying adoration with uplifted hands. Horse,</p>
+<p>Ox, Elephant, and Lion.</p>
+<p>Worship of Tree surmounted by Chatta.—Tree covered with garlands, and surmounted by chatta,</p>
+<p>Kinnaras with garlands—male figures paying adoration with uplifted hands.</p>
+<p>WESTERN GATE.</p>
+<p>Lert Prttan—Faont Face. I. Social Scene.—Tree in middle. To left a royal couple seated on a couch, the male raising a cup to his lips, and the female holding in her hand a round looking-glass similar in shape to those found in the Etruscan tombs.t To right a second couple in social dalliance. In the middle<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">22</a></sup></p>
+<p>below the tree, a couple of servants standing on a staircase, the male apparently speaking, and the female holding her right hand over her mouth,</p>
+<p>The male servant in this scene is evidently making some allusion to the amorous dalliance of the loving couples on each side; and the female is trying to hide or silence her laughter by closing her mouth with her hand: but her bursting cheeks too plainly show that the effort is in vain. Il. Love Scene—To left a loving couple seated, the female behind with her arms thrown around the male figure. To right a second couple seated face to face. Water below.</p>
+<p>WESTERN GATE,</p>
+<p>Lerr Prtan—Iwnvenr Face. I. Ascetic Life. — Archers. — Hut with roof of leaves: in front a bearded ascetic (Srdémana)</p>
+<p>seated in contemplation, with a band passed-round his loms and knees. A second leaf-roofed hut with a female ascetic (Srémand). Between the huts a vessel containing fire and a spoon ; and in the back-ground a monkey. To the left of the huts are two royal personages, one with uplifted hands in adoration, and the other with the right hand raised, and with a gourd in the left hand.</p>
+<p>Beyond them are two male ascetics, and behind, one female ascetic. In front of the figures there are three antelopes, and there is one antelope before the fire. In the foreground, to the right, there is a tree, beneath which are two buffaloes on the edge of a piece of water, to which a boy dressed in a kilt is approaching, with a waterpot on his shoulder. On the boy’s right a royal personage is paying reverence to him with uplifted hands; and to the left of the scene are two archers, one standing with a quiver on his shoulder and a bow in his left hand, the other also standing, bow in hand, having just shot an arrow into a long-haired figure, who is struggling in the water.</p>
+<p>I am unable to offer any explanation of this curious scene, but it may possibly have reference to some event in the early life of Sakya. II. Festival of the Tree.—Altar, with tree surmounted by chatta, over which Ainnaras are hovering. To the left two females, one carrying a chaori, and the other a water-vessel: to the right a néchni, or dancing woman, and two other females, one playing a flute, and the other a sérangi, or lute. In front of the altar a male figure is seated on the ground, lotus in hand, canopied by a five-headed néga. To his left are three females, each holding a cup; and to the right are two females, each carrying a long drum.</p>
+<p>Each of these females is eanopied by a naga. III. State Barge—A large vessel floating in the midst of the ocean. The prow formed of a winged griffin; and the stern of a dolphin’s tail, raised very high out of the water, with a garland hanging from it. In the middle a stately canopy supported on pillars, and ornamented both above and below with the Buddhist railing. Beneath the canopy there is an empty throne, or state morha, over which one attendant is holding the state chatta and another a chaori. A third figure is steering the boat. The water is filled with lotus flowers. Five figures are swimming about, supported either on planks or on inflated skins;</p>
+<p>and a sixth figure is stretching out both arms towards the steersman, apparently for assistance to get into the boat.</p>
+<p>It is difficult to say what this scene represents. Captain Fell* described it as a shipwreck. “The vessel,” he says, “ is on an open sea in the midst of a tempest; near it are figures swimming, and endeavouring, by seizing piles, &amp;e., to save themselves from sinking, One on the point of drowning is making an expiring effort to ascend the side, The features of all betray their melancholy situation.” But this description is far from accurate, for the figures in the water have their backs turned to the vessel, and seem to be floating about quite at their ease. In fact, the whole scene looks more like a<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">23</a></sup> bathing party than anything else. I presume, however, that it has a religious meaning, and that it is typical of life; for “ our terrestrial globe rests upon the waters like a boat,” according to the Buddhists. The empty throne may, perhaps, denote Sikya’s attainment of Buddhahood, and his final emancipation from this life. But I do not see how this explanation will suit the swimming figures. If I could find any authority for it, I should prefer the following explanation. The waters represent the ocean of life in which mankind are for ever struggling, and the empty throne is that of a Buddha, the Chakravarti, or Supreme King, who, by the suppression of all mortal desires, and by the continued practice of abstract contemplation, has freed himself from the trammels of this mortal coil. The figure struggling to get into the boat is, perhaps, i Bodhisatwa, or one who has nearly attained Buddhahood.</p>
+<p>WESTERN GATE.</p>
+<p>Anonrrraves.—Front Faces, I, Procession escorting a Relic Casket.—Upper—</p>
+<p>Street of a city to the left; houses on each side filled with spectators, some leaning on their elbows, and others hanging their arms over the window-sill. In the street a few horsemen heading a procession. Behind them the city-gate, and walls surmounted with battlements. Immediately outside the gate are four persons bearing either trophies or some peculiar instruments of office. Then follow a led horse, passing a tree, a soldier, with bell-shaped shield, two fifers, three drummers, and two men blowing conches. Next comes the king on an élephant, carrying the holy relic-casket on his head, and supporting it with his right hand. Then follow two peculiarly dressed men on horseback, perhaps prisoners.</p>
+<p>They wear a kind of eap (now only known im</p>
+<p>Barmiwar, on the upper course of the Ravi), and boots or leggings. The procession is closed by two horsemen (one either the minister or @ member of the royal family), and by an elephant with two riders.</p>
+<p>This scene is best illustrated by the account of a relic procession recorded in the Mahawanso.* Dutthagimini, Rajah of Ceylon, having prepared a golden casket for the enshrinement of some relics brought by the holy monk Sénuttaro, marched in “ procession” to the Tope, with the casket “on the crown of his head ;” and having deposited the relics therein, placed them on the throne. Afterwards “the monarch, attended by Dévas and men, and bearing on his head the casket containing the relics, making presentations of offerings thereto, and surrounded by the bhikshus, marched in procession round the Tope, and then<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">24</a></sup> ascending’ it on the eastern side he descended into the relic-chamber.” II. Worship of Symbol of Buddha—Middle.—A wheel on an altar; winged Kinnaras hovering over it with garlands in their hands. Royal personages with uplifted hands joined in adoration. Elks and antelopes. Ill. Worship of Tree by Elephants. Lower.—Adoration of Banian-tree by elephants carrying garlands, flowers, chatta, and chaori. Two elephants crossing a stream towards a Tope,</p>
+<p>The story represented in this scene is the same as that which has already been described on the rear face of the lower architrave of the Eastern Gateway.</p>
+<p>WESTERN GATE.</p>
+<p>Ancoirrave—Rear Faces. I. Worship of Topes.— Upper —Adoration of Topes, by numerous figures. Il. Zriumphal Procession. — Middle. — Procession entering a city gate. Trophy bearers and musicians leading foot soldiers with long shields;</p>
+<p>one horseman and three elephant riders. Chariot bearing the Raja and two attendants, followed by two horsemen and two elephant riders. III. Temple Worship.—Lower.—Temple. To left several figures with uplifted hands in adoration.</p>
+<p>To right, giants.</p>
+<p>NORTHERN GATEWAY.</p>
+<p>Rieut Piuan—Faonr Face. I. Tree, with Staircase. —A long staircase with</p>
+<p>Buddhist railing on each side. Tree above, and several royal personages with hands joined in adoration.</p>
+<p>Rieut Pirtan—Iswer Face. I. Worship of Tope —Tope enclosed by Buddhist railing, and with an entrance gateway, surmounted by two architraves, similar to those of the gateways of the Sinchi Tope itself* A second</p>
+<p>Buddhist railing which is represented round the side of the Tope, may probably be intended for the railing of the terrace or upper surface of the plinth. The Tope ia surmounted by three chattas, emblematic of Buddha. Three figures, with garlands in hand, are perambulating the Tope inside the enclosure. Outside, one figure is / carrying a relic-casket, and a second bearing a standard surmounted by the symbol or monogram of Dharma. Kinnaras hover above the</p>
+<p>Tope with garlands, Two figures bear offerings in shields; two are blowing long horns; one is * This misled Captain it to be an entrance eas Tope weal ss pace playing a double flageolet; and four are beating long drums and kettle-drums.*</p>
+<p>This scene represents the whole ceremony of the solemn adoration of Topes, as practised on stated oceasions. The perambulation of the Tope, and the open display of the relic-casket, are accompanied with w instrumental music and waving of garlands, which haye all been fully described in the account of the building and dedication of a Tope, taken from the Mahawanso. Il. Adoration of Trees.—Three trees, that to the left with an altar. Two females and a child kneeling between the trees. To the front, two royal personages with hands joined in adoration, and two females with offerings. In the fore- _ ground two monkeys, one with a cup. III. Worship of Tree.—To left, tree and altar, The</p>
+<p>King and Queen, with hands joined in adoration, standing before the tree. Two attendants with chatta and chaori. To the right an altar, and</p>
+<p>Kinnaras hovering above it with garlands.</p>
+<p>NORTHERN GATE.</p>
+<p>Lerr Putan—Froxt Face., I. Worship of Tree.—Tree surmounted by chatta.</p>
+<p>Four figures, in royal costume, seated, to the<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">25</a></sup></p>
+<p>front, with hands joined in adoration ; and four others, in similar dress, carrying garlands. Ten firures standing with hands joined im adoration.</p>
+<p>Two figures with large drums above. II. Reverence paid to a Boy.—Three temples and three trees. A boy seated with a plumed head-dress (or canopied by a three-headed néga).</p>
+<p>Four figures, two royal and two others, with hands joined in adoration.</p>
+<p>This scene, perhaps, represents the story of Bimbisara, King of Magadha, paying reverence to the Sakya. III. Simple Adoration —Three male figures and one boy with hands joined im adoration. IV. Procession. — Procession through a gateway.</p>
+<p>Two figures on horseback, preceded by musicians.</p>
+<p>Battlements of city. Spectators in the upper apartments of the houses.</p>
+<p>This scene, perhaps, represents the return of Sikya to Kapila at the earnest request of his father. V. Domestic Scenes at Fountain. — Wild rocks, and water gushing forth into a pool, which is overflowing. A female seated on the rock with her legs in the water. To the left, a loving couple seated, with their arms thrown around each other; the male with a eup in his hand. To the right, a royal personage playing the sérangi, or lute. In the foreground, two elephants in water.</p>
+<p>The king, seated on the left elephant, is assisting a female to get up behind. On the right elephant two females are seated behind the king.</p>
+<p>This bas-relief appears to represent four different domestic scenes in the life of Sikya. In the first, he is seen seated in playful dalliance with his wife Yasodar4. In the second, he is playing the sérangi, while she is bathing. In the third, he is assisting her to mount an elephant; and, in the fourth, they are seated together on the elephant.</p>
+<p>NORTHERN GATE.</p>
+<p>Lerr Pruran—Innen Face. I. Cave Temple.—Entrance to a cave temple; numerous figures standing with hands joined in adoration. The king’s face turned towards the temple. II. Procession. — Figure in a two-horse chariot issuing from a city gate, preceded by musicians.</p>
+<p>Standard-bearer mounted on an elephant, and horsemen inside the city. Spectators in the upper apartments of the gateway and in the verandahs of the palace. Ill. Worship of Tree. —Tree and altar. Your females, with long plaited hair, seated in adoration. Seven females standing with joined hands.</p>
+<p>One male figure paying adoration.</p>
+<p>This scene represents the king and his family paying their private adorations to one of the sacred Bodhi trees.</p>
+<p><em>Scan pages 239–272 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Bhilsa_Topes_or_Buddhist_Monuments_of_Centr.../nid=2564471">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p239-1">
+<p>A very correct view of the Eastern Gateway will be found in Fergusson’s Illustrations of Ancient Indian Architecture : Frontis-&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>See the account of the four predictive signs in the second chapter of this work.&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>See Plate XI. of thia volame. The manner in which the planks of the boat are secured together is the same as that which is now practised. I have reduced Major Durand's sketch to one-half size. Numerous shells, ducks, and lotus-flowers have been omitted.,&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-1">
+<p>_* See Plate XV., fig. 2, of this yolame, for the kitchen scene, which is copied from one of Lientanant Maisey’s beautiful sketches.&#160;<a class="footnote-backref" href="#fnref:p244-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>viii, 0. —Femine epulas parant.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-2">
+<p>Isainh xxx. 24.</p>
+<p>t See Plate [Skt.] vol. xvi., Journal of the Asiatic Society of Bengal, for a sketch of the roof of this temple. The worship of fire was repudiated by the Buddhists; and one of the principal objects of the assembly of the Third Synod was the expulsion of worshippers of fire from the Vihdrs.&#160;<a class="footnote-backref" href="#fnref:p245-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-1">
+<p>Prinsep's Journal, j., 383. Wilson's Abstract.&#160;<a class="footnote-backref" href="#fnref:p247-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-2">
+<p>Hodgson, p. 67, t Hodgson, p. 86, and p. 108 note.&#160;<a class="footnote-backref" href="#fnref:p247-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>See Plate [Skt.] fig. 7, of this volume.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>Fo-hwe-hi, c. xxxiii. Laidlay’s Translation.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>See Plate XXXII, fig. 22.&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>See Plate [Skt.] of this volume.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>Prinsep's Journal, vol. vi., PL XXIX.&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>This description recalls the words of the Psalmist regarding the children of Ephraim, who, being harnessed, and carrying bows, turned themselves buck in the day of battle.—Ps. lxxviii. 10.&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-2">
+<p>Arrian, Indica xvi.&#160;<a class="footnote-backref" href="#fnref:p254-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>Arrian’s Indica, Q, Curtius, however (viii. 9.), anys “ that their arrows were only two cubits in length, and were discharged with more exertion than effect, as their weight checked their velocity.”&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>See Plate [Skt.] figs. 3, 4, 6, of this work.&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-2">
+<p>Fo-heve-ki, [Skt.] xxii.&#160;<a class="footnote-backref" href="#fnref:p256-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>Fo-hwe-hi, c. xxii., note 7.&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>Turnour in Prinsep’s Journal, vii. 804.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>Q. Curtius, viii. 9.&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>See Plate [Skt.] fig. 28, for this looking-lass.&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>Prinsep's Journal, iii. 491,&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>Mahawanso, p, 100,&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>See Plate XIII. of this work.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sanchi-topes.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. SANCHI TOPES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. SANCHI TOPES
+</div>
+</div>
+</a>
+<a href="inscriptions.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. INSCRIPTIONS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. INSCRIPTIONS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

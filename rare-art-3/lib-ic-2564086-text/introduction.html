@@ -1,0 +1,797 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-2564086-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="b-images.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Catalogue of the Museum of Archaeology at Sārnāth (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="catalogue-of-the-museum-of-archaeology-at-sarnath.html" class="md-nav__link">
+<span class="md-ellipsis">
+Catalogue of the Museum of Archaeology at Sarnath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="b-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. B.—Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-c-buddha-images-of-the-medieval-period-cir-6001200-a-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. B (c).—Buddha Images of the Medieval Period.—(Cir. 600—1200 A.D.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-d-bodhisattva-images-of-the-gupta-and-medieval-periods.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. B (d).—Bodhisattva Images of the Gupta and Medieval Periods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-e-images-of-minor-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. B (e).—Images of Minor Deities
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-f-images-of-goddesses-and-other-female-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. B (f).—Images of Goddesses and Other Female Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-g-jaina-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. B (g).—Jaina Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-h-brahmanical-sculptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. B (h).—Brahmanical Sculptures
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-i-fragments-of-miscellaneous-and-devotee-sculptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. B (i).—Fragments of Miscellaneous and Devotee Sculptures
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-bas-reliefs.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. C. Bas-Reliefs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-b-decorative-bas-reliefs.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. C (b).—Decorative Bas-Reliefs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-architectural-pieces-and-inscribed-slabs.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. D. Architectural Pieces and Inscribed Slabs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-b-votive-stupas.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. D (b).—Votive Stupas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-c-umbrellas.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. D (c).—Umbrellas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-d-lintels-of-doorways.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. D (d).—Lintels of Doorways
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-e-window-screens.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. D (e).—Window Screens
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-f-pillars-and-door-jambs.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. D (f).—Pillars and Door-Jambs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-g-capitals.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. D (g).—Capitals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-h-anoutreaves-and-brackets.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. D (h).—Anoutreaves and Brackets
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-i-pediments-and-face-stones.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. D (i).—Pediments and Face-Stones
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-j-finials.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. D (j).—Finials
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-k-miscellaneous-architectural-fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. D (k).—Miscellaneous Architectural Fragments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-l-inscribed-slabs.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. D (l).—Inscribed Slabs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-domestic-objects-of-stone.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. E.—Domestic Objects of Stone
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="f-terra-cottas.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. F.—Terra-Cottas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="f-b-pottery.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. F (b).—Pottery
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="f-d-inscribed-terra-cotta-objects.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. F (d).—Inscribed Terra-Cotta Objects
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gold-sculpture-shed.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. G—Old Sculpture Shed
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>L—The Deer-park of Benares, “ Thus the Wheel-of-the-Law of twelve forms has been set in motino and has been understood by Kaundinya, and the three Jewels have sprung up. The Buddha, the Law and the Community, these are the three Jowels; carried from one to the other, the Word has mached the ale of the City of Brahma. It has been tumed—the spotless Wheel-of-the-Law—by the Lord of the World, the Saviour, and there have come forth the three Jewels very hard to attain in thia world."" Lolita-vistara (ed. Lefmann), p. 421. It is recorded in sacred text' that shortly before his final extinction the Buddha enjoined on his disciples that they should visit the four places connected with the main events of his lfe—his birth, enlightenment, first preaching and death. This commandment has been faithfully kept by his followers up to the present day, and this accounts for the importance of Sarnath as one of the four great places of pilgrimage of the Buddhist. For it was here that the third event is believed to have taken place—the preaching of the first sermon by the Buddha or, in the more picturesque language of the ancient scriptures, the “ Turning of the Wheel-of-the-Law ” (Sanskrit Dharmachakra-pravartana),</p>
+<p>The well-known Mahéyina book, the Lalitavistara in its penultimate chapter, relates at considerable length “the Turning of the Wheel-of- -e-Law ” whilst this episode in the Master's career is only very briefly ferred to in the earlier Pali texts, In the Sanskrit book we read that Huddha, after having attained perfect enlightenment, resolved, first of all, to convert Kaundinya and the four other mendicants (called the five Bhadravargiyas, ie, the five “of the blessed Band ja who had previously been the companions of his austerities, With his divine eye he diseerned that they tarried in the Deer-park (Sanskrit Mriga-déva, Pali Miga-diya) at a locality called Rishipatana*® (Pali Isipatana) near Benares. Accordingly he went thither and, after having begged his food in that city, betook himeelf to the Deer-park of Rishipatana. On seeing him from far, the five mendicants remembered how he had forsaken the rigid vows of ascetic life, and they resolved not to rise from their seats norto honour him with a respectful salutation. But as he approached, the five, unable to resist the splendour and majesty of the<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">1</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">2</a></sup></p>
+<p>Enlightened One, rose to their feet and received him with every mark of veneration, He then announced to them that he had attained the</p>
+<p>Supreme state of a Buddha and during the third watch of the ensuing night he preached to them the Law which had been revealed to him.</p>
+<p>The text of this sermon was supplied by “the four noble truths ”’</p>
+<p>(Sanskrit chatwiri drya-satyini; Pali chattiri ariya-sachehini) about suffering, the origin of suffering, the cessation of suffering, and the way leading to the cessation of suffering.’ The substance of the Buddha’s first sermen may be rendered as follows. Human existence is hound up with suffering which is due to desire and can only be overcome by suppressing desire, The way to this end is “ the noble ei ‘path ” which consists of a noble and unselfish mode of ma life, in which the extremes of self-indulgence and mortification are equally to be avoided.</p>
+<p>The preaching of the first sermon is believed to have taken ie ae m 528 B.C. 2 when the Buddha was thirty-five years of age. For ne oT ae three centuries after that date nothing is recorded regarding the history of the Deer-park of Benares, though it may be assumed that soon after Buddha's Nirvana it became a place of pilgrimage,</p>
+<p>The earliest, dateable and at the same time the most important relic hitherto found at Sarnath is the inscribed pillar erected by Aéoka about 250 B.C. This magnificent monument has alas! suffered irreparable damage, only so much of the shaft being preserved intact as was buried underground at the time of its destruction, though the fragments of the upper portion and the lion capital (Plate IV), which once surmounted it were discovered near by. Although, in consequence, the beginning of the inscription has been almost completely lost, its purport can be established with certainty. It is an edict against schismaties, who are to be expelled from the Community of Friars (6hikshusaigha) and made to don the white garb of the layman.? It may seem somewhat surprising that in the edict, at least in the preserved portion, no reference whatever is made to the great event which wag supposed to have taken place on the spot where the column was erected. The pillar is apparently not, as one would expect, a memorial of Buddha’s first sermon. Most probably it seemed at the time superfluous torecord what was a matter of common inowledge among all who visited the spot and which was not likely to be forgotten,<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">3</a></sup></p>
+<p>Another monument which most probably goes back to the days of Asoka or at any rate of the Maurya period is the brick stipa or relic tower situated immediately south of the pillar and of the Main Shrine. Little of it now remains owing to the spoliation of one Jagat Singh, who in 1793-94 almost entirely demolished this venerable monument and utilized its material to build the Jagat Ganj at Benares, named after him. In the published accounts of Sarnith excavations the stiipa in question is usually designated as the ‘ Jagat Singh St#pa.' Ita demolition led to the first recorded discovery of antiquities at Sarnath and opened the era of archeological explorations as will be related in the next chapter.</p>
+<p>A third monument of the same epoch is the monolith stone railing which Mr. Oertel discovered in the foundations of the southern chapel of the Main Shrine and which has been left in the position in which if was found. On account of its wonderful polish and the preciaion with which it is carved, features that are characteristic of AScka’s monuments, it can be assigned with practical certainty to the Maurya period. Most probably it was erected to protect some object of unusual sanctity, possibly marking the very spot where the Buddha was supposed to have sat while “ turning the Wheel-of-the-Law.” But whether at the time of discovery it still stood in its original position, it is impossible to decide.</p>
+<p>To a somewhat later period—that of the Suga dynasty—we may assign the railing of which several pillars and rails, partly built into later structures, were found round the Asoka column and the Main Shrine. Some of the pillars bear votive inscriptions which show that the construction of this railing was due to the co-operation of various persons (to use a modern phrase, the cost was met ” by subscription "i each individual contributing one member—either an upright, a cross-bar, coping-stone or plinth-stone. The names of the pious donors, which are recorded on the stones in Brahmi script, are unknown to history, but apparently some were friars and sisters and othera lay-members of the Buddhist community. It is curious that two of these railing pillars, Da 15 and 16 in addition to the original votive inscription of about the 2nd century B.C., bear each a later record of the Gupta period (4th or 5th century A.D.), which indicates that the pillar was re-dedicated at that time as a lamp-post at the “Chief Fane of the Lord Buddha ” (Sanskrit Mila-gandha-kufyim Bhagavats Buddhasya). This “ Chief Fane of the Lord” is also mentioned in clay sealings of a somewhat later date (6th or 7th century), which in the excavations of 1907 were found to the west of the Main Shrine.’ [t was evidently the principal temple of the “Convent of the Wheel-of-the-Good-Law ™ (Sanskrit Saddharmachakravihdra). The latter name, which o¢curs first<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">4</a></sup> on these sealings and is also found in later documents up to the 12th century, was evidently the designation given to the whole Monastery on account of its association with the first “ turning of the Wheel-of-the- Law.”</p>
+<p>The inscriptions also throw some light on the various sects which ocenpied this important monastic establishment. About the beginning of the Gupta epoch (c. 300 A.D.) the Sarvastivadins appear to have been the predominant fraternity at Sarnath, for they are mentioned in three short epigraphs, one incised on the topmost step of the stone stairs on the south side of the Jagat Singh Stipa and two on the monolith stone railing found under the southern chapel of the Main Shrine.’ Now it is a curious circumstance that one of the two latter inscriptions appears to have been engraved on the place of an earlier record which, in all probability, contained the name of another sect, by which the railing had originally been erected, The Sarvastivadins are an offshoot of the orthodox Sthaviravada, and must have been powerful in Northern India, in the days of the Kushina Empire, as appears from inscriptions found at Mathura (Muttra) and Peshawar.</p>
+<p>On the Asoka column we find beneath the original edict a later inscription—a record of another sect, the Sammitiyas, who were a branch of the Vatsi-putriyas, and, like the Sarvistivadins, belonged to the Hinayiina or ‘Lesser Vehicle.’ This additional inscription appears to belong to the 4th century and is but slightly posterior to the records of the Sarvastivadins. The Chinese pilgrim Hinen Tsiang, when visiting the Convent of the Wheel-of-the-Law in the 7th century, found it still in possession of the Sammitiyas, who at that time counted no less than fifteen hitmdred priests.</p>
+<p>This brings us to the period of the Chinese pilgrims who have left us such valuable descriptions of the sacred places of Buddhism in India. That the spot where Buddha set the Wheel-of-the-Law in motion, was one of the chief aims of their pilgrimage goes without saying. I-tsing when starting from his home in distant China, tells us :—“1I would sometimes direct my thoughts far away to the Deer Park " - and, after describing the priest’s simple outfit—hia jar, bowl, clothes and umbrella —he continues :-—“At the season of pilgrimage to the Chaityas of Rajagriha, the Bodhi tree, the Vulture Peak, the Deer Park, the holy place where the sila trees turned white like the wings of a crane (in Kusinagara), and the lonely grove that has been dedicated to a squirrel,</p>
+<p>Tn these seasons travelling priests assemble by thousands in every one of the above places day after day from every quarter, and all travel in the same manner (as described above),” ‘Ty 5 Bs 1007-08, p. 73, No. I, Pl. XXI, 1; iid, 1904.05, p. 68 and Pl. XXXII, No. IX, and ii, 1006-07, p. 06, and Pl XXX.</p>
+<p>A detailed account of the convent of the Deer-park is given by the pilgrim Hiuen Tsiang, but it is no easy matter to identify the individual monuments mentioned by him. It is clear that in the six centuries which intervened between the time of his visit and the final destruction of the famous Convent many changes must have occurred. In the first place he describes a grand temple, which contained a life-size brass image showing the Buddha in the act of turning the Wheel-of-the-Law. As this was evidently the principal temple, we may perhaps identify it with the “Chief Fane” (Mila-gandhakufi), which, as we saw, is repeatedly mentioned in inscriptions, It is also permissible to assume that it occupied the site of the * Main Shrine * excavated by Mr. Oertel in 1905. ‘This building, which belongs to a comparatively late period, is raised on the ruins of an earlier edifice,</p>
+<p>Hiuen Tsiang next mentions a stone stig built by Asoka, to the south-west of the temple first described. It is certainly tempting to identify it with the at#pa demolished by Jagat Singh in 1793-94, but it should be noticed that this building is due south of the temple and is built of brick, not of stone. It had not even a stone facing like the Dhamékh. A way of meeting the difficulty is to assume that it was plastered and that, the material consequently being invisible, Hiuen Tsiang erroneously assumed or was informed that it was built of &amp; “Tn front of the building [i.¢., the ASoka Stitpa],” says the pilgrim," stone. “is a stone pillar about 70 feet high. The stone is altogether as bright as jade. It is glistening, and sparkles like light; and all those who pray fervently before it see from time to time, according to their petitions, figures with good or bad signs. It was here that Tathigata [i.«., Buddha} having arrived at enlightenment began to turn the Wheel-ofthe-Law."</p>
+<p>This stone pillar glistening and sparkling like light was probably the Asoka pillar, though it can hardly have attained the alleged height, It seems also most surprising that the pilgrim mentions neither the edict of Aéoka incised on the shaft nor the crowning lion capital which now excites our admiration. But it should be remembered that Hinen Tsiang was a pilgrim in search of religious edification and not an antiquarian or artist and that a supposed miracle appealed to him far more than the beauty of a sculpture or the historical value of an ancient record.</p>
+<p>Notwithstanding discrepancies, I feel inclined to accept the abuve identifications which were first proposed by Mr, Oertel. Hiuen Tsiang naturally started his account with the main monuments which marked the spot where Buddha preached his first sermon. To my mind there<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">5</a></sup> can be no doubt that this most sacred spot was indeed indicated by the Main Shrine, Jagat Singh’s Stepa and the Agoka Pillar. Lf we are right in our assumption, it would afford a further warning that the accuracy of the pious palmers from China must not be too closely insisted on and that their accounts must be interpreted cum grano salis,</p>
+<p>In the course of its existence of nearly one millennium and a half, the great Convent of the Wheel-of-the-Law must have known many vicissitudes. We shall see in the sequel that from the circumstances of a find of sculptures made by General Cunningham it is probable that the Sarnath buildings were destroyed or at least threatened with destruction at the time of the great Hun invasions in the beginning of the 6th century of our era. More than once, we may assume, the main monuments were wilfully destroyed or fell to decay owing to indifference and neglect. But on each occasion some pious patron came forward and new buildings arose on the ruins of the old,</p>
+<p>Of one such restoration we posseas a record in an inscription dated Sarvwat 1083 (=A.D. 1026), incised on the base of a Buddha statuette ! which came to light in 1794 in the course of the depredations of Babu Jagat Singh. This important record has been discussed more than once and, in the light of recent discoveries at Sirnith, its meaning may be considered as well-nigh established, Its purport is that in the reign of Mahipéla, king of Ganda (Bengal), the brothers Sthirapala and Vasantapala (perhaps his relatives or governors) restored two buildings named Dharmarajika and Dharmachakra and, moreover, raised a new shrine of stone relating to ‘ the eight great places’ (ashjamahdsthina-seila-gandhakufim). We have seen that Dharmachakra was the general name of the Convent of the Deer-park. It is, however, uncertain whether in the present instance the name applica to the monastery or to the principal temple which, in the days of Hinen Tsiang, contained an image of Buddha in the attitude of tuming the Wheel-ofthe-Law. The term dharmarajika denotes a stiipa, but we are not in 4 position to decide which of the nuny stiipas of Sirnith was the one repaired by the Pala brothers, We may, perhaps, assume that they selected the spa which in their eyes must have been most important of all, namely, the one which in after days was demolished by Jagat Singh. In support of this conjecture it may be pointed out that the Buddha image bearing the inscription appears to have been found not far from that monument. Its exact find-place was not recorded at the time of its discovery so that it is hopeless now to attempt to identify the new gandhakufi built by Sthirapala and his younger brother, Nor is it clear what is meant by ‘ the eight great places’ (ash/a-mahasthina) to which it referred. It may, however, be noted that among the sculp-<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">6</a></sup> tures discovered at Sarnath there is a slab with representations of the eight main events of the Buddha's life (Plate XTX, 5), The places where these events were supposed to have occurred were, as we saw, the principal places of Buddhist pilgrimage and might well be indicated by the word mahisthina, meaning “a great place,” It is, therefore, possible that the Gandhakufi of the two Pila brothers contained a sculpture of the eight main scenes, although the slab referred to belongs to a much earlier period, This much, however, is certain, that in A.D. 1026 a restoration of the main monuments of Sirnath took place, and we may perhaps connect this restoration with the capture of Genares by Mahmad of Ghagni, which occurred in A.D. 1017. It may easily be imagined that the Convent of the Wheel-of-the-Law with its numberless images must have had special attractions for the great idol-breaker.</p>
+<p>Sir Alexander Cunningham assumed that Sirnith was destroyed in A.D. 1053 by Ahmad Nidltigin, the general of Mas‘ad. But the very passage * quoted by him in support of his assumption seems to contradict it, For it is definitely stated that only “the markets of drapers, perfumers and jewellers ” were plundered and that “it was impossible todo more,” Moreover, it is evident from a fragmentary inscription ® of the reign of the Kalachuri king Karnadéva of Tripuri (the date corresponds to the 4th October 1058) that the “ Convent of the Turning of the Wheel-of-the-Law ” was then in existence, and it seems unlikely that a second restoration had taken place in the meantime. It is interesting that the devotees mentioned in this document were followers of the Mahayana or “ Greater Vehicle,” In fact, the inscription records the copying of the famous Mahayana text Ashfasthasrika, also called Prajtapiramita or ‘ Transcendental Wisdom.’</p>
+<p>The latest historical record of the famous Monastery of Sarnath is an extensive eulogy (Sanskrit. pravasti)® carved on a-stone slab which was found in the course of Dr, Marshall's excavations of 1908. From it we learn that Kumaradévi, the Buddhist Queen of King Govindachandra of Kanyakubja or Kanauj, restored “ [the image of] the Lord of the Wheel-of-the-Law " (#r7-Dharmachakra-Jina) as it existed in the days of Asoka the Righteous, and placed it in a temple or evhdra built by her. Evidently the image enshrined in this temple represented the Buddha (also called Jina, ie, ‘the Conqueror’) in the act of turning the Wheel-of-the-Law. As this idol was supposed (wrongly, no doubt) to have existed in the days of Asoka, it must have been a thing of great sanctity and was perhaps the main object of worship at Sarnath. But it should be noted that the inscription was found a long distance from ai B.A, Vol. VIII, page 1</p>
+<p>An 8. Re. font Hn, gongs a No, XU. “No. 1D (6 of the Muscum Callection,-</p>
+<p>Sp. fed., Vol. 1X, pages 10. No, p(t) 0 of the Museum Collection, the Main Shrine, namely, to the North of the Dhamékh stijpa just below the raised mound running east and west over the remnants of the old Gupta monasteries,</p>
+<p>The queenly donor mentioned in the inscription was, through her mother, related to the Pala kings of the Gauda country (Bengal), where, as we know, Buddhism still lingered on after it had disappeared from Northern India. Her royal husband, Gdévinda-chandra of Kanauy, whose inscriptions range from A.D. 1114 to 1154, though apparently not a Buddhist himself, favoured Buddhism. In 1130, he even made 4 grant of several villages to the famous Convent of Jétavana, which had been the favourite abode of the Buddha outside the city of Sravasti.! It is significant that in the Sarnath eulogy Govinda-chandra is described as 4 heavenly champion deputed by Siva to protect Benares from the wicked Turushka warriors. Indeed, the Turushkas, ie, the Turks, had become an imminent peril to the ancient civilization and religion of India. Half a century after Govinda-chandra’s reign, Muslim sovereignty was triumphantly established in the ancient capitals of Delhi and Kanauj (A.D. 1193). In the same year Jai Chand, the Raja of Benares, was slain in battle, his capital taken and a large number of temples and idols destroyed.</p>
+<p>It was, no doubt, this violent overthrow of Hindu rule in Hindistan which brought about the final destruction and abandonment of the — Great Convent of the Turning of the Wheel-of-the-Law. The Muslims must have found here ample room for a display of their iconoclastic zeal, and it would seem that whatsoever still remained of convents and temples were overwhelmed in a general conflagration. The crumbling walls of the ruined sanctuaries were gradually buried under the dust of the ages and only the three large monuments—the Dhaméekh, the Chaukhandi and the ancient Maurya relic-tower—still bore testimony to the departed glories of the ancient Deer-park.</p>
+<p>No doubt, the place where the Buddha preached his first sermon was never quite forgotten by his followers ; and pilgrims from Burma, Ceylon and Tibet must have continued to visit Sirnath, The ancient ‘Topes,’ no longer glittering with gold, but overgrown with grass and shrubs, still received the homage of the faithful. But there were no orangetobed friars to receive the weary palmer from distant lands and to show him each sacred spot hallowed by the acts of the Master. The life of the Deer-park as a place of worship seemed to have ceased for ever.</p>
+<p>There is, it is true, in the centuries of silence which follow, the record of an imperial visit. Humayan, the second Mughal ruler of Hindastan, once visited Sarnath, and some time after his death in the year 1588 A.D., his son, the great Akbar, deemed the fact sufficiently important<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">7</a></sup> to have it recorded in stone. “ As Humayin, King of the Seven Climes, now residing in Paradise, deigned to come and sit here one day, thereby increasing the splendour of the sun, so Akbar, his son and humble servant, resolved to build on this spot a lofty tower reaching to the blue sky. It was in the year 996 A.H. that this beautiful building was erected. |” The octagonal brick tower erected by Akbar on the top of the Chaukhandi little deserves the extravagant praise bestowed on it in the Persian inscription. The pity is that the Emperor did not rather choose to record the impression made on his mind by the mysterious memorials of the past. No doubt, his feelings were different from those of the early Muslim invaders, eager to sweep away all signs of idolatry. Dimly perhaps he must have felt the curiosity to penetrate into the secrets of bygone ages, of which these quaint and ragged piles had witnessed tite long-vanished life, Was it the Great Sikandar who had built them or Rim Chandar whose deeds the Indians sang ¢</p>
+<p>1l—The Explorations.,</p>
+<p>Yet another age had to dawn to usher in the true spirit of research which was to bring to light the forgotten history of the ancient Deer-park, It was an accidental discovery which gave the first clue. The most venerable monument of Sarnath, the ancient Maurya stipa, perhaps founded by the great Asoka himself, fell a victim to the cupidity of one Jagat Singh, Diwan of Chait Singh, the Raja of Benares. Not protected by an imperial tower like the Chaukhandi nor, defended like the Dhamékh, by a cuirass of stone slabs riveted together with iron clamps, it afforded too ready a supply of good building material not to be utilized by a sober-minded individual like the Diwan of Raja Chait Singh. As a new quarter of Benares, named Jagat Gan) after the spoiler, rose into being, the ancient Dharmarajiki disappeared down to its foundations, but it did not vanish without revealing some of ite lost. history.</p>
+<p>Mr. Jonathan Duncan, the Commissioner of Benares, has loft us an account of the incidental discovery made by Jagat Singh, which opened the era of archwological exploration at Sarnath. It was communicated by him in a meeting of the society instituted in Bengal only a few years before “for inquiring into the history and antiquities, the arts, sciences, and literature of Asia2” His “ account of the discovery of<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">8</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">9</a></sup></p>
+<p>“ T herewith beg leave to deliver to the Society, a stone and a marble vessel, found the one within the other, in the month of January 1794, by the people employed by Baboo Jugyut Sing, in digging for stones from the subterraneous materials of some extensive and ancient buildings in the vicinity of a temple called Sarnauth, at the distance of about four miles to the northward of the present city of Benares,</p>
+<p>“In the innermost of these cases (which were discovered after digging to the depth of eizhteen haus or cubits under the surface) were found a few human bones, that were committed to the Ganges, and some decayed pearls, gold leaves, and other jewels of no value, which cannot be better disposed of than continuing in the receptacle in which they must have so long remained, and been placed Upon an occasion on which there are several opinions among the natives in that district;</p>
+<p>the first, that the bones found along with them may be those of the consort of some former rajah or prince, who having devoted herself to the flames on the death of her husband, or on soxie other emergency, her relations may have made (a8 is said to be not unprecedented) this deposit of her remains as a permanent place of lodgment ; whilst others have sugvested, that the reinaing of the deceased may have probably only been meant to be thus temporarily disposed of, till a proper time or opportunity should arrive of committing them to the Ganges, as is usually observed in respect to these pushpa or flowers, a term by which the Hindus affect to distinguish those residuary vestives of their friends dying natural deaths, that are not consumed by the fire, to which their Corpses are venerally exposed according to the tenets of their religion,</p>
+<p>“ But I am myself inclined to give the preference to a conclusion, differing from either of the two former, viz., that the bones found in these urns, must belong to one of the worshippers of BUDDHA, a set of Indian heretics, who having no reverence for the Ganges, used to deposit</p>
+<p>Po ae _ their remains in the earth, instead of committing them to that river + @ surmise that seems strongly corroborated by the circumstance of a statue or idol of Buddha having been found in the same place understound, and on the same occasion with the discovery of the ums in question, on which was an inscription, as per the accompanying copy of the original, ascertaining that a temple had between 700 or soo years</p>
+<p>As will be noticed, Mr. Jonathan Duncan rightly rejected the hative explanations of the find, and thus the Buddhist character of the Sirnath ruins was at once established. The stone box, which was not removed until forty years afterwards, may still be seen in the Indian Museum at Calcutta.’ The more precious casket of green marble with its i ee pas i<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">10</a></sup> contents of pearls, gold leaves and jewels disappeared from the Asiatic Society's Collection. The inscribed Buddha statuette, referred to by Mr. Duncan, is the same as has been mentioned above (page 6), the inscription thereon being the record of a restoration of certain monuments in A.D, 1026.</p>
+<p>The discovery made by Jagat Singh's workmen roused a widespread interest in the ruins of Sarnaith—an interest unfortunately more selfish than scientific, We are told that m 1815 a certain Colonel C. Mackenzie explored Sarnath, but, a8 far as I know, no account of his work hus seen the light, Miss Emma Roberts refers to the Dhamékh as “ac object of great curiosity and interest to all antiquarian travellers.”</p>
+<p>“These remains,” she says,! “some forty or fifty years ago, attracted the attention of several scientific gentlemen at that time residents in the European cantonments of Secrole, and they commenced an active research by digging in many places around, Their labours were rewarded by the discovery of several excavations filled with an immense number of flat tiles, having representations of Boodh modelled upon them in wax. It is said by the writer's authority, a gentleman to whose taste and talents the European world is indebted for information relative to India of the most interesting nature, that there were actually cartloads of these images found in the excavations before mentioned ; many were deposited in the museums, and collections of private individuals, but whether they were ever made the subject of a descriptive account seems doubtful, there being at least no public document of the kind.”</p>
+<p>Explorations of a more scientific nature were inaugurated by sir Alexander Cunningham, the great pioneer of Indian archwology and the first Director-General of the Archwological Survey of India. The researches which he carried on at his own expense from December 1834 till January 1856, aimed chiefly at an examination of the three large stipas, The Dhamékh was opened, but yielded nothing but a stone slab inscribed with the Buddhist Creed which he found at 3 feet from the top and ascribed to the 6th century.* He concluded that the monument itself belonged to the same period. Cunningham further rediscovered the stone trough found by Jagat Singh’s workmen in January 1794 and left by them on the spot, He was thus able to verify the exact find-spot of the Buddhist relics excavated forty years before. An examination of the Chaukhandi did not lead to any results, beyond establishing the fact that, in all probability, that monument, like the Dhamekh, was a simple memorial tower and not a relic stfipa like the one exploited by Jagat Singh.</p>
+<p>A curious find made by Cunningham consisted of a collection of some sixty statues and bas-reliefs which he found packed together in a small room near a monastery and temple explored by him to the north-west of the Dhamékh. He concluded that the whole of these sculptures had belonged to the neighbouring temple and that they were secreted during a time of persecution when the monks were obliged to abandon their monasteries and take refuge in the mountains. This explanation seems very plausible and we may even hazard a conjecture as to the time when the supposed persecution took place. Some of the collection of sculptures thus discovered bear dedicatory inscriptions in Gupta characters and we imay perhaps surmise that they were immured for safety’s sake at the time of the Hun invasions which swept over the Gupta empire in the beginning of the 6th century of our era, These sixty sculptures were also presented to the Asiatic Society and are now preserved in the Calcutta Museum. Some forty sculptures which remained behind together with most of the carved stones found by Cunningham, were used by a utilitarian-spirited official of the name of Davidson to strengthen the Barna bridge. The Reverend Sherring in his well-known book The sacred city of the Hindus mentions that, “in the erection of one of the bridges over the Barna {viz., Duncan's bridge}, forty-eight statues and other sculptured stones were removed from Sarnath and thrown into the river, to serve as a breakwater to the piers; and that in the erection of the second bridge, the iron one, from fifty to sixty cartloads of stones from the Simath buildings were &amp;employed.”</p>
+<p>The next systematic excavations, following those of Cunningham, were carried on in 1851-52 by Major Markham Kittoe, “ Archwological Engineer" to the Government, who was then employed in designing and constructing the Queen's College. On his departure for Kurope in January 1853, he took with him his notes for the purpose of writing from them an account of his explorations. But, owing to his continued ill-health and early death, the report remained unwritten. The sole information, therefore, which we possess of Kittoe’s researches is contained in some brief quotations from a letter to Cunningham, which are embodied in the latter's report. First of all Kittoe excavated a large edifice to the west of the Dhamékh, which on account of the oceurrence of pestles and mortars, the explorer concluded had beena Hospital; but there can be little doubt that it is @ monastery of the usual type, consisting of a quadrangle formed by four rows of cells built along the sides of an inner courtyard, In reality, Kittoe excavated only this court, and it was not until 1908 that the excavation of the so-called Another large Convent was brought to light in 1852, It is situated to the south of the so-called Jagat Singh stipa and possibly had some connection with this edifice. It should be remembered that usually each large stiipa has a monastery attached to it for the accommodation of the monks in charge of the sacred monument,</p>
+<p>Kittoe further unearthed a large number of small stiipas grouped round the Dhamékh. “I have laid bare chaityas wpon chaityas,” he wrote! to Cunningham, “ four and five deep built one over the other.” Everywhere the explorations left on his mind a most vivid impression of a great final catastrophe by fire which had been the end of the famous Deer-park.</p>
+<p>After Major Kittoe’s departure m January 1853, his excavations were continued first by Mr. E. Thomas, ¢.3., a judge and coin collector, and then by Mr. FitzEdward Hall, Professor at Queen’s College. Brief accounts of their diggings were published in the Proceedings of the Bengal Asiatic Society. The sculptures and other objects found by them were kept. in the compound of Queen's College and now form part of the Sarnath Museum collection, Owing to long exposure to the weather they have become blackened, except those few which, on account of their inscriptions, were preserved indoors, [t seems that Mr. Hall’s excavations were again continued by a certain Dr. Butler, but of his work no account is available, About 1865, Mr, C. Horn, c.s., “explored Sarnath, and his finds went to the Caloutta Museum. _ There is also the mention of the discovery of a Buddha image at Sarnath in December 1877, by Mr. A. Rivett-Carnac,? c.s., but it is not known what has become of this find. I may mention here that m 1856 the Government acquired the site of Sarnath with the ruins from Mr. Feryusson, an indigo planter, but it wasn of until November 1900 that a custodian was appointed to take care of the ruins,</p>
+<p>Thus for more than a century the site of Sarnath was explored by antiquarians and exploited by contractors, and after all their depredations it might well seem that the mine had been exhausted. This, however, was far from the case; and the greatest discoveries of all were still to come. In fact, it appears now that the excavations hitherto described had mainly served the purpose of removing the upper and latest layers. thus opening the way to strata of greater antiquity and importance,</p>
+<p>After an interval of half a century had elapsed since Major Kittoe's exploration, the site of Sarnath drew ¢he attention of Mr. F, O. Oertel, then Executive Engineer of the Public Works Department at Benares, In the construction of a road connecting the stte with the highway to Ghazipur, a beautiful and well preserved image of Buddha was<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">11</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">12</a></sup> found—a sure indication that the sacred soil of the Deer-park had not yet yielded up all its treasures. With the sanction and co-operation of the Archwological Department, Mr. Qertel then started regular excavations which he carried on during the cold season of 1904-05, partly under his personal supervision and partly under that of the District Engineer, Rai Bahadur B. B. Chakravarti. Their labours were rewarded by discoveries of the greatest value,</p>
+<p>Immediately to the north of the ill-fated tipa of Jagat Singh, there was a mound which up to that moment had remained unexplored. Fifty years before, it had already attracted the attention of Major Kittoe, who surmised that it concealed a fourth large stipa but who apparently made no attempt to verify his conjecture. It was against this tumulus that Mr. Oertel directed his main attack. It soon became evident that the mysterious mound contained no slipa but the remains of a large temple, probably the main shrine of the whole site. At the back of this temple was found the Agoka column and its wonderful lion capital in the same position in which it was left by the vandals who threw down this mighty memorial of the great: Emperor,</p>
+<p>Apparently the explorer had struck the very centre and nucleus of the ancient Deer-park—the actual spot where the Buddha was believed to have sat when he delivered his Sermon on human suffering, It was evident that for many centuries devotees had vied to honour and adorn this most sacred place, for images, bas-reliefs and inscriptions were found heaped up here in remarkable numbers, The total harvest reaped in the course of one season’s work consisted of 476 pieces of sculpture and 41 inscriptions,</p>
+<p>Owing t#(Mr, Oertel’s transfer to Agra the excavations were not continued int we next cold season. But in 1907 the work was resumed under the personal supervision of Dr, J. H. Marshall, Director-General of Archwology, assisted by Dr. Sten Konow, Mr. W. H. Nicholls, Pandit D. R. Sahni and Mr. Chakravarti. Dr, Marshall's excavations, which covered a larger area than any of the previous explorations, served to convey for the first time a clear idea of the general topography of the rite and of the relative positions of the large groups of buildings comprised in it. Whereas former explorers had exposed the numberless stipas and shrines covering the southern half of the site, it now appeared that the northern half was once occupied by a series of monastic buildings separated from the southertf group by a heavy wall running east and west. In the ruins of these monasteries finds of sculptures were naturally far leas numerous than in the “ Stipa and Temple area,” Yet the number of sculptures and Inseriptions found in 1907 was by no means small, nor was their artistic and historical value insignificant.</p>
+<p>There was, therefore, ample justification for further research in the year following when Drs, Marshall and Konow continued the exeavation of the “ Monastery area.”’ Here, as in the “Stipa area,” buildings were found m strata of different periods, One convent excelling in carved brickwork was found at the surface and belongs to the period immediately preceding the final destruction of the Deer-park. At a much lower level three more monastic quadrangles were found apparently belonging to the early Gupta or Kushina period. A main point established by Dr. Marshall's researches is that under the Gupta emperors the Convent of the Wheel-of-the-Law must have enjoyed great prosperity and that both Buddhist religion and Buddhist art were still in a very flourishing condition during that period. It ts true that “ the good Law " enjoyed no longer royal patronage ' as in the days of Aéoka, the Maurya, or of Kanishka, the Kushina ; but the power and influence of the Buddhist Community must still have been very considerable in those days.</p>
+<p>Another interesting fact which was proved by these explorations is that the Convent of the Wheel-of-the-Law still existed in the middle of the 12th century. As year after year the Sirnith excavations continued to yield a rich harvest, of sculpture, inscriptions and minor antiquities, the question how.t6 preserve these priceless relics of the past seriously engaged the attention of the explorers, An open sculpture hall built by Mr. Ocrtel in 1905 to shelter his finds, soon proved utterly insufficient. It was then proposed by Dr. Marshall to found at Sarnath a local Museum which would contain all the treasures unearthed on the spot. The advantages of such an institution for purposes of study and research were evident, and accordingly the proposal was approved by the Government of India and the necessary funds provided from Imperial sources.</p>
+<p>The building (Plaie I), which was completed in 1910, was designed by Mr. James Ransome, late Consulting Architect to the Government of India. It is to be noted that the building, as it now stands, forms only one-half of the complete design, the intention being to build the other half when further finds demand additional accommodation, The guiding idea of Mr. Ransome’s design was to provide a building, simple and suitable, which both in its plan and in its decoration would express to some extent ita association with the art treasures it was meant to house. He elected, therefore, to follow the general arrangement of an ancient Buddhist Convent of which Sarnith has produced several<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">13</a></sup> examples. Such buildings, a8 we saw, consisted of rows of cells grouped along the four sides of an inner courtyard with verandahs in front of the cells, For the purposes of a museum the rows of cells had to become sculpture galleries, but for the rest the main idea of a Buddhist convent is well rendered by Mr. Ransome's Museum in its finished state. It may be remarked that the chapel of the Monastery which is invariably found right opposite the entrance is here represented by the large central hall which enshrines some of the largest and finest sculptures of the collection and which may, therefore, be well regarded 48 a sanclum Sanctorum,</p>
+<p>Since the explorations at Sarnith have been resumed on systematic lines and with signal success, the site of the ancient Deer-park attracts again an ever-increasing number of visitors, not only Buddhist pilgrims, but also lovers of art and antiquity from East and West. In the autumn of 1905 Sarnath was honoured by a visit of Her Royal Highness the Princess of Wales, now the Queen-Empress,</p>
+<p>During its short existence the new museum has already won the favour of all visitors, In December 1910, when the work of arranging the sculptures had just been started and only some of the larger pieces had found their places in the central hall, the Museum was inspected by Their Excellencies Lord and Lady Minto, and in February 1912 the collection, which had then been completely arranged, was viewed by the present Viceroy and Lady Hardinge.</p>
+<p>Uh.—The Sculptures.</p>
+<p>The oldest and at the same time the finest piece of sculpture found at Sarnath is the lion-capital (Plate IV), which once crowned the column of Asoka and now occupies the place of honour in the central hall of the Museum. “The capital,” Dr. Marshall writes,’ “ which measures seven feet high, is of the Persepolitan bell-shaped type, surmounted by four magnificent lions sitting back to back with a wheel between themsymbolizing the law of the Buddha which was first) promulgated at Sarnath. Beneath the lion is a drum ornamented “with four animals in relief, viz., a lion, an elephant, a bull and a horse, separated from each other by four wheels, The four crowning lions and the reliefs below are wonderfully vigorous and true to nature, and are treated with that simplicity and reserve which is the keynote of all great master-pieces of plastic art. India certainly has produced no other sculpture to equal them.”</p>
+<p>In my account of the Deer-park (page 5) I have already mentioned the curious monolithic railing found in the southern chapel of the</p>
+<p>Benarea Gazeticer, Allahabad, 1p, pages id £. ig Main Shrine, and it is not unreasonable to expect that a closer examination of the lower strata of the Sarnath site will bring to light further relies of the earliest periods of Buddhist art. Besides the remarkable pieces already mentioned, the remains of the Maurya and Sunga period, so far recovered, are relatively few. Among the antiquities of a somewhat later date a sculpture of great interest is the finely carved capital No. D (g) 4 (Plate V) of the first century B.C, On one side is represented a horseman mounted on a prancing horse and on the other an elephant carrying two men—a mahawt and a standard-bearer. An interesting feature are the Perso-Ionic volutes and palmettes carved on the sides, This capital was found in 1907 not far from the north-west corner of the Main Shrine, four feet nine inches below the concrete floor surrounding this building.</p>
+<p>I may also mention the posts of an Andhra railing (Plate V1) found by Dr. Marshall in the following season to the north-east of the Main Shrine. Each pillar is carved on one face (the corner posts on two adjoining faces) with various symbols such as a sacred tree decorated with garlands, and the trident (tris#la) which indicates the three jewels (triratna), namely, the Buddha, the Buddhist Law (Dharma) and the Buddhist Community (Saigha). We notice the latter symbol also combined with the Wheel-of-the-Law (Dharma-chakra) on the top of a pillar of the Persepolitan type. Of special interest are the representations of buildings found on these railing posts. Most common is the “ipa, or telic tower, surrounded with a railing and decorated with an ‘mbrella, streamers and garlands, Besides, there are a chaifya hall and 4 hermit's hut to which reference has already been made.</p>
+<p>It will be noticed that in these early sculptures the Buddha image is never represented. This fact, which has also been established with regard to contemporaneous monuments in Central India and elsewhere, is not easy to explain. I may refer the reader to M. Foucher’s study of the beginnings of Buddhist art.’ It is evident that the presence of the Buddha was indicated by certain symbols and some of these symbols referred particularly to the main events of his life. The tree indicated his Enlightenment (bodiv), the wheel his first preaching of the Law (Dharma) and the stipe his final extinction (nirvdva). Consequently these symbols were associated in particular with the localities where those three great events had taken place. This explains why Asoka selected the wheel to crown his great pillar at the Deer-park of Benares.</p>
+<p>It is true that in an inscription of the 12th century found at Sarnath (above page 7) it is said that Queen Kumara-dévi, the consort of Génvinda-chandra of Kanauj, restored an image of Buddha called the Lord of the Wheel-of-the-Law, as it existed in the days of Agcka. The<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">14</a></sup> tesults of archeological research, however, point to the fact that in the days of Aétka the Brddha image hed not yet teen called into existence. Created by the Greco-Fectrian sculptors of the ancient Gandhaira country (the Peshawar district and surrounding territories), it was first introduced in Mathura (talgo Muttra), and thence was carried (o the centres of Buddhist worship in the Gangetic plains,</p>
+<p>This theory derives strong support from a find made at Sarnath in 1905 in the course of Mr. Oertel’s excavations. It consists of a colossal stattie No. B (a) 1 (Plate VII) which, as stated in the inscription, represents a Bcdhisattva, in all likelihood (he Bedhisattva, in other words Sakyamuni before his attaining Buddhahood. The lion between the feet of the image scenis to convey an allusion to his epithet Sahkyasiniha, “the Lion of the Sikya race.” Apart from a few fragments, this Fodhisattva is the oldest image found at Sarnath and the inscription it bears states that it was erected in the third regnel year of the great king Kanishka, who was the most Freminent ruler of the Kushina dynasty. There are two circurstances which render it highly probable that the statue in question was carved at Mathura, which was 4 great centre of sculptural] art during the Kushana rule. The waterial is not the buff-coloured stone of the Chunar quarries, of which all other Sarnath sculptures are made, but it is the red sandstone of Mathura, Besides, the denor of the image, Friar Pala, as the inscription says, is also mentioned in a Buddhist sculpture found at Mathura.’ There is, therefore, much reason to suppose that the art of image making was brought to Simath from that city in the days of the Kushana kings.</p>
+<p>Now, if we compare with the Pédhisattava statue of Friar Bala, another similar image (No. B (a) 2) mede of Chunar sandstone, we recognize in the latter a first attempt of the local artijans to imitate the newly introduced representation of Sakyamuni. It must be admitted that neither the example nor the copy can be said to reach any high degree of artistic merit. The attitude of these Pi dhisattvas is singularly stiff and devoid of grace and expression. That the same sculptors who produced these clumsy figures possessed great skill in purely decorative carving is proved by the grand stone parasol (Plate VII I) which once overshadowed the inscribed Pédhisattva statue, ee a ee ee</p>
+<p>From the fact that the Bedhisattva of Friar Bala and other statues of the same period were sheltered by stone umbrellas we may, perhaps conclude that in those days image shrines were little known in India. As has been noticed above, the earliest inscriptions found at Sarnath, which speak of a temple, belong to the Gupta period (4th or 5th century<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">15</a></sup> A.D.) It is true that on one of the railing pillars of about the lat century B.C. a building is shown which might be called a shrine. But it contains no figure and as it has the type of a “leaf-hut”’ (parnasala), it is most probably meant for a hermit’s hut, unlesa we may identify it with the famous Gandhaku/i of the Jétavana in which the Buddha used to dwell. There are two points in which the images of the Kushipa period betray their western origin, namely, the indication of the drapery and the halo. The drapery is treated in a very schematic fashion and plainly shows the thorough ‘Indianization’ of the Greco-Buddhist styles, as found in the sculptures of the North-West. The halo is another feature derived from Hellenistic art. It will be noticed that the examples. of the Kushina period are perfectly plain but for a simple scalloped border along the edge. This is especially noticeable on the statuette No. B (6)1. It is, of course, possible that these haloes were originally decorated in colours, for it is still plainly apparent that the Bedhisattva of Friar Bala was originally painted, the robe red or orange-coloured like the actual Aashiya robes worn by Buddhist monks, and the body gilt m accordance with the texts which extol the splendour emanating from the Buddha, But the halo, of which only a few fragments were recovered, retains no trace of having originally been painted.</p>
+<p>The Gupta period (c. 300-600 A.D.) marks a revival of purely Indian civilisation. Under the mighty patronage of indigenous rulers the arta of the country flourished. Though none of the Gupta emperors is known to have embraced Buddhism, their strong rule must have greatly benefited that religion also. The Convent of the Wheel-ofthe-Law enjoyed great prosperity in those days, as is evident from the exuberance of sculptural remains dating back to that epoch. Indeed, the great majority of the sculptures preserved in the Sarmath Museum belong to Gupta times.</p>
+<p>The Buddha figure of this period, though undoubtedly a direct descendant of the Kushana image, shows a new and purely national development and, indeed, represents a new type which in artistic merit is infinitely superior to its predecessor. Some of the Buddha statues of this period, by their wonderful expression of calm repose and mild serenity, give a beautiful rendering of the Buddhist ideal. The indication of the drapery having been almost wholly discarded, the monastic robes are merely marked in outline, On the contrary, the halo encircling the head of the Master becomes lavishly ornamented with floral and foliated ornament. Evidently the real significance of this “ circle of light” (Sanskrit prabha-ma*dala) was completely forgotten. The Gupta sculptors thus went far to eliminate or modify those features</p>
+<p>See page 3 above. which in the Kushiva period still indicated the foreign origin of the</p>
+<p>Buddha image.</p>
+<p>The most splendid example which the Sarnath Museum possesses is undoubtedly the seated Buddha image (Plate X) which was the first sculpture discovered by Mr. Oertel in the course of his excavations and which through numerous reproductions has become known to all lovers of Indian art. It shows the Buddha in the act of preaching his famous sermon of Benares. This is indicated by the peculiar position of the hands (known as that of turning the Wheel-of-the-Law or dharmachakramudré) and more particularly by the wheel and the two deer carved on the pedestal,</p>
+<p>We have seen that, from the beginning, the Wheel was the symbol of the Buddhist Law and that, consequently, it was used particularly to indicate the first turning of the Wheel-of-the-Law or, in other words, the Buddha's first sermon at Benares. In order to indicate the sermon in the Deer-park more precisely two lying deer or antelopes were placed one on either side of the wheel symbol.</p>
+<p>After the Buddha image had been called into existence, it became possible to give a still more direct rendering of the first sermon. Yet the symbolism so dear to the Indian mind was not wholly discarded, not even by the Greco-Bactrian sculptors of Gandhara, however classically inspired. They show us, indeed, the Buddha seated cross-legged under a tree attended by his first five converts (Kaundinya and the others) seated in like manner and surrounded by numerous deities who witnessed the scene.! But in front of the Buddha we discern the ancient wheel symbol placed on a little pillar between two miniature antelopes. The Buddha is shown either in the act of “ turning the wheel” or raising his right hand in the attitude which in Gupta and mediwval iconography indicates the granting of protection (Sanskrit abhayamudra),</p>
+<p>The sculptors of Mathura closely followed their brethren of Gandhira, It is only in the Gupta period that we find the preaching Buddha portrayed in that peculiar attitude or mudra which is regularly found in the Sarnath sculptures. This mudra (called the dharmachakra-mudra) was known in Gandhara, but there it appears to be exclusively associated with the great Miracle of Srivasti.</p>
+<p>It will not be out of place to say a few words about these mudras which play such a prominent part in Buddhist iconography2 In sculptures of the Gupta period, when apparently they had become definitely fixed, we find the following represented :—</p>
+<p>(a) The abhaya-mudra or attitude of granting protection (lit.</p>
+<p>“absence of fear or danger’) ig expressed by the right<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">16</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">17</a></sup></p>
+<p>hand being raised at the level of the right shoulder with the palm of the hand turned outwards. The left hand usually clasps the end of the upper robe turned round the left arm so as to form a kind of sleeve. This mudré is found both in standing and seated images, It is particularly common in the Kushina period.</p>
+<p>(6) The varada-mudra or ‘ gift-bestowing’ attitude consists of the right arm being stretched out downwards with the open palm of the hand turned to front. This mudri ia only associated with standing figures.</p>
+<p>(c) The dhyana-mudra or attitude of ‘ meditation’ is rendered by the two hands being placed in the lap one over the other.</p>
+<p>It, occurs only in seated images.</p>
+<p>(¢) The bhamisparfa-mudra or ‘ earth-touching attitude’ marks the moment when the Buddha, assailed by Mira the Evil</p>
+<p>One, called on the Earth to bear testimony to his pious acts in his previous existences. It is, therefore, used in particular to indicate the badii or enlightenment which immediately followed the * temptation,’ as Mara’s assault is commonly called. The image in the Great Temple of Bodh</p>
+<p>Gaya is shown in this position of “touching the earth.”</p>
+<p>The Buddha is invariably seated and sometimes the foliage of the Bodhi tree (Ficus religiosa) is shown over his head.</p>
+<p>I may add that very often the miniature figure of the Earth goddess holding up a treasure vase (in Sanskrit she is called</p>
+<p>Vasundharé or ‘ wealth-carrier *) is shown under the Buddha’s outstretched right hand. (Plates [X and XII, a.)</p>
+<p>(e) The dharmachakra-mudra or attitude of * [turning] the Wheel-ofthe-Law.' The two hands are held in front of the breast, the thumb and fore-finger of the right hand being joined while touching the middle finger of the left hand. The</p>
+<p>Buddha is invariably seated, The attitude in question, as we have said, indicates the act of preaching and is particularly associated with the first sermon in the Deer-park (at least in Sarnath sculpture) and with the Great Miracle of</p>
+<p>Srivasti when Buddha was seen preaching in different places simultaneously.</p>
+<p>We have seen that the first sermon in the Deer-park is further denoted by the wheel-and-deer symbol which usually occupies the centre of the pedestal. The five converts also are no longer shown on the same level with the preaching Buddha as was the case in Gandhira; but, together with the wheel and the deer, they have been relegated to the pedestal. Often a sixth figure is added, either to represent the donor of the sculpture or simply for the sake of symmetry.</p>
+<p>Thus the Buddha image becomes all-important and such additional figures as once formed an essential part of some scene of his life have become 80 much reduced in size and subordinated in position, that they are nothing more than a cognizance Indicating to which particular event in the Buddha’s career the sculpture refers,</p>
+<p>Whatever reasons the earlier Buddhists may have had for not portraying the founder of their religion, so much is certain that, as soon as the Buddha image had been created by the Indo-Bactrian sculptors of the North-West, it was received enthusiastically and multiplied in endless numbers through the piety of the faithful. The monks had to yield their cells to the images of the Master. Special chapels were attached to the monasteries and grand temples were built on the spots once hallowed by his presence. Not only did the sanctum contain his effigy, often of gigantic size, but images were placed in the outer niches both of temples and relic towers. The Buddha image, more and more stereotyped, was degraded to a mere decorative device, 5;</p>
+<p>Among the Grweo-Buddhist sculptures of Gandhira we find, side by generally described as Badhisattva images, but it is an open question whether they represent the Bodhisattva (namely, Sakyamuni before his attaining Enlightenment), or some of the numerous Bédhisattvas whose cult had become more and more prominent among the Buddhists. However this may be, there is no question that in the princely figure holding an alabastron in his left hand we may recognize Maitréya, the future Saviour of Buddhism.</p>
+<p>In the Gupta period to which most of our Sarnath sculptures belong, the cult of the Badhisattvas is very pronounced. Besides Maitréya, it is in particular Avalokitesvara, “ the Lord of Compassion,” who is represented by many an image, In his head-dress he wears a miniature effigy of his spiritual father Amitibha, ‘ the Buddha of boundless light,’ seated in the pose of meditation, Avalokitésvara usually holds a lotus-flower (padma) in his left hand whilst his right is stretched out in the pifti Mie ee bestowing ’ attitude. Sometimes beneath his outstretched hand we notice the emaciated figure of the préta (Tantalized Spirit) Sichimukha (or, ‘ Needle-mouth *) who intercepts the drops of nectar flowing from the fingers of the Great Compassionate (Plates XII, 4, and XUT, b.)</p>
+<p>A still further development in the history of Buddhism is illustrated by the numerous images of deities, of which the Sirnith excavations have yielded so many Specimens. The worship of these gods and goddesses, no doubt, formed a part of the popular religion of India at an early stage, in fact it may in many cases go back to pre-Buddhist times. But only at a comparatively late date were they admitted to the Buddhist Pantheon and received their place side by side with the Buddhas and Bodhisattvas, Several of these godlings, with the weird and terrific shapes with which popular taste has endowed them, seem out of place at the side of the placid Buddha. Their introduction, no doubt, marks a process of degeneration which we find continued and more pronounced in Tibet,</p>
+<p>The images of this type found at Sirnith belong mostly to the medieval period. They often have many arms, sometimes also many faces, including those of animals, One of the most popular deities of Indian Buddhiam is the god of wealth, Vaiéravana or Jambhala, whose image is regularly found in Buddhist monasteries, strange and incongruous though it may seem in the abode of Friars vowed to poverty. Side by side with the god of wealth we find a goddess of fertility, eg., in the curious group No, B (e) 1 (Plate XV, «) excavated by Dr. Marshall in 1908. The god with his protruding eyes and tusks, in his stark nikedness exhibiting his corpulent deformity, wearing cobras instead of ommaments and trampling on a prostrate figure, is a worthy prototype of those demoniacal nightmares which are so favourite a subject in the Lamaist art of Tibet.</p>
+<p>His female companion, no doubt Vasudhari, the goddess of plenty, bears a less repulsive aspect. We find her also portrayed separately in a headless statuette No. B (/) 19 (Plate XV, 5) excavated by Mr. Oertel. The most popular of goddesses is, certainly, Tari, who like Avalikitesvara shows her gracious disposition towards mankind by her right hand being stretched out in the ‘ gift-bestowing ' gesture. In her left hand she holds a flowering stem of the blue lotus (utpala), A typical example of mediwval sculpture is the standing Tari, No. B (/) 2 (Plate XIII, a), who with her luxurious form and elaborate ornaments closely corresponds to the ideal of female beauty extolled in the erotic poetry of medieval India, The figurine of a Dhyini-Buddha (apparently Akshobhya) introduced in her head-dress indicates her connection with Buddhism, A more pleasing effigy of Tara is found in the well preserved statuette, No. B(/)7 (Plate XVI, a), which shows the goddess seated on a lotus ower in the * graceful pose * (lalitasana). A female attendant is leaning against her left knee and an adoring figure with a censer projects from the base. I may note that in Buddhist, as in Christian plastic art, we often find the donor or donors represented in miniature size at the feet of the deity.</p>
+<p>A deity of a leas pleasing appearance is the goddess of Dawn, Marichi or Vajra-varahi, ‘the she-boar of the thunderbolt.’ She has three faces, one of which is a boar's head, and a corresponding number of hands in which she wields various weapons. She stands in the archer’s attitude on a chariot drawn by seven boars, The last-mentioned feature reminds us of Sirya, the Sun-god, whose chariot is drawn by saven horses, evidently an allusion to the seven days of the week. In Tibet the goddess Vajra-varihi is still worshipped as r Dorje Phagmo, a literal ie) the translation of her Indian name. (Plate XVIL, 5.)</p>
+<p>As the Buddhist pantheon increases and the divine images multiply, we notice a constant decrease in sculptures relating to the life of the</p>
+<p>Buddha. The Greco-Buddhist school of Gandhara produced an Infinite number of scenes illustrating almost every incident in the Master’s career. But already in Mathura we find these scenes reduced to a very restricted number, and from the Gupta period onwards there are hardly any, except the four great and four minor events of the Buddha’s life which become more and more stereotyped. Many of the larger Buddha images relate in reality to one or other of the eight main scenes, as is indicated both by the peculiar position of the hands and by some attendant figures or symbols. We have already pointed out that the latter have usually become very subordinate, both in size and position, with regard to the image of the Buddha,</p>
+<p>Among the sculptures of the Gupta period we find high slabs divided his first sermon and his death (Plate XIX, a). The birth scene invari. ably occupies the lowermost panel and the death the one at the top, the slab being crowned by a little chaitya, an evident reference to the worship of the Buddha’s relics, In the beginning of this introduction we have pointed out that the places where the four main events were supposed to have taken place have from early times been the ureat places of Buddhist pilgrimage,</p>
+<p>Already in the Gupta period the representations of the four great scenes are treated in a very stereotyped fashion, but the slabs still show a considerable amount of detail. Sometimes we find each main Scene combined with some closely allied events which are placed in the same panel. It is very curious how in this manner the Indian sculptors, after having adopted from their Greco-Bactrian brethren a civision of various scenes in clearly partitioned panels, gradually reverted to the primitive method of the earliest school, namely, that of crowding a nutaber of consecutive scenes in one Panel. The fragment No, © (a) 2 Nativity, but also the Conception (Miya’s dream) with the elephant descending, and the first bath of the future Buddha by the Nagas or snake-gods, Nanda and Upananda. The second panel contains scenes relating to the Great Renunciation and in the third panel we find both the scenes of the Enlightenment and of the First Sermon shown side by side, A sculpture of special interest is No. C (a) 3 shown in Plate XIX }. It will be noticed that it consists of eight panels arranged in two vertical Tows of four each. The four great events are shown in the two bottom and two top panels whilst the inner panels portray the four minor scenes, namely, the descent of Buddha from heaven, the great miracle of Sravasti, the presentation of a bowl of honey by a monkey and the subduing of the wild elephant, Naligiri. For a detailed description of this unique sculpture I may refer the reader to M. Foucher’s excellent study which has appeared in the Journal Asiatique for 1909.</p>
+<p>One of the eight scenes on this slab could be proved to represent the great miracle of Sravasti, which enabled M. Foucher to recognize the same subject on a number of other bas-reliefs. The Sarnath Museum contains several specimens, one of which [No. C (a) 6] is shown in Plate XXI. The Buddhist scriptures relate how Buddha in order to confound the heretical teachers, gave a great exhibition of his miraculous powers in the presence of King Prasénajit of Sravasti. His main feat, that of showing himself simultaneously in different places, is rendered by the repetition of Buddha figures in the sculpture whilst a corpulent personage shown beneath seated on a little stool and supported from behind by an attendant appears to be one of the rival teachers. Sometimes King Prasénajit is also shown, his royal rank being denoted by an umbrella-bearer and by an elephant.</p>
+<p>Another of the minor scenes, of which the Sirnith collection possesses several replicas, is the Buddha's descent from the Trayastrinnga Heaven, where he had preached the Law to his mother. According to the texts, the Buddha alighted at Sankaéya (modern Sankisa in the Farru'habid district of the United Provinces), While descending by a triple ladder, he was accompanied by the gods Brahma and Indra (or Sakra). Both in Buddhist art and literature we notice the tendency to make the gods of the Brahmanical Pantheon subservient to the Buddha. In the Sarnath sculptures representing this scene the triple ladder has disappeared !; we find Buddha standing in the ‘ pift-bestowing’ attitude between Brahma and Indra, the former carrying a fly-whisk or chowrie (Sanskrit chamara), and the latter a parasol held over the head of the Buddha. The sculptors could, indeed, in no way render the subordination of the great Hindu gods to the Buddha more obvious than by placing them at his sides as his satellites carrying the two chief emblems of sovereignty.</p>
+<p>The two remaining minor scenes, the feeding of the Buddha by the monkey and his subduing the wild elephant, seem to have appealed little to the sculptors of Sarnath, whereas in the later school of Magadha (Southern Bihar) these two scenes are by no means uncommon.* The<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">18</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">19</a></sup> reason of such local predilections it is difficult to explain. . Nor would it be easy to say why a scene like Indra’s visit to Buddha in the Indra- Saila Cave, one of the most favourite subjects of ‘the sculptors both of Gandhara and Mathur, is totally absent at Sarnath.</p>
+<p>In this connection [ wish to draw attention to the two capitals, Nos. D (7) 5-6, waich were found by Mr. Oartel at the entrance of the Main Shrine. Each is carved with four scenes amonz which we notice some well-knowa subjects such as the Buddaa's Nirvaja, Tae subjects of these carvings are not, however, the four main and the four minor scenes, as we might have expected. On one side of one capital we find Buddha seated in meditation in front of a huge cobra whose expanded hood forms a canopy over the Master’s head. It is, no doubt, the Naga king Muchilinds, who sheltered him during a thunder-storm shortly after his having attained Buddhahood. Considering the scarcity of legendary scenes at Sarnath, it is not a little curious to meet here with a subject which, as far as I know. is not treated anywhere else in the Buddhist art of India proper.</p>
+<p>On the other capital we meet with a curious scene which I am unable to identify. It shows some wild animal on a prostrate human figure which it seems to be in the act of devouring, while behind a low wall three female spectators are partly visible. The figure in the fore-ground would suggest the Jitaka of the tigress (Sanskrit vyéghri-jataka), 1.¢., the story of the future Buddha, born as a Brahmanical ascetic, giving his body to feed a hungry tigress. But on this assumption the three females in the background would remain unexplained, Besides, among scenes of the life of the Buddha as Sakyamuni, auch a story of one of his previous existences would. have been rather out of place.</p>
+<p>Here let me observe that the jitakas which were such a favourite subject of the earliest school are almost totally absent among the sculptures of the Gupta period found at Sarnath. 4 very noticeable exception to this rule is afforded by the beautiful door Liatel (No. D (4) 1; Plates XXII, a, and XALV-XXIX) excavated by Dr. Marshall in 1908, on which we find four bas-reliefs relating to the story of Kshantivadin, ‘the preacher of forbearance.’! Tne ascetic of this name—in reality the future Buddha—bore with the greatest patience the most cruel treat ment inflicted on him by Kalibu, the king of Benares, who, annoved at the holy man preaching to his dancing girls, caused his limbs to be cut off one after the other. This is clearly shown in one of the four bas-reliefs, whilst in another the saint is apparently portrayed in his divine state as a Bodhisattva adored by five worshippers. The remaining two<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">20</a></sup> evidently represent the king's dancing girls, whose regard for the old ascetic was the cause of their royal master's wrath, At either end of the lintel we notice an effigy of the god of wealth recognisable from his corpulence and from his attribute—the money-bag. His presence in Buddhist sculpture has already been commented on above (page 23).</p>
+<p>It would be impossible in a short treatise like the present to discuss the various decorative designs of which the Sarnath excavations have yielded so rich a harvest. They deserve a special study. Here I wish only to draw attention to a few pieces such as the lintel fragment No, C (b) 9 (Plate XXII, 6) of the Kushana period, which shows a remarkable variety of ornament. It is, moreover, interesting on account of the bas-relief showing a stitpa worshipped by an elephant and by a fabulous heing—half man, half bird—in which we may recognize a kinnara, It will be noticed that the dome of the sacred monument is encircled by a string of three-headed cobras. This makes it highly probable that we have here a representation of the Stapa of Ramagrima, the only one of the eight original relic-towers which remained undisturbed by Asoka, on account of its being guarded by the Nagas or snake-gods.</p>
+<p>A very frequent decorative device is the leogryph, originally a lion used as a bracket to support the projecting ends of the bar in the back of a throne. Gradually the animal becomes more and more phantastical, as will be evident from some very fine examples of the Gupta period in the Sirnith Museum, Nos. C (6) 1-2 (Plate XXII). The animal is sometimes provided with horns, wings and a tail which give it a dragonlike appearance. Not unfrequently it is mounted by a youthful rider who gradually develops into a warrior armed with sword and shield. The leogryph is then raised on the back of an elephant and sometimes we find both the animals mounted by two warriors who seem to be in the act of fighting each other. It has been supposed that the lion standing on the elephant has some symbolical meaning such as the jriumph of Buddhism over Brahmanism. But more probably it is simply a production of Indian phantasy which has produced a still more luxuriant growth of the leogryph ornament in the Dravidian art of Southern India and in the Lamaistio art of Tibet.</p>
+<p>J. Pu. VOGEL</p>
+<p>Catalogue of the Museum of</p>
+<p>Archaeology at Sarnath.</p>
+<p>AXTHE LION CAPITAL OF ASOKA.</p>
+<p>fA 1.—Capital! of Aséka Column (ht. 7’; width across the abacus 2' 10°). The lower portion, 2’ in height, has, as usual, the” shape of a bell decorated with conventional petals in Persepolitan style. They are sixteen in number. The necking above the bell is circular in horizontal section and has a torus moulding with plain surfaces’ The middle portion, which is fashioned into a circular abacus resembling a common drum, 1’ 14" high, is decorated with four wheels, of twenty-four spokes each, in high relief. The ends of the axles are left rough, from which it may be surmised that they were originally covered with caps probably of precious metal, This is proved by the existence of three fine holes pierced into the rim of each axle, into which metal pins were evidently ingerted to keep the caps in position. The spaces between) the wheels ate occupied by the figures of un elephant, a bull, a horse and a lion, following each other from right to left in the direction of the pradakshina. Three of these animals are represented as walking, the horse as running at full gallop. These figures are all more or less damaged, but they are wonderfully life-like and their pose graceful,</p>
+<p>The abacus is surmounted with figures of four life-sized lions placed back to back, so that only the fore-parta are shown. They are each # 9" high. Two of them are in perfect pitservation. . The heads of the other two were found detached and have been refixed. The upper jaw of one and the lower jaw of the other were not recovered. In place of eye-balls some sort of precious stones were originally inserted into the sockets, as is clearly shown by the existence of very fine holes in the upper and lower lids, which received thin iron pins to keep the jewels in position. One such pin still remains in the upper lid of the left eye of one of the lions.</p>
+<p>The capital was carved out of a single block of sandstone but is now broken across just above the bell. It was originally ERE a wheel (chakra), the symbol of the Buddhist Law, supported on-a short<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">21</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">22</a></sup> stone shaft.! The latter was not discovered, but its thickness can be estimated from the mortice hole, 8” in diameter, drilled into the stone between the lions’ heads. Of the wheel itself, four small fragments were found. The ends of thirteen spokes remain on these pieces. Their total number was presumably thirty-two. &gt;</p>
+<p>The capital is one of the most magnificent specimens of art that have yet been discovered in the country. The accuracy of delineation and the feeling of symmetry which pervade every part of the sculpture are not met with except in the few sculptures on the other pillars of Aéoka, which have come down to us.</p>
+<p>The material of which the capital is made is a black-spotted buff-coloured sandstone from Chunar, but of a much finer grain than the Chunar stone used in the construction of houses in Benares and its neighbourhood.</p>
+<p>Of the shaft on which this capital originally rested four large fragmente were discovered. In addition to these there is the lower portion, about 15’ in height, which is standing in site and bears three inscriptions. The earliest one which is a record of Asoka himself is an edict against schismatic monke and nuns who are threatened with expulsion from the Sangha or Buddhist Church. This epigraph originally consisted of eleven lines, but the first three have disappeared with the exception of the first two syllables of the first and second lines and the major portion of the third, which were recovered on three small detached ente of the shaft. The remaining portion is in excellent preservation.) The epigraph runs as follows ® :— oe bo</p>
+<p>. Pafalhiputd*)..... ye kéna-pi® sarighé bhétav® &amp; chur khé</p>
+<p>_[bhikhis vd bhikhulni 0% sarighar bhakhati* 8 odatani dus[a ni sanhnandhapayiya anavasasi</p>
+<p>5. avasayiye (I*] Hévarh iyarh sdsané bhikhu-sarnghasi cha bhikhuni-sarnghasi cha virhnapayitaviyé [1*]</p>
+<p>6. Hévam dévinai-piyé aha (1*). Hédisa cha ika lipi tuphakavitikarh hued ti sarhsalanasi nikhita [1*]</p>
+<p>. Thain cha lipin hédisam=éva updsakanantikan nikhipatha [t*]</p>
+<p>Té pi cha wpaisaka anupdsatharn yaou<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">23</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">24</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">25</a></sup></p>
+<p>8. gam=éva sdsanar visvansayitavd [I*] Anupdsatha cha dhuviyd tkiké mahimat? pdsathayé</p>
+<p>9. yal Gamer sésanar wisvarhsayitavé Gjinitavé cha [1*] Jvatak? cha tuphikam ahalz</p>
+<p>10. savata vivisayitha twphz éténa viyarjanéna [I*] Hémzva sovisu kéfa-vigavieu dena ll. viyarjantna vivdsdpayatha [11*)</p>
+<p>Translation.</p>
+<p>“ His sacred Majesty King Piyadasi .......... at Pita{liputta) Bee ee es The Chureh is [not] by any one to be divided. But whosoever, monk or nun, shall break up the Church, shall be made to don white robes! and made to dwell in another dwelling.* Thus should this command be brought to notice in the Order of monks and in the Order of nuns.</p>
+<p>“Thus saith his sacred Majesty. One such edict bath been inscribed at the place of assembly in order that it may be near you. And even such an edict ye must inscribe for the laity. And the laity also should come on the Sabbath-days in order to be inspired with faith in this edict. On every Sabbath-day regularly shall each superintendent (of the Law) come to the Sabbath service to be inspired with faith in this Order and to learn it.</p>
+<p>ee ee ee</p>
+<p>* And as far as your district [extendeth] ve must everywhere make {the edict] known according to the letter thereof. So, too, in all fortified towns and provinces, ye must cause it to be made known according to the letter thereof.’*</p>
+<p>The second inscription, which consists of a single line, 4’ 8" in length, is of the Kushina period and reads ® ini 5 ale a's stare rpirigeyhé rajia Afvaghishasya chatari¢# savachharé hémata-pakh? prathamé divas? dasamz..4,..... “In the fortieth year of Rajan Asvaghdsha,® in the first fortnight of winter, on the tenth OMY ies emis ais at</p>
+<p>The third inscription also consists of a single line, 1° 9° long, but it is inscribed in characters of the early Gupta period.* It reads as follows :—</p>
+<p>Alcha jryyanam Salmmi}tiyinan parigraha Viitsiputrika nari,<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">26</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">27</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">28</a></sup><sup id="fnref:p50-4"><a class="footnote-ref" href="#fn:p50-4">29</a></sup> “Homage of the masters of the Sammitiya (7) sect (and) of the Vatsiputrika school.” This epigraph is of interest as it ehows that the Vitsiputrikas were a branch of the Sammitiya school. The Sarviistivadins,’ whose name is met with on the railing in the southern chapel of the Main Shrine, must have flourished side by side with the Sammitiyas at Sarnath in the early Gupta period. In the time of Hiuen Theang, the great convent at Sarnith was entirely in the possession of the Sammitiya sect.</p>
+<p>The identification of this column is still an open question? It is tempting to identify it with the column seen by Hinen Theang in front of the st#pa built by Asoka, It is highly polished and conforms well with the following description left by that traveller: “ The stone is altogether as bright as jade, It is glistening, and sparkles like light." The fact of its being situated in what was undoubtedly the most important portion of the ancient saighérama of Sirnath aleo pointe in the same direction. The main objections to this identification were *ummed up in 1807 by Dr. Marshall4 in the following words : “‘ But even here we are not absolutely sure of our ground, for the Chinese traveller says that the column was 70 feet or thereabouts in height, while the one discovered could not have been more than 50, and, on the other hand, he eays nothing of Aédka in connexion with it, nor doce he mention either the inscription or the magnificent lion capital, which must have been an exceptionally striking feature. Again, if this is the column referred to by Hinen Theang, where is the stone wtipa “in front of which it stood!" In the present state of our knowledge about Sarnath it is impossible to answer these objections. It may be hoped that future excavations will throw light on the problem. The column was exposed by Mr, Oertel in 1904-05. The capital and the broken pieces of the shaft were found lying on the concrete terrace around the Main Shrine between the stump im sifu, and the western chapel. It follows, therefore, that the column was overthrown about the 10th, 11th or 12th century A.D. That this ruthless act was perpetrated by a determined iconoclast ia shown by the fact that the column was destroyed right down to the floor which surrounded it at that time. The lower seven lines of the Asoka edict escaped this fate because they were then not visible. Pl. IV.<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">30</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">31</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">32</a></sup></p>
+<p>B.—IMAGES.</p>
+<p>Svikca Perron. B 1.—Two fragments of a male head, which fit together (ht. 8";</p>
+<p><em>Scan pages 21–51 of the <a href="https://www.indianculture.gov.in/rare-books/title=Catalogue_of_the_Museum_of_Archaeology_at_Sārn.../nid=2564086">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p21-1">
+<p>The Book of the Grea! Decease in Buddhist Suttas translated from Pali by T. W Rhys Davide (Sacred Books of the East, Vol. X1j, Oxford 1441, oa ff.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>The name explained by Fa Hien. Record of Huddhistic kingdoms (transl. Legge). page 04, and by Hinen Teiang, Buddhist records of the Western World (transl. Beal), Vol, LI, pages [Skt.]&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>A Pali inscription incised on af ent of ahold stone timbrelia, fomnd at Sarnath in 1907 to the weat of the Main Shrine, gives the text of Buldha‘s first sermon, It # Nb. D (ec) 1 of the Musenm Colleotion, Ch A. [Skt.] for 1000-07, pages if</p>
+<p>? The Buddhists of Ceylon celebrated the 250th sinniversary of the Preaching of the first sermon in A.D, bE, = "It is interesting that the Buddhist hooks speak of a difference in the Community</p>
+<p>nling certain questions of discipline which led to the secon! Council being held at Vaidali in the time of Ad@ka.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Cy. F (dp below.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Boal, Buddhist Records of the Weatern World, Vol. U1, page 46.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>No, 8 (c) 1 of the Museum Colleetion.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Ep. Ind., Vol. XI, pages 20 ft. two urns in the vicinity of Benares ” is interesting enough to be quoted in full.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>A. 8. B, 1004-05, page 74.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Asiatic Researches, Vol. V (1796), pages 131 {. and Vol. IX, page 203,&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Anderson, Catalogue, Pant Hi, pages 28.4. 0A Proposal to transfer this object and the inscribed «lah found in the Nhamekh stipes to the Sarnath Muscura w, the Trustees of the Calcutta Musoum at being against the letter of the law Pome bY ? R Elliott, Views in India, etc., Vol, 1, pages 7 f 24. 8. B., Vol I, page 111. 1 foel inclined to assign the epigraph a somewhat later date—the 7th or perhaps the Sth century,&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>t 4.8, R., Vol. 1, page 126.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>Proc. A. 8. B.. 1877, page 68&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>‘In the course of the excavations of 1008 the Jower half af a Buddha statuette waa found which, as appears from the inscription, was dedicated by one Kumimgupta. Dr. Konow mentions the possibility that the Gupta Emperor of that name was the donor, but both the absence of any tithe and the insigniliount character of the gift #eem to militate against such an assumption,&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>A. Fouchor, Les déluts de Fart bouddhique in Journal Asiatique, 10,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Friar Hala aleo dedicated a Eédhisattva statae at the Jétavann near Srivnsti, It is alep mode of red rardstore ard ix Very similar to the Sarnath imoge. The ancient city of Srivasilard the ne hbouring Jétavans are marked by the twin sites of Sahéth Maheth on the borders of the Bahisich and Gonda districts of the United: Provinces,&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Oj. E. B. Havell, Indian sculplure tnd pataliun. London, 1908. Plate IX.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Oj. A. Foucher, Tconographie bouddhique, Paris, 1900, pages 63&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>The only sculpture in the Sirnith Maseum, which retains » remnant of the ladder, is C (a) 18 where the Buddha stands on the top of a stair of five steps.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>There is ote sculpture (C (o) 8], found at Sarnath, which represents the offering of a bowl of ea he the monkey. But it is made of Gaya stone and probably was brought from that place.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The AMnitedd-jitaka is No, &#36;13 of the Pali vollection, Of. The Jataka (ed, Fausbill), Vol. IL, pages 39-42 (transl. ec. Cowell): Vol, IT, P 28-20, In ite Sanskrit version the # occurs in tha Ja LE +&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>4. 3. RB. for 1004-06, , 69 and PL. XX,&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>The late Dr. Bloch in 2..D. Mf. G., Vol. ee (1908), pp. 653f., conjectured that</p>
+<p>ul iva, Siirya and (perhaps) the goddess Durgi, whose vjhanas ont ar and that, consequently, they are meant to indicate the aubordin..tion of these Brohmanical gods to B and his Law. ‘This theory, however ingenious, has tittle to Support it, and it seems much more Probable that-theee animals—the four “noble beasta™ (makdjdnéya) of the Buddhista—are merely decorative, They occur aleo on moon-stones in Ceylon. [Ed.]&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Lions carrying a wheel also occur at Sanchi.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Vide Vogel, Ep. Jud., [Skt.] p. 168 ef seg. and facsimile ; Venis, J. A. 8. B., N.8., Vol. TIT, 1907, p. lef aeg.: E. Sonart, Comptes rendus des stances de 1’ Académie dea Inscriptions ef Belles Lettres, 1907, p. 25 ef ecg. A. M. Boyer, J. A., 10th Serica, Vol. X (1007), p. 110 ef aeg.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>‘The sylinbles y# bina occur partly on one fragment and partly on another. Both ee eeetts however, fit together precisely and the reading in the transcript is quite # The @ stroke of Bhd is quite distinct,&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Viz., be will bocomo # layman. ‘The Buddhist clergy the present day wears ornge-coloured aecipn 2 poten. “ ee =&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Viz., in a place which is not o residence for the clergy. ia dag iol atc</p>
+<p>ror readings o ithonal words at the end of this epigraph, which were not included in the etam prepared for Dr. Vogel, and which fi notion by Professor Venis, wee J. B.A. S., 1912: pp. WLaDE Two brought to&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>It is not known who this ruler was, [t is noteworthy, however, that his name with the title of rajam also occurs on an inscribed fragmentary slab, D (1) 1 of the same will be noted that the tual teacher of Kanishka j&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-4">
+<p>Ep. Jnd., VII, bags tnd facaiva tie. was also called Advaghdsha,&#160;<a class="footnote-backref" href="#fnref:p50-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>4. 8. [Skt.] for 1906-07, pp. 94-97.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>C/. Introduction, p. 5.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>Boal, Auddhiat Records of the Wealern World, II, Be 46, 4H. RB. Nevill, Benares, a gasetteer, being Vol. [Skt.] of the diatrict gasetivera af the United Provinces of Agra and Oudh, pp. 345-362,&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="b-images.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. B.—Images">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. B.—Images
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
