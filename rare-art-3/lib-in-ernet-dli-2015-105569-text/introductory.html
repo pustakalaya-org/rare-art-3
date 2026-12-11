@@ -1,0 +1,576 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-in-ernet-dli-2015-105569-text/introductory.html">
+<link rel="prev" href="abbreviations.html">
+<link rel="next" href="i-the-jatakas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTORY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introductory_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Guide To The Sculptures In The Indian Museum (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introductory.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introductory_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="i-the-jatakas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I. THE JATAKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-scenes-from-the-life-of-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. SCENES FROM THE LIFE OF THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-buddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III. THE BUDDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-the-bodhisattvas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. THE BODHISATTVAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-hariti-and-panchika.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. V. HARITI AND PANCHIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-miscellaneous.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. MISCELLANEOUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="short-bibliography.html" class="md-nav__link">
+<span class="md-ellipsis">
+SHORT BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="numerical-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+NUMERICAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="numerical-index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+NUMERICAL INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introductory_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introductory">INTRODUCTORY<a class="headerlink" href="#introductory" title="Permanent link">&para;</a></h1>
+<h2 id="introductory_1">INTRODUCTORY<a class="headerlink" href="#introductory_1" title="Permanent link">&para;</a></h2>
+<p>number of fine stucco heads obtained by J. C. Delmerick! in 1870 from near Peshawar. These might have come from the Shah-ji-ki-dheri Stipa, excavated years afterwards by the Archeological Survey of India, In 1883, Major H. H. Cole* carried out certain excavations at Sanghao, twenty-two miles to the north of Mardan and made an interesting collection of sculptures and architectural pieces in its neighbourhood, from the ruined monasteries of Koi Tangi and Nathu. Some of these were presented by the Punjab Government in 1886; and in 1895-96, a large number of additions were made by A. E. Caddy,? principally from a site known as Loriyan Tangai on the northern slope of the Shahkot Pass in the Swat Valley. In addition to these a few specimens were also received as loan in 1922-23 from the Archeological Survey of India. They were excavated at Taxila, Sahribahlol, Charsadda and Takht-i-Bahi. The Greek historian Herodotos records that the Hisrorzoat Gandharians (the Gandarot) supplied their contingent *#T08rEzor to the army of the Persian Emperor Xerxes in his AC#=MENIaNS, invasion of Greece. The people of Gandhara are Gumegs. axp mentioned also among the subject nations in the Behistun inscription (519-511 B.C.) of Darius. Together with Bactria in Northern Afghanistan this province was incorporated in the Achwmenian Empire, and it was probably from here that Iranian influences penetrated into Gandhira. The discovery of an<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">2</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">3</a></sup> Achemenian inscription in Taxila proves that Gandhara came into intimate touch with the Iranian zone. Such motifs of the Early Indian School as the winged lions, human-headed bulls and the stepped merlons, some of which reappear in Gandhira art, testify to this early contact. The Persian rule was supplanted by the Greek asa result of the conquest of Alexander the Great (325 B.C.). But the Greek supremacy over Gandhara did not last long after his death. A treaty between Seleukos Nikator of Syria, one of Alexander’s generals who succeeded to bis Asiatic possessions, and the Indian king Chandragupta Maurya, concluded about 305 B.C., fixed the Hindukush as the limit of the Greek kingdom of Syria and brought Gandhira within the dominions of the Maurya Emperor. The province so remained up to the time of his grandson Asoka in whose inscriptions it figures as a frontier territory. About 205 B.C., Diodotos I, a Greek adventurer, made himself independent in Bactria, and about the same time another independent kingdom was founded in Parthia by Arsaces.. With the decay of the sovereign power of the Mauryas and their successors, the outlying frontier provinces including Gandhara gradually became absorbed in the Greek kingdom of Bactria in‘ the second century B.C. From copper and silver coins the names of as many ag thirty-three Greek kings have been recovered. These coins are thoroughly Hellenistic in style and execution, and the figures of kings and divinities appearing on them are characterized by features traditional of the Schools of Praxiteles and Lysippus.t<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">4</a></sup> In Gandhiara, the Greeks were superseded by the SoyrHo- Sakas or Scythians (1st century B.C. and A.D,), aoemes AND nomadic horde from Central Asia. Maues, the first king of this dynasty and his immediate successors copied Greek coinage, but the figures on their issues lack freshness and animation, and the Greek qualities gradually fade away, making room for ‘ barbaro- Hellenic,’ Indian and Iranian elements, The Indian deity Lakshmi, or her precursor, appears on the money of the Scythian king Azilises in the same form as on the Bharhut Railing, and Siva with his bull appears on the coins of Gondopheres. On those of the latter and his family, who were probably of Parthian origin, there occur portraits of kings bearded and diademed, resembling the portrait heads of Parthian princes. The Scythians or Scytho-Parthians were driven out of their territory by the Yue-chi, another nomadic horde from Central Asia, in the first century A.D. The Kushan branch of the Yue-chi tribe under their king Kujula Kadphises took possession of Gandhéra and the Kabul Valley. The third king of this dynasty, the celebrated Kanishka, embraced Buddhism and became one of its greatest champions. But his coins, as well as those of his son Huvishka, are an eclectic series on which there occur figures not only of the Buddha but also of a host of deities of other religions, Zoroastrian, Hindu and Greek. The Sakas and the Kushans, who were of Iranian stock, could hardly boast of a superior culture when they came out to India. They became necessarily the cultural debtors of the Hellenized Romans and the Indians with whom they entered into close relationship by trade and conquest.</p>
+<p>The Kushéns held Gandhira from the first century onwards, until the final extinction of their power by the White Huns or the Epthalites who overran</p>
+<p>Northern India in the fifth century A.D.</p>
+<p>As its history shows, the province of Gandhara, GanpHARA—s MEETING GROUND situated on the north-western fringes of India, natuoF CIVILIZATIONS rally became the meeting ground of at least three civilizations—Indian, Greek and Iranian. The result was the birth of a hybrid culture that found its expression in an eclectic school of art, employing a technique</p>
+<p>+ unquestionably borrowed from the Greek and Roman masters, but modified according to Indian requirements. As proved by the latest discoveries in</p>
+<p>Afghanistan, Iranian influence found its way into</p>
+<p>Buddhist art on the frontiers of Central Asia, between the third and fifth centuries A.D., when the Sassanians weretuling over Bactria. Likewise, during the same period Iranian elements influenced the Buddhist art of Gandhara, as in the earlier Achemenian times.</p>
+<p>The classical elements,’ so characteristic of this art, CrassicaL are manifest in a variety of motifs and technical details. ELEMENTS IN</p>
+<p>These elements, as we have already remarked, first GANDHARA ART appear on coins in the figures of kings and deities in the second century B.C., during the rule of the Greek kings of Bactria and India. But no Hellenistic sculpture or architectural specimen of this period has yet come to light. The earliest examples showing Hellen-<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">5</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">6</a></sup> the Scytho-Parthian dynasties had established themselves in Gandhira. The examples include a temple with Ionic columns having a front porch, a sanctuary and a back porch as in classical temples, and a shrine with its facade decorated with Corinthian pilasters and pedimental fronts of Greek and Roman buildings. During the Kushan times, in Taxila, the Corinthian, or rather the modified Corinthian, capital is frequently CORINTHIAN met with, but the Ionic capital as well as the pedimental front is totally absent. Henceforth, throughout Gandhara, in the majority of the buildings, the Corinthian capital becomes a regular feature, being very often treated also as a purely decorative motif. In the substitution of the Corinthian for the Ionic, and in the universal use of the former, we see a process that is in evidence also in Roman architecture, as in the temple of Apollo at Pompeii restored in the first century A.D., and in the temples of the age of Augustus generally. The Corinthian capital of the Gandhira type seems to have been widely spread, as it appears in the monuments of Baalbek and Palmyra in distant Syria.t A close relationship to the Roman, rather than early Hellenistic, is indeed evidenced by the architecture of Gandhara. Some of its capitals (as for instance those from Jamalgarhi) show detached flowers above the volutes and human figures (Buddha, etc.) amidst acanthus foliage. The former element is found at Palmyra (1st century A.D.) and the latter, in buildings of the period of Augustus and at the Baths of Caracalla (217 A.D.). Buddha figures in acanthus foliage in the 1¥Fouchor, A. @. B. G., tome I, p. 234. details of Corinthian capitals occur again at Ahin Posh Stiipa in Jalalabad in Afghanistan. This Stipa may be assigned to about the date of Sabina, wife of Hadrian (117-188 A.D.), whose coins have been discovered among its foundation deposits! Other examples of Somm tTYProaL contact with Greco-Roman art are furnished by a MOTIFS number of motifs and patterns, borrowed alike by the Early Christian art of Western Asia and the Buddhist art of Gandhara from this common source. There are the frieze of garland-bearers, the marine horse, the tritons and the marine deities, all having their close parallels in Greco-Roman art.? The undulating garland carried by boys in different poses is taken from a similar garland carried by Erotes or Cupids. &lt;A frieze of this pattern dating from the time of Constantine (307-37 A.D.) has often been cited as a parallel. The fine examples of bearded Atlantes with well-developed muscles from Jamalgarhi have been thought to be reminiscent of the Pergamene School. A bearded Silenus, supporting the stage of the Athens theatre* (circa Ist century B.C.), may also be compared in this connection. Beardless and crude specimens of Atlantes from Gandhira, which possess very little of the classical feeling, should be ascribed to the late Kushan or even the Gupta period. A well-known example of the classical influence is Vajrapani, the thunderbolt-bearer, whose figure must have been copied from a Zeus, and often from a Herakles, an Eros, a Hermes or a 1Cf, Kennedy’s remarks, Journal of the Royal Asiatic Societ 1913, p. 372, n. 1 ond pp. 377-78. f v »<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">7</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">8</a></sup> Dionysos. This influence is also traceable in some of the figures of Paiichika in which he is fashioned as an Alexandrian youth Another interesting parallel is afforded by some of the reliefs representing the birth of the Buddha. A female figure appears in these dressed in Hellenistic style, holding a palm branch in ‘her left hand. She can be no other than the Victory goddess, as depicted on the Arch of Constantine. An earlier and a more apposite parallel occurs in a relief recently discovered at Dura-Europos in Syria (159 A.D.).2 Some of the vine-stem patterns of Gandhara also closely follow Greco-Roman originals. A. frieze in the Indian Museum (No. 174)§ shows a vine-stem knotted into five circles, each containing such motifs as a boy plucking grapes or a goat. This may be compared with a Palmyran example, as also with a representation on a sarcophagus from Sta-Costanza of the fourth century A.D. Lastly, mention may be made of the Bachchanalian groups: one such relief in the British Museum shows the exposed hind part of a female, who is seated slightly turning to the right. This has its exact analogy on a pedestal set up by Domitius (Ist century B.C.), the grandfather of Nero.’ These parallels do not necessarily help us to determine the date of the Gandhara School, But they do suggest<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">9</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">10</a></sup></p>
+<p>that it was affiliated more to the Greco-Roman! than to the earlier Hellenistic phase which is illustrated almost solely by the finer class of the Indo-Greek coins, Socrozs oF</p>
+<p>The classical influences that largely moulded the INFLUENCE</p>
+<p>Buddhist art of Gandhara in its later phases came from the eastern borders of the Roman Empire, as a result of the brisk intercourse established between</p>
+<p>Rome, Western Asia and India in the Ist century A.D.</p>
+<p>The first stream of influence might have come from</p>
+<p>Antioch, the chief Hellenistic city of Syria, during the reign of the Seleukid kings, and in this spread of</p>
+<p>Hellenism Bactria must have played a leading part.</p>
+<p>Later influences, operating during the Kushan period, probably came from Palmyra, Baalbek, Dura-Europos and other Greek colonies in Syria which flourished between the first and third centuries A.D.</p>
+<p>The Greco-Roman origin of the art becomes evident TECHNICAL also from a consideration of certain technical aspects ASPECTS OF GANDHARA of the reliefs illustrating the stories of the life and RELIEFS pre-births of the Buddha. The principal expedients adopted by the Greco-Roman artists in dealing with plastic form in relief, from first century B.C. onwards, are here fully utilized. A definite attempt is made towards the realization of the idea of perspective and to create a pictorial illusion in relief. The figures, when occurring in groups, are delineated on different planes. In the earlier examples the front rows of<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">11</a></sup> figures are fashioned almost in the round, while the back rows are left flat, so that they may not cast any shadows on the background, This is seen for instance in No. 99 illustrating the Buddha’s decease. It is graded into no less than four different planes and the lower parts of the front row of figures are completely isolated from the background, although the upper parts are connected with it. The light and shade are so well controlled in this relief that it conveys the impression of a painting rather than a sculpture. The treatment of shadow in the reliefs of the Gandhira School is particularly reminiscent of the Graeco-Roman, for instance the reliefs on the Arch of Titus (about 80 A.D.).1 The gateway of the city disposed of sideways, a8 appearing on this Arch, has its exact analogy in Gandhara, for instance in our relief No. 2 representing the Dipankara-Jataka. Later examples of the School suffer greatly in depth: the gradation of the reliefs into different planes is poor and unconvincing, the front and back rows are all left flat, and as a rule high relief is not attempted in the compositions. This difference between the earlier and later reliefs may be realized if we compare Nos, 1 and 2 of the Museum, both depicting the Dipankara story, of which the former is decidedly the earlier example. The story of the Buddha’s life, it need hardly be ograry oF stated, was the principal theme of the Gandhara Buppwa Iuaan artists. It may be remembered in this connection that in the earlier Indian schools the Buddha is never represented in human form, his presence being indicated merely by symbols. In Gandhira, however,<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">12</a></sup> we are face to face with his human representations. The iconic Buddha type, which most probably evolved here and was in course of time adopted in Af ghanistan, Central Asia, China, Java and other countries of Asia, furnishes again a vivid example of the classical influence. The head of the Gandhara Buddha is fashioned like that of Apollo, and in the standing representations he is robed in a thick garment reaching below the knees. The right hand frequently projects out, balanced by a part of the garment, and the left hand hangs down clutching its hem. The folds of the cloth are indicated by horizontal and parallel curves in relief. This robe is so much like the Roman toga and is executed in a manner so much like it that there can hardly be a mistake as regards the origin. Such treatment of drapery with the characteristic folds, as well as the peculiar pose of the right hand, was common in the statuary of the last days of the Roman Republic, and figures draped like the Buddha occur onthe Ara Pacis of Augustus (13 B.C.).2 This drapery style was borrowed also by Early Christian Art; a standing figure of Christ resembling the Gandhira Buddha in drapery and pose appears on a fourth century sarcophagus from Constantinople.® A similarly draped figure of a priest with his right hand projecting out of the robe is found also in a relief from Dura- Europos.4 40f, E. Strong, Art in Ancient Rome, Vol. I, pp. 102-3, figs. 105, 107-109.” , pp ye alan G. 8., Pl. 82.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">13</a></sup> The earliest datable representation of the Buddha Earrrest BuppHA occurs on a casket found inside the relic chamber at BaPRzseyrations Bimaran in Afghanistan, where it was deposited along with some freshly minted copper coins of Azes IT (end of the Ist century B.C.) and an inscribed steatite vase.2 Another datable, but later, representation appears on a casket from the Stiipa at Shahji-ki-dheri, belonging to the reign of Kanishka? In this connection we have to take into account the finer technique and less debased style of the Buddha and other figures of Bimaran as compared to those of Shahji-ki-dheri, and also certain archaic features in the paleography of the Kharoshthi inscription on the steatite vase. The Bimaran figures have proportionate bodies, their drapery and features are in general well executed, and on the whole they make a nearer approach to Hellenistic prototypes than the dwarfish and stumpy figures on the Shahji-ki-dheri casket. The ogee-shaped<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">14</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">15</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">16</a></sup> arches, beneath which the Bimaran figures are made to stand, occur also on the facade of the shrine at Sirkap in Taxila of the Saka-Palhava period. Not a single Buddha figure has yet been discovered that can be assigned to an earlier epoch. Indeed, the aureole or halo of the Gandhira Buddhas, which represents a circle of light, the prabhd-mandala, is not in favour of a date earlier than the first century B.C. Light emanating from the head of a deity in the form of a halo does not appear until about this time in classical art. In India, radiate figures of divinities occur on some of the later Indo-Greek coins, radiance being shown by a circular array of dots surrounding the head. This is very prominent in the figure of Artemis on the issues of the Scytho-Parthian king Maues (Ist century B.C.). Buta fully developed halo appears around the Buddha’s head for the first time on the Bimfran casket, and next on the coins of the Kushan kings Kadaphes and Kanishka, All available evidence points therefore to the conclusion that the Gandhéra type of Buddha evolved prior to the time of Kanishka, but not prior to that of the Scytho- Parthian dynasties; so that tentatively we may place its origin in the first century B.C. There is no doubt that Buddha images began to be manufactured in larger numbers during the two centuries that followed when the Kushins were ruling over Gandhara.2<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">17</a></sup> Side by side with images of the Buddha we find in Bopmsatrvas Gandhara representations of a class of beings known s ‘Bodhisattva’ who do not appear in the earlier schools. Prince Gautama had to pass through innumerable existences in order to attain the stage of Enlightenment (Buddhatua). In all these stages, prior to his becoming a Buddha, he is to be regarded as a Bodhisattva—which means, ‘one whose essence is perfect knowledge’, or ‘one whose intentions are fixed on perfect knowledge’ 7.¢., ‘ who is on the way to Enlightement’.1 For the attainment of Buddhahood a Bodhisativa must practise the six virtues (pdramitas), viz., compassion (karuna), morality (sila), patience (kshéinti), energy (virya), meditation (dhyana) and knowledge (prajfd). Besides Gautama, there are superhuman Bodhisattvas who are supposed to have very nearly attained the stage of Enlightenment. Prominent among them are Avalokitegvara, Mafijuéri, and Maitreya, the Future Messiah who like the Buddha is also destined to preach the Law. The comparatively large number of Bodhisattva Bopmsarrva figures which Gandhara art produced is quite in keep- outt ing with the importance attached to the career of a Bodhisattva (Bodhisativa-charya) by the Mahayana School of Buddhism. The cult of Bodhisattva aims not at Nirvana or final emancipation, but the good of the entire humanity. This no doubt served as a stimulus to the imagination of the Gandhara artists, and equal, if not greater, emphasis was laid on the first part of the Buddha’s life—on the acts and gestures of the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">18</a></sup> Buddha to be. Thus Bodhisattvas including Gautama claimed increasing attention, and the distinguishing mark of the aureole they have in common with the Buddha shows that they were definitely given the position of divinities, TREATMENT OF</p>
+<p>In the iconography of Gandhira, as elsewhere, the Boputsatrva Bodhisattvas are treated as a class of princely figures FIGURES wearing elaborate ornaments. Some of their features, for instance, the muscular treatment of the body and the moustache, clearly point to foreign influence. Their drapery, however, consisting of a loin-cloth and a scarf, is quite in the Indian style, and shows hardly, if any, such influence, unless it be in the treatment of the folds, The delineation of the head, which almost always bears ornaments, is much more complicated than that of the Buddha. The remarkable variety of their head-dress and jewellery is well DRAPERY, ORNAillustrated in our collection. The heads display in the MANTS, ETO. case of figures without turban, wavy tresses descending on the two shoulders. Over these tresses adorns an ornament looking something like a tiara, Then there are the ear-ornaments, such as pendants, etc. Around the neck and breast are worn four different necklaces and chains of varying designs and sizes, one overlapping the other. The right arm bears a broad amlet; this is also worn on the left arm, but being under the scarf it can be seen only in outline. In the patterns of the jewellery we can often detect an ‘animal style’?<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">19</a></sup> two griffins, and the lion-head terminals and clasps of necklaces. It is possible that these animal motifs were borrowed from Iranian Central Asia which supplied similar ones (e.g. the dragon) to China, and to the Scythians of South Russia as well as their successors, the Sarmatians, in the first and second centuries A.D. Another equipment which these Bodhisattvas possess is a pair of sandals of the Grecian style, 7.e, open leather shoes with ornamental straps, but a few, and these are probably later examples, show knobbed wooden sandals (kashthapaduka) of the Indian fashion. It should be noted that the Bodhisattvas never wear the peculiar shoes of the Kushan type, as represented in the well-known statue of Kanishka and on the coins of Kanishka and Vasudeva, although the dress and jewellery of the images are presumably copied from those of contemporary local princes. In later Mahayana iconography, the types of the Drerurenrtarion Bodhisattvas, ¢.g., Maitreya, Avalokitegvara and Maiiju- OF f BODHISATEVA éri, have all become fixed, they being recognizable ~~” from their respective attributes and different positions of hands and fingers (mudrd). The characterization of these divine beings can be traced to the Gandhara School.1 Some of the figures seated cross-legged in meditative pose, with hands placed on the lap, may be recognized as those of the Bodhisattva Gautama. The clue to the identification is furnished by certain representations of the Ploughing Scene or the First Meditation in which he appears in this pose.?<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">20</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">21</a></sup> The jewelled flask or alabastron held by some of the Bodhisattvas suggests that they represent Maitreya who has frequently this attribute in later art and in the Gandhira representations of the Seven Buddhas, eg.,ina relief found at Muhammad Nari Again in No. 91 from Loriyan Tangai described below, the Buddha is flanked by two seated Bodhisattvas, one of whom holding a manuscript may be identified with - Maiijugri and the other carrying a bunch of flowers with Padmapani or Avalokiteévara.? Maitreya and Avalokiteévara can be distinguished also by their coiffure and turban respectively. Maitreya, who does Grz00-RomAN not wear a turban, has flowing locks frequently with a AFFINITIES large loop above the head, not unlike the heads of some Greco-Roman statues of Apollo and Artemis. Avalokitegvara on the other hand appears with a turban-like head-dress studded in front with a jewel. Tn the present state of our knowledge it is not possible Darzp to attempt a chronology of the products of the Gan- Sourrrurgs dhéra School, much less date any of the specimens with precision. Some of the sculptures no doubt bear inscriptions in Kharoshthi characters which mention certain specific years, as for instance the Buddha from Loriyan Tangai in this Museum (No. 254) dated in the year 318.4 But the era being unspecified in all cases there is no means of ascertaining as to how best these years should be equated. Another headless statue of the Buddha, which comes from Palatu D heri<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">22</a></sup> in Hashtnagar and is now in the British Museum, is dated in the year 384, and an image of Hariti from Skarah Dheri in the Lahore Museum! bears the date 291. The first two dates are referred by Foucher to the Seleukid era calculated from 312 B.C. and the last one which he takes to be 179, to the Saka era of 78 A.D. According to him, therefore, the years 179, 318 and 384 are equivalent to 257, 6 and 72 A.D., respectively. Independently, the Skarah Dheri image must be assigned to a comparatively late date inasmuch as it represents a very much debased style. Judging from pedestals the other two sculptures have also to be regarded as illustrating a decadent style, although not as decadent as that of the Skarah Dheri image. On the Loriyan Tangai pedestal, Corinthian pilaster of a much conventionalized type is used as a motif of decoration, which shows that its date must necessarily be placed at least after the first quarter of the first century A.D., when pillars of the Corinthian order came to be recognized for the first time as a typical ornament in Roman architecture. Again, the writing on this pedestal presents features which preclude the possibility of its being regarded as a specimen of the Kharoshthi of the Pre-Kushan period. Under the circumstances it would seem reasonable to refer the year 318, as well as the years 291 and 384 to the Malava era of 58 B. C., the<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">23</a></sup></p>
+<p>SS i fo eae ae Re same reckoning that is presumably used in the Taxila inscriptions of the years 78, 134 and 186. The Loriyan</p>
+<p>Tangai image should accordingly be placed in the third century A.D. ConsIDERATIONS</p>
+<p>But the number of inscribed and dated pieces being oF SrYLe AND limited we have eventually to fall back upon the evi- TRomyiquy dence of style and technique in a chronological study.</p>
+<p>This task is made infinitely difficult by the intensely stereotyped character of the sculpture. What is possible, therefore, is only a broad classification, until we know more of the School and can study its examples in a stratified order in scientifically conducted excavations.</p>
+<p>Here we shall confine ourselves to the Buddha and</p>
+<p>Bodhisattva images and take note of only a few leading points, In some of the Buddhas we can recognize an idealistic tendency which consists in fashioning the head after the Apollo type, while in others a realistic tendency which endows the figure with Indian features,</p>
+<p>It has been generally assumed, and not without reason, that sculptures showing the former tendency which pre-serves the Greek type? are older, although the practical application of this formula is rather difficult. An image of the Buddha from Takht-i-Bahi in the Berlin</p>
+<p>Museum and another in the Guides’ Mess at Mardan have often been cited as examples of this idealism.? ‘Both are typically Hellenistic in treatment, and in the ‘ ‘opinion of Foucher, the sculpture from Mardan cannot be iy placed later than the first century B.C. The majority \: of sculptures of the early Kushan period discovered at</p>
+<p>‘Takht-i-Bahi and other places conform more or less to</p>
+<p>‘the type represented by these specimens. Of this</p>
+<p>-early type of images, however, there is hardly any in our collection. Most of the sculptures, as we shall see when we examine them in detail, are specimens of the {: later and transitional types. The history of Gandhira pi sculpture is one of gradual Indianization, which set in { about the third century A.D., a process that in the end ; practically overpowered and deadened the art. With ; the passing away of the Great Kushins, the North- * ‘western artists, for want of patronage and lack of \: ‘training, could neither follow the older artistic tradi- 5 ‘tions, nor adapt themselves to the newer currents that 5 “were now moulding, transforming and enlivening Indian 3 art. So far as stone sculpture is concerned, the</p>
+<p>‘Gandhara School at this stage produced merely crude, lifeless and stereotyped copies of earlier examples. i ‘There are specimens in the Indian Museum (for i instance, Nos. 365-372) which testify to the utter 5 ‘degradation that Gandhara sculpture had attained * probably about the fifth century A.D., and later, when in the interior of India sculpture and other plastic arts.</p>
+<p>were passing through a glorious stage of efflorescence.</p>
+<p>The process of Indianization occasionally led to the Transrrfowan development of such slim forms as those represented FHas™ by the seated Buddhas, Nos. 334 and 336, and the standing Buddhas, Nos. 256, 257 and 337. They mark also a departure from the old Hellenistic prototype, inasmuch as they show hardly any influence of the Apollo ideal. The comparatively smaller faces of these figures, instead of conveying an awe-inspiring: serenity and proud grandeur, reveal a certain amount. of weakness and lack of force, the aim of the artist evidently being to portray the influence of penance and asceticism over human body. These slim figures with minute faces may be said to mark the transition from the Kushin to the Gupta period and are probablynot earlier than the third century A.D. Either along. with, or at a date slightly earlier than these slim. figures, which become later a feature of the sculptureof the Gupta period (e.g., at Sarath), are found also.</p>
+<p>Beery inh cig a class of stoutish and stumpy figures with faces unusually heavy and cumbrous. These latter are un-- doubtedly the work of the copyist, who failed toreproduce true Hellenism (e.g., No, 326), An earlyexample of this tendency is perhaps the Buddha figure on the Shahji-ki-dheri casket referred to already. In course of time changes have taken place: also in the subsidiary iconographic details. Apropos of these changes we should take note of certain technical aspects concerning the treatment of the halo,. hatr, drapery and the pedestals of the figures. Hato The Buddha image at Mardan and the one from Takht-. i-Bahi in the Berlin Museum have a plain halo, from which it may be assumed that originally the halo was so treated. How decoration gradually came to occupy the entite field of the aureole can be best studied from the sculptures of the Kushin and Gupta periods from. Mathuré and Sirnith. A plain halo is not, however, necessarily an early feature, although a decorated one: is indeed suggestive of a later date. In this collection there are several Buddhas and Bodhisattvas with decorated halos, the decoration consisting of either azow of triangles, or a simple wavy line, or a creeper, and the motifs in each case are disposed of in the form of a circle along the edge of the halo. The triangles have their prototype in the lotus petals, as on the halo behind the Buddha’s head on the Shahji-ki-dhert casket. But in the angular treatment the pattern has lost much of its original character. The halo with triangular petals was prevalent in the Kabul Valley in a comparatively late period. It occurs for instance in the Buddha from Patava,! which marks the transition from the Kushin to the Gupta period, and also in the Sassano-Buddhist frescoes at Bamiyan.? The scallop-edged ornament on the halo of the Kushin and Gupta periods at Mathura, Safichi and Sarnath also seems to have developed out of the lotus petal, but it does not occur in Gandhara. The triangular petal motif re-appears, though sporadically, in the Gupta period, in combination with other ornaments, as for instance, on the halo of a Buddha image in the circumambulatory passage of Stipa I at Safichi. The treatment of the hair of the Buddha shows Trearmenr oF generally two styles: either the locks are long and Ham wavy, or the hair is made into a number of small schematic spirals. In both cases it is tied into a knot on the crown of the head. According to Foucher, the<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">24</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">25</a></sup> latter is a gradual transformation of the former, but Bachhofer! points out that both the styles were prevalent in Taxila side by side in the 8rd and 4th centuries A.D. These two styles also occur in Greeco- Roman art, but the spiral treatment seems to have come into greater prominence from the 2nd century A.D. onwards? There is no doubt that in India the spiral ultimately superseded the other style in the Gupta period, and was adopted also in countries outside India wherever Buddhism cstablished itself. DRAPERY</p>
+<p>As regards the drapery of the Buddha who wears a long cloak (sazhghati), we should note that it varies according to particular poses, or mudras.2 The drapery folds in the earlier sculptures are in bold relief which, in the later ones, degenerate into line-cngraving (cf. Nos. 333 and 331). Although this rule holds good generally, it should be remembered that the former technique must have been prevalent over a long period of time. It is, therefore, in many cases quite hazardous to distinguish earlier sculptures from later ones merely from this consideration. Stucco figures, which copy the details of stone work, show the folds in relief even down to the late period, but they are to be considered as a class apart. On the whole, the garment which the Buddha wears in later examples loses in volume and becomes attached to the body more closely, the effect being that of ‘ wet drapery.’ The closely fitting, diaphanous robe of the 1H, I. 8. Vol. I, p. 106.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">26</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">27</a></sup> Gupta period, without any fold lines, is probably a refinement developed out of this process. The pedestals of standing figures naturally differ Papzsrats from those of seated ones. Of the former class, which are generally rectangular blocks, some show in low relief miniature figures of the Buddha and Bodhisattvas, together with their attendant devotees, between two Corinthian pilasters, and also a flower on the two sides. On other specimens again, instead of these pilasters there are floral motifs covering the entire face of the pedestal ; these may be a series of eglantine, a honeysuckle or a lotus, There are yet other examples in which, instead of the socles, a lotus appears beneath the feet of the deity. In the case of seated figures block pedestals are rare, the seat being conceived of asa throne, which ordinarily resembles a stool with baluster-shaped legs, or legs simulating Corinthian pilasters ; or it is a siznhdsana, 1.c., ‘ a throne supported by figures of lions.’ In rare instances, a Bodhisattva is seated on a high wicker stool, richly decorated, which appears also at Mathura.1 In some sculptures again the deity is seated on a lotus made in two detachable portions, the top portion being the seed;capsule having a long stem morticed into the inverted petal portion below. The seat of the Buddha on the Shahji-ki-dheri casket? conforms to this inverted lotus type. It may be assumed that the pedestals of standing figures were at first decorated, like the sarcophagi of the Antonine period (second<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">28</a></sup> century A.D.) and like those of early Byzantine art, with panels between Corinthian pilasters. At Charsadda, which has yielded fairly early specimens of Buddhas and Bodhisattvas, block pedestals with Corinthian pilasters have been regularly found. The Loriyan Tangai pedestal bearing the date 318 is a later example of this type. Gradually, as the art becomes more and more Indianized, Corinthian pilasters disappear and floral motifs take their place (ef. No. 314, p. 90 below). Finally, a lotus is substituted for the entire pedestal, of standing as well as seated figures. This links, as it were, Gandhara to Indian tradition which allows the distinction to divine and semi-divine beings, as for instance on the Bharhut x Rail. The lotus-seat in Gandhara was hitherto a 4 special feature of the Buddha figures in the representation of the Great Miracle of Sravasti (cf. above, p. 13, note 3). It now becomes one of the common insignia of superhuman beings, This transformation is not unlike that of the throne of the goddess Ardochso on the Gupta coins, which is gradually replaced by a lotus-seat. It is important to note that lotus-seats are also a distinguishing feature of the late stucco figures, discovered at the sites of Mohra Moradu (circa fourth century) and Jaulian (circa fifth century) in Taxila. Gtk OF Sonoor The Indian. or local elements in Gandhara art are mm Asrarro Ant = Many and varied, and there is hho doubt that it is Indian to all intents and purposes. Nay, it may even be regarded as an offshoot of the Early Indian School as transformed by powerful extraneous influences. But side with those of Bharhut and Safichi. In the majority of cases Gandhara art would undoubtedly suffer by such comparison. Itis the classical elements and the hybrid character for which this school will have a special interest of its own to the student of art. In this connection a well-known critic has observed *“It is obvious that the Gandhira school, with its faces which are often weak and lacking in character, its conventional motives adapted to order, and, we may add, its commonplaces, cannot possibly be compared to the school of Sanchi in sincerity of faith and emotion or spontaneity of inspiration, still less with the later schools of the Gupta and Pallava periods. But it would be a false interpretation of its nature to class it with the Indian schools. On the other hand, if we set it in its legitimate place, among the Hellenic schools, it cuts a most honourable figure there. Instead of putting the Gandhaza school in the shade by contrasting it with Gupta art, we should compare it with that of Alexandria, Pergamon, and the various schools of Romano-Asiatic or Romano- Syrian art, when it will assume its full value.’ Thus although from the point of view of artistic qualities very few of the sculptures are really deserving of attention, yet the School, considering its importance from iconographic and other aspects, svould certainly find a place of distinction in the history of Asiatic Art. The Gandhara School remained at the service of the Exp os Tau Buddhist Church for at least half a millenium, being SoH00n<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">29</a></sup> almost conterminous with the rule of the Saka-Palhava and Kushén kings. About the 3rd century A.D., it passed through a transitional phase, as witnessed. in a number of images in the Indian Museum collection. Thereafter, the School, so far as stonesculpture is concerned, began to steadily decline: and a new school of art gradually took its place,. which revealed itself chiefly in clay, stucco and terracotta,? This Later Gandhara School,? as we may call. it, of which the best examples have been discovered in Taxila, at the sites of Jaulian, Mohra Moradu, etc. (4th-5th centuries A.D.), does not, however, seem to: have continued for a long time. Its last stage may be said to have been reached when the devastating hordes of the Epthalites or the White Huns swept over the- North-West Frontier and the plains of the Punjab. At Taxila, in the latest deposits, which have yielded coins of the White Huns, the Shahi Jabulas, definitesigns of a conflagration have been discovered. About the middle of the seventh century, the Chinese traveller Hiuen Tsang testifies to the ruinous and deserted condition of the Buddhist saighara@mas of Gandhara, which. had been doubtless brought about by these inroads.<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">30</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">31</a></sup></p>
+<p>I. THE JATAKAS In the Gandhira Room the visitor should begin his Tax Jaraxas study from the north-western corner where in a show- !D=NTIIED case are displayed reliefs representing the Jatakas, or ‘the previous births’ of the Buddha Gautama or Sikyamuni (Nos. 1-6). Such representations, it may be noted, are comparatively rare in Gandhara art, for unlike the Early Schools it lays greater emphasis on</p>
+<p><em>Scan pages 18–43 of the <a href="https://archive.org/details/in.ernet.dli.2015.105569">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>Proce, A. S. B., 1870, p. 217 ; Anderson, op. ctt., pp. 257-259.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Second Report of the Curator of Ancient Monuments in India for the year 1882-83, Appendix I, pp. oxiv ff and Plates.;&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>Bloch, Supplementary Catalogue of the Archeological Collection of the Indian Museum, pp. 4 ff.&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Marshall, A Guide to T'axila (1036), p. 29.</p>
+<p>ey emcee nem&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>DiscovERtzs IN [Skt.] istic influence that have been discovered in Taxila? are probably not earlier than the first century B.C., when ty. A, Smith, J. A. 8. B., 1889, Part I, pp, 107 fy Foucher, A. GB. G., tome T, pp. 229 ft and tome Ii, pp. 401&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Marshall, A Guide to Taxila, p. 31,&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Foucher, A. G. B. G., tome I, pp. 229 ff. 3J. A. 8. B., 1889, Pt. 1, p. 167.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Lawrence, Later Greek Sculpture, Pl. 65 a. Rene Grousset, The Civilization of the East, India (1932), p. 118.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Illustrated London News, Aug. 81, 1935, p, 351, fig. 9. aV. A. Smith, A History of Fine Art in India and Ceylon (1911), p. 386. Cf. p. 114 below. “Dalton, By ine Art and Archeology, p. 184, fig. 77.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Lawrence, L, @. S., Pl. 66.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Rene Grousset is also of the opinion that the art is more Roman than Greek and ho regards the Gandhara School as the easternmost branch of Greco-Roman Art in Asia,—C, B. Ind., pp. 110, 116. Cf. Marshall, A @uide to Tacila (1938), p. 33,&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Wickhoff, Roman Art, figs. 29, 30.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Foucher, Beginnings of Buddhist Art, pp. 135-36 and Pl. XVI. 2; Dalton, Hast Christian Art, p. 189 and PL [Skt.] ‘Illustrated London News, Aug. 31, 1935, p. 351, fig. 9.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Wilson, Ariana Antiqua (1841), pp. 70-71.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Hpigraphia Indica, Vol. XVI, Plate facing p. 98.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>Bachhofer, Harly Indian Sculpture, Vol. II, Pls. 140, 148, I may note here that there are several difficulties in assigning the Shahji-ki-dheri casket to the time of Kanishka I, Tho Kushin king represented on the casket in relief in a band below the Buddha figure, who is supposed to be the royal donor, is without a beard, whereas Kanishka ‘d like his predecessors, has this feature uniformly on his coins. As representations of beardless Kushin kings appear on coins from the time of Huvishka onwards, the casket should be assigned to this period. The lotus-seat is also in favour of this supposition. In the earlier sculptures of Gandhara, the Buddha has a lotus-seat only in the scene of the Great Miracle of Sravasti. Later on it becomes universal, as for instance in the stucco figures, standing as well as seated, at Jaulian and Mohra Moradu in Taxila, which date from 4th-5th century A. D. But the Buddha figure on the casket does not represent the Great Miracle: his right hand is in the abhayamudré and he holds in his left hand a round vessel. A consideration of the halo of the Buddha, which has lotus petal dovoration along the edge, also leads to the same conclusion. This decoration appears on halos of sculptures of the later Kushin period.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>See Coomaraswamy, Art Bulletin, Vol. IX, No. 4—‘The Origin of the Buddha Image’ (1927). He upholds the theory that the Buddha figure evolved simultaneously in Gandhira and Mathura during the Kushin period. A similar view was taken also by Masumi Iwasaki in refutation of Foucher's theory that the Buddha ian originated in Gandhaira,—Kokka, Vol. 30, No. .360 (May,&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Poussin, Encyclopedia of Religion and Ethics, Vol. II, article on ‘ Bodhisattva.’&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>ANIMAL STYLE’ Specially interesting are the head-ornaments showing Foucher, 4. @. B. @., tome II, Part I, pp. 212-14, "Cf. Rostovtzefl, Iranians and Greeks in South Russia, 1922, pp, 191-209,&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Grinwedel, Buddhist Art in India, pp. 1865 ff.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Foucher, A. @. B. @., tome I, p. 342, fig. 175 and p. 346, fig. 176; ibid., tome II, Pt. i, pp. 217-220 and fig. 413, 1Grinwedel, B. A. I., p. 188, ; Ibid., p- ae See below, p. 67, pooner, A. 8. R., 1906-7, pp. 115-116, Sce below, p. 69.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Bee below, p. 83, , pp we P&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Originally I followed Stratton, Boyer and Foucher in reading the dated portion of the Skarah Dherf inscription as ekapnaéitigati-mae, i.e. ‘in 179’ (List of Kharoshthi Inscriptions, No, 68). Fleet and Konow read ekuna-chaduéati-mae, [Skt.] in 399 (of. Cor. Ins, Ind., Vol. 11, Part I, p. 125 and Pl. XXIII, 8). But the fourth Jetter cannot be read as cha; it seems to be va tt cursively written and placed close together. The correct reading seems to be ekanavati-du-jati-mae, t.e., ‘in 291’. 1Cf.p.12 above. The separate tuft of hair hanging in front of the ears of carly Buddha figures is a feature specially of Apollo. Cf. 8. Reinach, Z'étes Antiques, Pl. 241. aaron, B. A. I., pp. 164-165 ; Foucher, B. B. A., Pp. 120, [Skt.] ite Rene Grousset, C. H., Ind., p. 120, where other examples are cited,&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Les Antiquités bouddhiques de Bamiyan” ‘1958), fig. 6 and&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Rene Grousset, C. H., Ind., p. 122 and fig. XXI, b.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Cf. the head of Emperor Hadrian (117-138 A.D.) in the British Museum. Walters, Art of the Romans, Pl, LXX,&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Bachhofer (HZ, I. &amp;., Vol. I, p. 81) has failed to note these variations of drapery according to poses.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Fogel, La Sculpturede Mathura, Ars Astatica, Vol. XV (1930),</p>
+<p>XIV, b. Pi xX 2See above, p. 13, n. 3. we are hardly justified in placing its products side by 1Cf. Dalton, Byzantine Art and Archeology, p. 189, fig. 79.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Rene Grousset, C. H., Ind., p. 119.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Bee p, 110 below.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>This School has been called ‘ Indo-Afghin ’ by Sir John Marshall.. —A Guide to Taxila, 3rd Edition, 1936, pp. 33-34.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="abbreviations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ABBREVIATIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ABBREVIATIONS
+</div>
+</div>
+</a>
+<a href="i-the-jatakas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. I. THE JATAKAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. I. THE JATAKAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
