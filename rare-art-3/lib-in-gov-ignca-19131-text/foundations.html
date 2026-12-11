@@ -1,0 +1,1071 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-in-gov-ignca-19131-text/foundations.html">
+<link rel="prev" href="glass.html">
+<link rel="next" href="brickwork.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. FOUNDATIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-foundations" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. FOUNDATIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Building construction (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="building-construction-part-2advanced-course.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUILDING CONSTRUCTION PART 2—ADVANCED COURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-thirteenth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRTEENTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-twelfth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE TWELFTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vol-ii-advanced-building-construction.html" class="md-nav__link">
+<span class="md-ellipsis">
+VOL. II ADVANCED BUILDING CONSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="limes-and-cements.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LIMES AND CEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plastering.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PLASTERING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asphalt.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ASPHALT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stones.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. STONES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bricks.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BRICKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tiles.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TILES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iron-and-steel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. IRON AND STEEL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="timber.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TIMBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paints-and-varnishes.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PAINTS AND VARNISHES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glass.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GLASS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. FOUNDATIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="foundations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. FOUNDATIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-foundations" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 FOUNDATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="brickwork.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. BRICKWORK
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-foundations" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 FOUNDATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-foundations">Chapter 11: FOUNDATIONS<a class="headerlink" href="#chapter-11-foundations" title="Permanent link">&para;</a></h1>
+<h2 id="111-foundations">11.1 FOUNDATIONS<a class="headerlink" href="#111-foundations" title="Permanent link">&para;</a></h2>
+<p>ground of variable strength often fracture, due to the unequal settlement of the work. To prevent failure in this manner, the base of the walls of the building is usually extended and supported by suitable foundations.</p>
+<p>The object of foundations is to distribute the weight of the structure equally over the substratum and to prevent inequality of settlement.</p>
+<p>The bases of structures are invariably made wider than the superincumbent mass, to increase the stability by distributing the load over an area sufficiently large to safely withstand the pressure and to counteract all the following damaging forces that tend to cause failure.</p>
+<p>Damaging Forces.—The principal causes of failure are those which induce settlement, such as inequalities of earth resistance ; lateral escape of soft soil; sliding of the substratum on sloping ground; shrinkage due to the withdrawal of water; atmospheric action; distributed lateral pressures, causing overturn, such as wind pressure, and thrust of barrel vaulting or of an untied couple raftered roof ; concentrated lateral pressure which induces settlement and overturn, such as the thrust of framed floors, ‘trussed roofs and groined vaults subjecting small areas of ‘support to great pressures.</p>
+<p>Inequality of Settlement.—Inequality of settlement in foundations takes place from two causes—(1) the unequal resistance of the soil; (2) the unequal loading of the substratum.</p>
+<p>Nearly all soils, with the exception of solid rock and gravel, are compressible under pressures often attained in buildings. It is therefore impossible, where large buildings are erected on other soils, to avoid settlement; and the fact of any building settling is of no great ie ae provided the settlement be uniform and of no great depth, and the relative position of the parts of the structure unaltered. But where the resistance of the soil of every part of the site is not uniform, there is a risk of irregular settlement occurring, and secondly, buildings with irregular masses erected on uniformly yielding soils are subject to unequal settlement, due to the varying superimposed pressures. Special precautions must be taken in both cases to distribute the pressure over a sufficient bearing area or by piling.</p>
+<p>Lateral Escape.—Soft soils, such as running sands and peat, upon which heavy structures have been erected are liable to squeeze out from beneath the foundation, unless means are taken to confine the soil to the required area; this is usually accomplished by sheet piling, as described later.</p>
+<p>Sliding.—This is a defect usually i where the building is erected on the slope of a hill, and the strata inclined, being depressed in the direction and towards the bottom of the slope. The weight of the building is liable to cause the strata to become detached and to slide. This is prevented in two ways—(I) by driving piles at intervals to a considerable depth, thus connecting the strata: this. method is often objectionable, tending as it does to shake and disturb the soil; (2) by building a retaining wall; this is the better method, as it not only supports, but also. protects the strata from the effects of the atmosphere, which in soils easily affected by the latter is a desideratum.</p>
+<p>Withdrawal of Water from Foundation Earth,—Edifices. built on damp soil, such as a sand overlying a clay, have their stability endangered should the water be drained</p>
+<p>TAN ENEAT ne om away after the building has been erected. This action will cause the soil below the foundations to shrink and tend to produce inequality of settlement; therefore the depth of the concrete foundation must be arranged below the level of any probable adjacent cutting, or a raft foundation be constructed.</p>
+<p>Atmospheric Action—Many otherwise thoroughly reliable soils are practically reduced to the condition of mud if exposed to the effects of the atmosphere and rain-water. The variation in the dampness of the soil at the different seasons also causes the ground to expand and contract considerably.</p>
+<p>Where foundations are constructed in such soils, they must be taken sufficiently deep to be beyond the effects of the atmosphere, that is below the line of saturation. Four feet below the ground level is usually sufficient for this purpose, the soil below this not being affected to any appreciable extent by the percolation and subsequent freezing of rain-water.</p>
+<p>The line of saturation in the section of any part of the earth’s crust represents the depth to which the soil at that part is saturated by the absorption of rain-water, and affected by atmospheric changes, This depth can be ascertained on any site by excavating bore holes or inspection pits.</p>
+<p>Distributed Overturning Pressures —Distributed forces acting upon the upper level of walls, such as the continuous pressure of barrel vaulting and the spreading tendencies of untied couple raftered roofs, and also the distributed pressures on wall faces, such as wind pressure, tend to cause failure in two ways—(r) by overturning, the minimum resistance being generally at any change of section, usually at the ground level; (2) by subjecting the leeward edge of the wall to the pressure sufficient to crush the material or by throwing the weight on a small area of the substratum, forcing it from its original position and causing a settlement.</p>
+<p>The stability of walls when subjected to such distributed overturning pressures is treated in the chapter on that subject. i</p>
+<p>The foundation should therefore be extended on the leeward side of the wall to bring the resultant thrust within the middle third of the width of the foundation.</p>
+<p>Concentrated Lateral Pressure——The thrust caused by untied principals or groined vaults or other forces acting at a point or along vertical lines on the wall are often resisted by buttresses, the foundations of which are constructed as in the previous case.</p>
+<p>Soils.—The construction of foundations varies with the nature and bearing strength of the soil. The following are the ordinary soils met with in practice and the method of treating them: Rock, chalk, gravel, clay and sand.</p>
+<p>Rock.—Foundations laid upon the solid rock or compact conglomerates of mineral substances are undoubtedly secure, as far as settlement is concerned, such a substratum being practically incompressible. Rocks often have fissures = defective parts; all such gaps must be filled up with concrete, any unsound parts being cut away. Rock foundations are very expensive in working, owing to the extra labour involved in cutting; but where they occur concrete is unnecessary except for the purpose of forming a level surface,</p>
+<p>Chalk,—Chalk varies considerably in hardness, being in a dry or well-drained position very hard ; but if subject to much wet it becomes saturated and is thus rendered soft.</p>
+<p>The sites for buildings on chalk soils should be drained, and precautions taken to prevent them becoming wet. Where this can be done, the structure can be built upon the chalk direct, after it has been levelled; but where heavy buildings are erected, or great weights concentrated, concrete should be employed to distribute the pressure.</p>
+<p>Gravel.—Gravel is one of the best soils to build upon where lateral movement is not likely to occur; it is not affected by the action of the atmosphere, and is practically incompressible. Sites with thin layers of gravel resting on clay where water can accumulate in the subsoil are unhealthy and should be avoided.</p>
+<p>Clay.—Clay is a good soil to build upon where the foundations are taken deep enough to be beyond the action of the atmosphere, and the site of the building is covered with a slab of cement concrete 6 inches thick as required by the model bye-laws. If on a slope which provides a system of drainage it is not unhealthy. It is only the great clay vales that for health purposes should not be selected. Clay is very subject to expansion and contraction with the variations in temperature and is therefore dangerous to build upon unless protected.</p>
+<p>Sand.—Sand is a good material to build upon, if it can be kept dry and confined laterally; if subjected to the effects of running water it is liable to be scoured from about the foundation.</p>
+<p>In all the above soils, with the exception of the compact rock, and the chalk when in a good condition, it is usual to form a bed of concrete under all the walls of the building, the area of which is proportioned to the weight to be carried and the bearing strength of the soil.</p>
+<p>The following table of safe resistances of earth is given by Newman :—</p>
+<p>_ Approximate safe</p>
+<p>Description of Earth. aximum load in tons per square foot, Bog, morass, a icksand, peat moss, marsh land, silt ° to a20 e and mud, hard peat turf — . «eS ove o to o25 Soft wet pasty or muddy clay, and marsh clay... 0°25 to 0°33 Alluvial deposits of moderate depths in river beds, etc. ... eee ave oe eee see eee O20 to 0°35 Note.—When the river bed is rocky and the deposit firm, they may safely support 0°75 tons, but not more. Diluvial clay beds of rivers 0°35 to r00 Alluvial earth, loams and loamy soil (clay and 40 to jo per cent. of sand), and clay loams (clay and about 30 per cent, of sand), damp clay oss o'75 to £'5 Loose sand in shifting river the safe load increasing with depth = = = = 2°50 to 3700 SAO REY Upheaved and intermixed beds of different sound clays ... see = “ae wee tee — 3°00 Silty sand of uniform and firm character in a river bed secure from scour, and at depths below aulthahenddenaedaaalel</p>
+<p>25 feet - pee oo oes ove ave 3°5 ta 4°00 ooo proximate safe</p>
+<p>Maximum load a</p>
+<p>Description of Barth, tons por oqmare Solid clay mixed with very fine sand</p>
+<p>4°00 Not,—Equal drainage and conditions are especially necessary in the case of clays, as moisture may reduce them from their greatest to their least bearing capacity. When found equally and thoroughly stead: with sand and gravel, their supporting power is usually increased, Sound yellow clay containing only the normal</p>
+<p>} 4'00 to Goo antity of water ... Solid blue clay, marl and indurated ‘acl, and firm boulder gravel and sand ... = _</p>
+<p>5'00 to 800 Soft chalk, impure and ogee - ov =</p>
+<p>Too to 1°50</p>
+<p>2°50 to 4°00 Ordinary superficial sand beds</p>
+<p>2°50 to 400 Firm sand in estuaries, bays, etc.</p>
+<p>4°50 to 500 1 —The Dutch engineers consider the safe “ele firm clean sand as 5} tons per square foot. Very rm compact sand foundations at a considerable dept not not less than 20 feet, and agua sandy gravel</p>
+<p>600 to 7°00 Note. the sustaining power ‘of sand increases as it approaches a homogeneous gravelly state, Wich shale,proiected rom the weather inclean gravel</p>
+<p>600 to 8:00 Compact mgr ore ate</p>
+<p>7’00 to 9°00 Nots,—The relative bearing powers ‘of gravel may be thus described ;— I. paras? gravel; 2. Clean gravel; 3. Sandy gravel ; "dene hon loamy gravel, Sound? clean, homogeneous Thames gravel has been weighted ‘with 14 tons pe square foot at a depth of only 5 feet below surface, and sented no indication of failure, This gravel was similar to that of a clean pebbly beach.</p>
+<p>800 to 18°00 Rocks for foundations and general work... a aoe that may be dies in the rsoto 1°75</p>
+<p>Pressures on Subsoil. —Drmn the British Standard Specification No, 449. Permissible loads are given below as a general guide to the safe bearing capacity of various subsoils. Trial holes or loading tests shall be made, or other measures taken which may be necessary to ascertain the safe bearing load of the at upon which the foundations of a building are to be Note.—It is advisable to consult the loca] building authority. Intermediate values and values for other subsoils shall be agreed in consultation with the local building authority.</p>
+<p>Permissible load in a ft Alluvial soil, made ground, wety wet gam .. Upto ¢} Soft Clay, wet or loose sand a x * Ordinary fairly dry clay, fine sand, loam wan -~ = Firm dry clay = 3 Compact conse sand, ‘confined sand, London blue clay and similar hard compact coarse gravel .. ” 4 Shale and Soft Rock = = — - re</p>
+<p>These pressures may be exceeded by an amount “equal to the weight of the material in which a foundation is bedded and which is displaced by the foundation itself, measured downward from the final finished lowest adjoining earth level, or the upper level of any solid raft directly on the earth.</p>
+<p>Weights of Earth—The following weights of different earths are given by Newman : —</p>
+<p>Weight.</p>
+<p>Name of Earth. -</p>
+<p>Decimals of a ton. Tons.</p>
+<p>Cubic foot. Cubic yard, Basalt, solid ... _ = eee 0-083 2°25 Bath Stone, solid o o052 t'40 Chalk, damp to wet, loose to close :. 0'056 to 0074 1°50 to 2'00 Clay coe +. 0'054 to o'059 1°45 to 1'60 Flint, solid see wet -~ on 0°07. 2°00 Granite .., nae “ve one o'07 2°10 Gravel and Shing gle |. o'046 to 0055 1°25 to 1°50 Limestone Liasto Compact M Mountain 0° 067 to 0078 1-81 to 2*10 Marl sw. o'o44 to o'052 1°20 to 1-40 Mud at surface... on o 1°20 Mud at about 15 ‘ft. in depth ws o'o4! x°30 Peat, hard and top mould... =| 0'036 o'98 Portland Stone, solid ... = a 0065 I-75 martz, solid ... aes ase eae 0076 2°05 and, dry river we ove O°o4r r'ro Sand, damp and shaken = avs 0-055 150 Sandstone, solid = _ +e. 0063 to 0-072 I°70 to 1°95 Shale coe ken oes oe 0-074 2°90 Slate, solid ane a - wet = 008 2°55 Trap, solid ose pes ove oe 0078 210</p>
+<p>A cubic yard of water weighs 0-752 tons.</p>
+<p>Sanitation of Soils—Soils and subsoils may become injurious to health by the presence of dampness or the growth or putrescence of vegetable matter, which give off noxious emanations producing consumption, lung and kidney diseases, neuralgia, rheumatism, etc. Other conditions being equal, low-lying districts are less healthy than those on high ground or the slopes of hills with good natural drainage. Dryness being a most important factor, it is necessary, first, in all soils to have a good system of subsoil drainage at a reasonable depth; secondly, a paved area immediately adjacent to and about all buildings; and thirdly, a layer of impervious concrete over the whole of the site beneath the house, and all parts of the building below the ground level should be made damp resisting.</p>
+<p>It is impossible at all times to select the site or change the character of the soil, yet it is possible to render all soils healthy by proper application of the above four conditions. The subsoil drainage will lower the permanent level of water and render the surface soil dry, the paving of areas prevents a of water through the soils, and with proper the water may be directed to the drainage system and thus prevent the soil becoming wet. e concrete over the site sterilizes the soil, preventing any organic growth under the buildings and the emanation of ground gases, the damp-resisting walls acting for a similar purpose,</p>
+<p>Subsoil Drainage.—In low-lying districts, and in damp soils generally, the site for any building should be drained thoroughly before the structure is commenced, especially if ’ there is the remotest Possibility of any future cuttings being made, such as would be required for sewers or railways, which, by acting as a drainage system, might cause the failure of the foundations. pness in the soil has a deleterious effect upon the health of the inmates. It also causes defects in the building ; first, by the expansion and contraction of the earth, consequent upon the absorption and evaporation of moisture, which tends to rend the walls; secondly, the damp is drawn up the walls. The latter may be stopped by an efficient damp-proof course. If the ground floor is constructed with timber the latter will be subject to wet and dry rot. These may be prevented by proper damp-proof courses, concreting over site, and thorough ventilation. To reduce the possibility of this defect, a layer of concrete at least 6 inches thick should be spread over the whole area covered by the building, and a damp-proof course over the whole site, as shown in Chapter on Brickwork (Elementary Course).</p>
+<p>Where isolated buildings have to be erected, the method of draining the land would be as follows: A trench or ditch is dug about the whole site to intercept any water that may flow over the land, and prevent it passing over the site. The site is divided into a number of parallel bays by narrower trenches than the above, all having a fall towards the lowest part of the site. Between these a number of still smaller trenches are cut, being arranged to a herring-bone pattern. These diverge from the centre line of the bay in the direction of the fall, and discharge into the above-mentioned trenches ; the latter empty themselves into the enclosing ditch, from which the water is conveyed by a continuation of the latter, or by a pipe, to the nearest stream, if the land is nearly level; or if the ground is on the slope, the water is discharged over it at a lower level.</p>
+<p>Where an estate has to be laid out it should be carefully surveyed and the levels taken, preferably by contouring, to locate the natural drainage system of the land. The natural drains, i.2., the brooks and streams, always’ occur at the lowest portions of the particular section of land they drain. These brooks frequently require deepening and the banks require to be properly defined and made up owing to their tendency to become silted and to render the lan in the immediate vicinity marshy by overflowing theL banks during the wet seasons. The land on either side of the brooks may then be drained by excavating open ditches with proper falls, their direction being normal to the contour lines. The distance between the ditches depends on the porosity of the soil and must be determined in each case. Open ditches are objectionable on residential eh and also, if many are required, on agricultural land, In these cases drain pipes with open joints are laid in the bottoms of the ditches, being surrounded by a porous material such as gravel, and the ditch is filled in, porous soil. In addition to these main drains, tributary drains laid ina similar manner, at distances varying from ro to 30 feet apart, are put in, herring-bone in plan. By thus taking advantage of the Figs. 92—96.—Methods of Forming Surface Drains. natural levels of the ground and traversing the contours, large areas otherwise marshy may be economically drained and rendered dry, healthy and constructionally safe.</p>
+<p>Trenches .—tThe depth of the trenches usually varies from 2&#36; to 6 feet; they are cut as narrow as possible. The bottoms of the trenches are cut to regular falls of not less than x in roo, The distance between the smallest trenches varies with the soil, being about ro feet in clay to 30 feet in lighter soils,</p>
+<p>A duct is formed at the bottom of the trenches for the conveyance of water. This may be done in one of three ways—first, by placing a layer of broken stones for a depth of about 1 foot at the bottom of the trench, and filling in over with the excavated earth, as shown in Fig. 92. Secondly, in districts where a thinly bedded, highly stratified stone is readily obtained, a duct is formed by placing two stones leaning together at their top edges, making a i ar aperture as shown in Fig. 93, or -with three stones arranged as in Fig. 94. These stones may be covered with a layer of broken stones or gravel, as shown in Fig. 93, or the earth, if porous, may be filled in direct, as shown in Fig. 94. Thirdly, agricultural drain pipes are laid at the bottom of the trenches and filled in with a layer of broken stone, screened cinder or gravel, as shown in Fig. 95, or with fine earth, as shown in Fig. 96. The pipes are laid dry, with a butt joint in the bottom of the trench; the ends are placed close together, the uneven surfaces leaving a sufficient space for the water to find its way through. Collars are sometimes placed over the joints to prevent earth finding its way in, and to prevent the ends of the ipes getting removed from each other while the trench is e- filled. The collars consist of a piece of pipe of a larger diameter than the drain, into which the ends of the latter fit loosely.</p>
+<p>‘Filling In.—The space above the stones, tiles, or pi should be filled in with a fine us earth to a depth of at least 15 inches, and above this the ordinary earth may be placed, the latter being shot in lightly at first, but finally well rammed. : a</p>
+<p>Failure and Prevention—Such a drainage system is liable to failure from the following causes: (1) By the accumulation of silt and vermin in the pipes ; (2) roots of trees, which push the pipes out of their place and extend up the pipe, and finally stop them up ; 4 where the pipes are under a building they are liable to fail by the settlement ofS The ‘first dang be avoided by building sates it at intervals, which consists of a brick chamber,</p>
+<p>I e er may be avoided by a into which the pipe discharges ;. all the matter in suspension falls to the bottom of the chamber, the fluid flows off</p>
+<p>B.C. T through the continuation of the pipe on the opposite side of the catchpit. To prevent vermin, such as mice, etc., from getting up the pipes, all the outlets should be covered by a wire guard or broken glass.</p>
+<p>(2) If laid near trees, collars should be employed, or socketed pipes set in cement.</p>
+<p>(3) If occurring under the walls of a building, a space should be left and arched above them, in order that the pressure may not be brought to bear on the pipes on the settlement of the building and consequent compression of the earth.</p>
+<p>In the Model Bye Laws issued by the Ministry of Health, the following requirement is made: “ The subsoil of the site of a building (other than a building of the warehouse class intended to be used wholly or principally for storage or the accommodation of plant) shall, wherever the dampness or position of the site renders the precaution necessary, be effectually drained, or such steps shall be taken by the construction of a layer of impervious materials upon the site as will effectually protect the building from damp arising from the subsoil.”’ No pipe shall be laid in such a manner or in such a position, as to communicate directly with any sewer or cesspool, or with any drain constructed or adapted to be used for conveying sewage, but a suitable trap shall be provided with a ventilating opening at a point in fhe line of the subsoil drain as near as may be practicable to such trap.</p>
+<p>Preliminaries to Building.—The following conditions should be complied with: (rz) The requirements of the building owner ; (2) the requirements of the local authorities; (3) the rights of adjoining owners must not be infringed ; (4) plans and working drawings for the execution of the work.</p>
+<p>First, the site must be surveyed and the levels taken, and the exact position of site as outlined on the deeds must be confirmed, to avoid subsequent disputes with adjoining owners of land, as it is a frequent cause of litigation in urban districts where the sites are so often covered to the limits of their boundaries. In London, where the properties are separated by a common party wall, definite regulations govern the rights of adjoining owners, and notices must be served when pulling down and re-erecting a building which has a common party wall or when a building is erected within 20 feet of adjoining property. For details see the relevant section of the current London Building Act. Plans of the proposed building are drawn up to meet the requirements of the building owner. Drawings of all proposed work must be submitted to the local authorities for their approval according to their published requirements. When the above are satisfactorily settled, contract drawings for the proposed works are prepared. If of a justifiable magnitude, and the work is to be competed for, a bill of quantities should be prepared, copies of which are supplied to the various contractors as a basis for tendering ; all other conditions being equal, the lowest should obtain the contract if the work is carried out. For the various conditions affecting a building contract, reference should be made to the form of building contracts issued by the Royal Institute of British Architects, which document contains a series of clauses usually required to be agreed upon. If not relevant to the particular work, any these may be deleted.</p>
+<p>Levelling and Setting Out.—Before commencing any constructional work in connection with a building it is necessary as the first operation to take carefully the levels of the site, in order first to arrive at an estimate of the amount of earth work to be done; and secondly, to determine the design of the basement storey, this latter often being materially affected if the differences in level of the various parts of the site are great. The next operation is to level the ground. This in most instances consists in excavating and removing of the site and depositing in other parts to form em ents, or to fill up hollow places. In order to conduct these operations in the most economical manner the levels must in all instances be taken and plotted with the greatest accuracy. This can only be efficiently done on areas of any magnitude by means of the surveyor’s level, the method of employing which will be described later. All levelling operations for ordinary constructional work may be carried out by a to the principles laid down for performing the following three operations :— - ‘.</p>
+<p>I. Taking levels of site.</p>
+<p>2. Levelling the bottoms of trenches for drains or foundations,</p>
+<p>3. Embanking for roads or levelling of depressions.</p>
+<p>Instrumenis—The instruments required to determine the levels of the site are—first, the surveyor’s level; secondly, the measuring staff; thirdly, ranging poles; and chain or tape.</p>
+<p>Levelling —The first operation is to fix a datum level, to which all other levels are referred. A line carved on the walls of some permanent structure is preferred, if such does not exist within a convenient distance of the work, a stone set in concrete or if the magnitude of the work does not justify this expense, a stout stake is driven in the ground. Both the latter should be in some position on the site where they are not likely to be disturbed by the building operations, The datum for important works is usually referred to the Ordnance Datum.</p>
+<p>For small sites where the surface is fairly uniform, it is only necessary to take the levels of the boundaries of the site. The altitude of any point on the area of the site can be determined by drawing a line through the point to intersect two of the boundary lines, and setting up a section of this line, A second method is to set up a series of parallel sections across the site and marking on the plan the heigh ts of all the points recorded. These are known as spot levels,</p>
+<p>The process of taking the levels of a section are as follows. The line is first ranged out with ranging poles. The position of the first point is located with reference to some known point and its bearing is taken or its final point is located on the boundary it intersects. The level is then set up either on or in close proximity to the line. The measuring staff is then held alternatively on the datum and the first point on the extremity of the line, and their relative heights are recorded in the field book. "A number 7 ints on the line are then taken, and the meas is held over them, and their ‘relative heights are secre and their distances from the beginning of the line are measured. When the bottom of the measuring</p>
+<p>Figs. 97—10%. staff rises above, or its top becomes depressed below the line of sight, through the rise or depression of the ground, the level must be moved a Along line and a preceding operations repeated, Fig. 97 illustrates the method. The following is a form of field book with the readings for a section entered :—</p>
+<p>FIELD LEVEL BOOK. Back F R Dis. Total Sight, Sekt Sighs. Rise. Fall. petueed tance. , tJ Remarks.</p>
+<p>chains ag xe om ane ws. LOO'O we» «. Bench Mark A</p>
+<p>413 ‘oz ... IOO"OR I j i peg</p>
+<p>5°OI *88| 9o°r4 2 i 2</p>
+<p>4°86 I5 |. 9929 3 |3</p>
+<p>606] ... 2. 20] 989 4 4</p>
+<p>Boz} ... 196) 9693 5 is 12°25</p>
+<p>8°46 3°79 2% 6 6</p>
+<p>; oe 5°42 05°34 7 aid 2'r5| ‘89 to6'23 7'57 Bench Mark B 12'60</p>
+<p>TIO] .. 54 Trr'6g ; 857] «. 18</p>
+<p>2°53] 4°66 11630 g§7] .. {19 9°37</p>
+<p>5°75| + 3°62 IIg'92 10°57 nad lito</p>
+<p>3°94| 81 12173 *2°57 11°57 Bench Mark C</p>
+<p>25°77 4°04) 21°73</p>
+<p>404 '</p>
+<p>The above shows a typical field level book. The reduced level of the first point is taken 100 feet above a datum level; the levels are all read in feet and hundredths of a foot ; the distances are taken in chains and links, but may be taken in feet and inches. The rise and fall columns should be balanced, also the first and last reading in the reduced levels ; these two quantities will equal each other if the computations have been correctly made,</p>
+<p>Contouring is the process of delineating a series of level lines on a map or plan of uniform difference of level; this difference is known as the vertical interval. The distances between the lines measured on the map or plan are the horizontal distances, and usually they are irregular. This readily affords a means of representing on a plan to a trained mind the irregularities of the earth’s surface.</p>
+<p>The method of contouring is the most useful, but it takes the longest time to carry out. To perform this operation it is necessary to fix a bench mark: as a starting point. This might be convenient at the lowest boundary of the site, as illustrated in Fig. 102, but it is easier in working to start from the topmost point. At contour 10 feet level it would be well to determine the relative height of this bench mark with reference to the Ordnance levels, but this is not always necessary. A line is then ranged from the bench mark to the summit or highest point on the site. The bearing of the line is recorded and the required vertical intervals are located with the surveyor’s level, a stake being driven in at each point as shown on the line A—B, Fig. 102. These stakes are numbered, and then are made the starting point for any contour line, the process being as follows: The level is erected over the numbered peg; the height to the centre of the telescope is taken with the staff; the assistant with the measuring staff then walks some convenient distance, such as thirty paces; the surveyor operating at the level, directs the assistant up or down until the height recorded on the measuring staff is identical with the height of the level of the axis of the instrument or line of collimation, The bearing of the line and the distance of the measuring staff from the instrument is then recorded. The distance may be measured with the chain or by the subtense points or lines, usually fitted to modern instruments. The latter method is to be preferred, as it is far more rapid and sufficiently accurate for the purpose. This process is repeated to as many points on the contour at intervals of about thirty paces apart, as can be observed from the instrument. e level must then be removed and set up at the last observed point, and the recess repeated until the boundary is reached or the circuit is completed. The following is the form of field book employed, and Fig. ro2 illustrates a contoured plan with the setting out lines :—</p>
+<p>VRethads of Contouring Nethod of Serting out Sourndeqianrs</p>
+<p>Figs. 102—104,</p>
+<p>CONTOUR BOOK. Number of Height of Contour. Instrument, Bearing, Distance. Remarks. 15°’—0 Contour 4’—o</p>
+<p>. 270° — 10° 35 —0</p>
+<p>263° — x5’ 68 —o</p>
+<p>267° — 34'| 109—0</p>
+<p>275 —15 130-0</p>
+<p>5’— 0 343° — 5°] 21-0</p>
+<p>321° — 20° 36—o0</p>
+<p>3I27—4o'} 55—0</p>
+<p>319° — 30° 83-0</p>
+<p>330° — 15'| 96-0</p>
+<p>Another method and much more rapid, if convenient, is to start from the topmost point and set out a sufficient number of lines to the boundary of estate with angles as 20, 40, 60 degrees, etc., and on these with surveyor’s level and measuring staff determine the contour points 5’, 10’, 15’, etc., planting numbered stakes to indicate the points. All the necessary and salient points on the 5’ and 10’ circuits can usually be taken without moving the levelling instrument from the top. The remaining part of the contour levelling may easily be inferred from the description of the previous method.</p>
+<p>The frontage line of the face of the building is first determined, In urban districts this usually has to conform to the building line determined for the particular street by the local authority. In the case of new streets the building line is usually a prescribed distance from the centre of the road. In the case of rebuilding the frontage may be determined from existing buildings on either side. This frontage line constitutes the datum vertical plane to which the position and direction of all other. walls are referable. In the case of detached buildings on an open site the problem is easier. When once the frontage of the building has been located and its limits pegged out, foxes LVR a ie, Wn profiles are fixed usually a few feet back from the angles of the walls, as shown in Fig. 106. These consist of vanes of wood about 6 inches in width securely nailed to stout pegs driven well into the ground and, if necessary, backed up with concrete. -On these are marked the centre lines of the walls, the thickness of the walls, and the extension of the footings and concrete on either side of the centre line. The top of the profile is employed as a sight rail and is fixed either at datum level or at a given distance</p>
+<p>4 fs. = P</p>
+<p>Pt or ia</p>
+<p>Tig. 107. above or below it. They are then used with the aid of a boning rod in determining the depth of the trench, the level of the concrete, etc. In fronts having a considerable number of breaks or projections the pro: are usually made continuous about the walls, and on them the exact position of each point is accurately located. The position or projecting bays, buttresses, breasts, etc., are then determined with the aid of templets of the form required, laid with reference to the face of the wall of which they form a part.</p>
+<p>In the case of steel frame buildings where accuracy is essential and any failure in this respect will cause endless trouble and expense throughout the whole height of the structure, it is necessary to have profiles about the whole of the building, as shown in Fig, 107, in order that the centrelines of the stancheons can be determined by the intersection of two lines strained between the points on the profiles. The position of the foundation excavation being exactly located by a templet, as shown in Fig. 107, set in position with reference to the lines. Steel-framed structures are usually set out and the lengths cut and the connections are made in the structural engineers’ workshops, the lengths of the joists, etc., being cut exact up to a sixteenth of an inch, and as any altetations can only be made at great expense, it is obvious that all precautions should be taken in the setting out to have all the bases or foundation grillages accurately located. As an extra precaution, it is usual to bolt the horizontal beams throughout at least two floor levels before grouting the bases of</p>
+<p>For measuring distances in setting out, steel tapes or wood rods should be employed, preferably the latter, as there is always a tendency to gain in the former due to the sag in the tape, For levelling pegs, etc., the dumpy level should be employed as more exact work can be realized with this than by any other method. For setting out cross and return walls, large wood squares or templets are commonly employed, though this work can always be more satisfactorily done with the theodolite, especially in the case of walls making es other than ninety degrees with the frontage line. Walls built to a curve of large radius have the curve pegged out, either by erecting ordinates from a chord line or by means of a theodolite, The pegs should be driven at uniform intervals, usually at the centres Lad me At these points profiles are placed above and no: to the proposed curve; the section of the trench between two profiles can then be excavated or the wall built to a templet of the required curve placed between the profiles.</p>
+<p>Boning Method of Levelling.—This operation is used for the levelling of trenches, ground work, paving, etc. There are three rods in a set, two of these are levelled at a distance of about ro feet a : a third rod is then levelled at a similar distance, taking care to reverse the long level. The centre = bs one semevee and the level transmitted to any sig ong the line by sighting or boning over the first and third rods, The method of cing Tomten rods and setting a kerb-stone is shown in Chapter on Brickwork (Elementary Course).</p>
+<p>Trenching.—When the lines of the building have been laid down and all its salient angles pegged out, the work of excavating the trenches commences. It is absolute] necessary that the trenches should be level along the bottoms. To ensure this two or more sight rails (as shown in Figs. 98 and 99) are erected over the trench; it is necessary that the side posts of these should be fixed in such a position that they shall not be disturbed by any of the subsequent operations. A level line is sighted through the level and marked on the sight rails; the cross bar is then fixed on each, and a mark is made on the bars plumb over the centre of the trench. The width of the trench is marked out with the line and pegs, and the excavation is carried on, timbering being inserted as the earth is removed if required, by one of the methods afterwards described, When the full depth of the trench has been nearly reached, a number of points are sunk to the exact mig: by means of boning rods, the top of which is sighted between two of the sight rails, as shown in Fig, roo. The remaining parts of the trench bottom are then taken out level between the points so determined. A similar process is employed for sinking a trench for a drain, the variation being that the sight rails have a difference in height necessary to give the required fall.</p>
+<p>Embanking.—The method of forming an embankment is as follows: The centre line of the proposed work is ranged out on the ground, and at equal intervals along the line boning rods are erected, the two extreme rods being first fixed either level or with a difference in height sufficient to give the required gradient ; a rod is then erected on each of the intervals determined upon, and boned then commenced from one end, the earth being tipped in from carts.or waggons until the tops of the boning rods are reached. Sufficient earth in excess must be allowed to compensate for compression and settlement. The width of the embankment is completed as the work is pushed forward, as shown in Fig. ror.</p>
+<p>Timbering for Excavations —The cutting of trenches requires to be carried out with considerable care, particularly if the trenches are to be left open for any length of time, as there is a danger of the moisture ining or ing out and the sides of the excavation falling in. As a rule with firm earth, the ground may be sunk to a depth of from 4 to 6 feet without any support to the sides, if the cutting can be filled in reasonably quickly. But above six feet in depth any earth should be timbered as vibration or the withdrawal of water will inevitably cause the sides to collapse. For shallow trenches in firm ground, open timbering as shown in Fig. ro8 can be employed. This consists of pairs of poling boards, 3 to 4 feet in length placed at distances of 6 feet apart and fixed by struts. In ground that is less firm the second method of open timbering shown in Fig. 10g is used, here the poling boards which are usually 3’ x 9” x 14” are placed along the sides of the trench a distance of about inches apart, walings, horizontal timbers from 6 to g inches wide by about 4 inches thick are placed in pairs against the poling boards on each side of the trench and are strutted apart by stout struts. The walings should be placed in the centre of the polings. In cuttings above 6 feet in depth, or in loose soil, the sides should be close boarded, in this case the polings are placed close together and waled and strutted as before. It is essential to prevent the escape of earth from between the boards, this is very liable to take place after heavy rains, and any lessening of the resistance behind the boards will cause the timbering to collapse with very little warning, with consequent danger to the operatives at the bottom of the trench. Where the trenches are liable to remain open for any length of time, and with deep trenches this must always be the case, the walings and struts must be of ample dimensions as the pressures _ be hope psn A general rule for the approximate intensity of pressure at any depth, b derived from Rankine’s cccuis : indi p = 40h where p =.</p>
+<p>iy = depth ofeutig</p>
+<p>Owing to the cohesive value of most earths the ful) earth pressure ‘does not act for a considerable time. The above value may be safely reduced in most cases to p = 20h, but the excavators must be guided by observation of the condition of the soil, which may in some cases require the full value of 40h to be taken. Thus for a cutti say 5 feet wide by 2o feet deep, the struts being placed at 6 feet centres. The pressure on the waling equals</p>
+<p>= 20h = 20 X r= Ibs. and anes 3 x ae yao the. ailnaenneans</p>
+<p>= say 3°25 tons.</p>
+<p>Then taking the depth of the timber as 9 inches obtain the thickness as follows :—</p>
+<p>WI _ fat? _ 3°25 x 72 _ 75 X 9 X t</p>
+<p>SG 8 6 to af 3°25 X 72 X 6</p>
+<p>8x +75 X9 fm 5:1", say 5”.</p>
+<p>Let the thickness of the strut be 3 inches if the length is 5 feet. From graph in Elementary Book, Fig. 585.</p>
+<p>P= 325 tons 5 = = 20 and p = -44 tons per square inch.</p>
+<p>Pn 375 ws 9-4", cay 8” X 8°</p>
+<p>Thea 3 a4 74°, say 3” X 3". This would not afford a proper support for the walings, use 9” x 3”.</p>
+<p>ere a series of heavy walings in a deep trench occur one under the other, it is usual to support the upper walings by short puncheons resting on the lower walings continuing these to the bottom, and finally the whole series being connected by a continuous plank spiked to the walings at intervals. These two precautions are taken to prevent the timbering collapsing suddenly if Shallow trench in loose earth Figs, ro8—11r, there is any loosening of the struts, due to the shrinkage of the timber or earth on drying, or to its escape through ps in the poling or up from the bottom. See Fig. r1z.</p>
+<p>Shallow trenches in very soft ground are sometimes sheeted. That is the sides are lined with ordinary scaffold boards 13’ x 9" x 14”. The ground is excavated g inches depth at a time, the sides lined with a pair of boards, these being temporarily strutted, When the full depth is attained, vertical poling boards are placed in pairs on each side of the trench against the sheeting and strutted. The temporary struts are then removed, see Fig, 110. When cuttings are required over 4 feet in depth in such soils, the methods of runners should be employed, see p. 255.</p>
+<p>Fig.- 105 shows the method of timbering employed where the ground has to be excavated for a basement and the foundation trench sunk for the retaining wall to support the earth outside the building. In this case the ground is excavated for the basement, and for the first section about 3 feet in depth of the timbering. The dotted lines in Fig. 105 show the earth left in at this stage. The top row of poling boards and walings and the top system of shores are then fixed. The earth indicated by the dotted line is then removed and the next system of timbering and shores is fixed. The trench for the foundations is excavated and timbered. Profiles can then be nailed to the upper timbering for the levels of the trench and the position of the walls.</p>
+<p>Large Cuttings —Continuous trenches, if made in bad ground, are generally arranged as shown in Fig. 112.</p>
+<p>At intervals guide piles are driven in, to which walings are bolted, and sheeting consisting of boards about ro feet long, shod with iron, termed runners, inserted between; these are driven a short distance into the ground, the earth between the two systems of piles being then taken out, and care taken not to excavate within a foot of the bottom end of the runners, which are again driven in and the process repeated. After the excavation of the first part, wales, consisting of whole timbers, are placed in position and strutted apart, the struts being also of balk timber. Long struts are supported in the direction of their length by short uprights secured to them by dogs. Uprights are also placed between the waling pieces as each fresh one is inserted.</p>
+<p>After the ground has been excavated to the depth of the runners, a fresh system of piles and runners is driven slightly in advance of the former system, and the ground excavated as before, Cuttings are made in firm ground by excavating the earth and using ordinary sheeting, but if the cuttings are required to exceed 30 feet in width, it is found to be more economical to adopt a system of raking shores. eet ; 9x3" i i &amp; xt2 Walings. . 9x3 Punners. ‘a te, Hl</p>
+<p>¢ bf] 8</p>
+<p>20-9°- bs q i a Ck ores [tt i mgt.</p>
+<p>f Fig. rrq..</p>
+<p>Figs, 113—114 where the ground is soft and waterlogged, and is especially suitable for running sand: By this method as much of the earth is taken out as is possible without the sides of the excavation falling in, generally from 4 to 6 feet; this is then supported by upright sheeting, waled and strutted. The excavation is continued by lining the cutting with a secondary system of runners, #.e., battens, 7” x 2", pointed at lower ends, and of about 9g feet in length. These are waled and strutted. Between each-runner and waling piece a wedge is inserted. The ‘method of proceeding with the excavation is as follows: The wedges securin one runner are loosened, the earth from the foot remov to a depth of about 12 inches, the runner being dropped as the ground is removed and re-wedged. Each runner is successively treated in this manner till the whole system has been lowered the necessary amount. It is essential that the feet of these runners should be at all times kept in the ground, as if any portion of the vertical side of the excavation be exposed, the earth is liable to ooze out and leave the back of the runners unsupported, and cause the whole system to collapse. ; In deep trenches in loose soils, the withdrawal of the timbers must be very carefully done to prevent the collapse</p>
+<p>7 lene Aline baer,</p>
+<p>SIFT</p>
+<p>* Welln of the trench. Frequently the poling boards at the concrete level must be left in position, For the upper sections, the wall is carried up between the cross shores to a height above the poling boards in that section, short struts are then placed at intermediate positions’ between the main timbers on each side of the wall between the walings on one side and a short upright plate against the wall on the other, care must be taken to place these subsidiary struts exactly opposite each other on the two sides of the wall so that the latter may not be subjected to an overturnin stress. The main transverse timbers are then removed an</p>
+<p>TT ar as a ee 5,</p>
+<p>/2xe Cross Seam minim ee gt 8 cht.</p>
+<p>TRIES,</p>
+<p>Pb Hol Aen</p>
+<p>A Som af 4A iS pape Bes 9</p>
+<p>7 ’ ch Big Fig. 119. el aX ot a</p>
+<p>} Searr, 3O Ss"</p>
+<p>' ferlitol Securit”</p>
+<p>Figs. 117—119. the spaces in the wall completed. This procéss is continued till the wall is above the surface level. The polings and struts are then removed in sections and the earth at once filled in to the foot of the next row of polings. The process is continued till the whole of the timbering is removed (see Fig. 116).</p>
+<p>Sinking Shafts —It is often necessary to sink shafts for foundations, etc. These are made from 4 feet square and upwards, the former being the smallest size a man’ can work in without difficulty.</p>
+<p>Shafts from 4 to 9 feet square are timbered as shown in Figs. 117 to IIg.</p>
+<p>In ordinary soils the earth is excavated to a depth of at least 3 feet, and in firm soils 6 feet. The sides of the excavation are then lined with vertical sheeting, consisting of boards g inches wide, r to 1} inches thick, strutted apart by frames of horizontal waling timbers, a pair of which are placed in position against two opposite sides, and strutted apart by another pair driven tightly between and against the remaining sides, these being secured by cleats nailed to the fixed waling pieces. Another depth of earth is then taken out, and a second system of sheeting placed in, the upper ends of which lap about 1 foot over the lower ends of the first system of sheeting; another frame is placed in position as before, securing both systems of sheeting. Uprights are fixed in the angles between the waling pieces, and often at intermediate positions along their length. This process is repeated till the required depth is obtained.,</p>
+<p>The timbering requires to be supported if the depth be great, to prevent it from sliding down on the remowal of the earth from its lower end. ere this has to be done, the upper end of the shaft is left projecting about 3 feet above the ground level. The two first fixed waling timbers at the ground level are continued through the shaft, and project several feet on either side of it, a good bearing on the solid ground on both sides of the shaft being thus obtained, as shown in Figs. 117 and 118.</p>
+<p>These members are usually out of balk timbers; they are strutted apart as described. An upright vertical timber is notched over this, and spiked to the face of the waling timbers below, the whole being thus tied together.</p>
+<p>These are often supplemented by similar timbers at the bottom of the shaft. These timbers are fixed in two pieces,</p>
+<p>7x3 Cheats WAZ Sheesing</p>
+<p>Das</p>
+<p>7x 7Welings</p>
+<p>7x7 a</p>
+<p>Cheats fT?</p>
+<p>mund « ferlical Sector</p>
+<p>Figs. 120—121. with a scarf in the centre; they project about 3 feet into both sides of the pit, as shown in Fig. 117. A chain is sometimes employed in addition to the timber spiked to the walings.,</p>
+<p>Intermediate struts are required to support the horizontal walings where the size of the pit is above 9 feet square, One system of struts is fixed between two opposite sides, being supported at their ends by cleats, as shown in Figs. 120 and 121, these being necessary to prevent the timbers falling should they become loose during the progress of the works. The struts that support the remaining sides intersect by butting against the first system, as shown in Fig. 121, and are therefore fixed in two pieces. The struts at their intersection are supported by uprights, on the upper ends of which short ends of timber are placed, projecting beyond the sides, acting as corbels, and forming a ledge upon which the shorter struts take a bearing, as shown in ig. I2x.</p>
+<p>The earth is raised from the bottom of the shaft, if of a great depth, by means of hoisting tackle ; but if the cutting be shallow, stages are often erected in 6 feet heights, the a being shovelled from one to the other till the top is reached..</p>
+<p>Tunnelling.—In building operations it is often necessary to bore a tunnel in order to construct drains, etc., the process being carried out as follows :—</p>
+<p>Tunnels are made just large enough for a man to work in, that is, from 4 to 7 feet square. The earth is taken out in sections of about 3 feet at a time, poling boards of the same length being then placed against the upper surface, and kept in their position by a system of strutting, consisting of a head, sill, and two uprights, out of either round or square timbers, The sill is placed in position first, being y bedded in ground to prevent lateral motion, and Paine bedded in its correct vertical position by boning through from the sills previously bedded ; the head next, then the struts, which are cut and driven tightly between the two. The next section is then cleared out, commencing at the top, just enough being taken out there to allow of the next system of poling boards being inserted, these being arranged to overlap the first system at their back end, the two being then strutted up together ; this process is repeated till the tunnel is finished.</p>
+<p>If the soil be bad and the sides liable to fall in, they</p>
+<p>Sechar must also be lined by poling boards, these being kept in their place by the uprights.</p>
+<p>Large spikes, similar in shape to floor brads, are driven into the head and sill, with their heads left projecting so as to be easily withdrawn, to secure the struts when in position. Wood cleats are often used in place of these.</p>
+<p>These tunnels are usually made slightly tapering from the base to the head, as shown in Figs. 122 and 123. __The excavation of basement storeys presents certain difficulties, especially if the ground is waterlogged. In every case, however, provision must be made to keep the basements dry. There are three common methods employed :— tor i t ment Qatum i I kK 3 34 Face &amp;ricks</p>
+<p>&lt; It Asphalte rl</p>
+<p>= 2.0 Wall tdy</p>
+<p>- LB Gig. bars /-6° centres 1 t</p>
+<p>‘&lt; Vda distributing reds tt '</p>
+<p>se ea 16" centres t<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">1</a></sup></p>
+<p>1. With a reinforced concrete retaining wall.</p>
+<p>2. With steel joists encased in brick or concrete..</p>
+<p>3. Where the wall is in close proximity to a watercourse and mass concrete is employed for the wall.</p>
+<p>The earth pressures may be obtained from Rankine’s formula (see pp. 333-8). This will bea good guide, but allowances may have to be made according to the actual conditions. The same general conditions may be assumed for the three cases, with reference to the overturning pressures.</p>
+<p>Case 1.—Consider the case of a retaining wall with an open area, in front of the basement storey. Let the pavement be the datum level. The basement floor ro feet below datum, and the bottom of the wall 13 feet below datum (see di , Fig. 124). Let the soil be clay, 120 lbs, per cubic foot. Let the angle of repose be 30 degrees. The coefficient of concrete on clay equal o-5. In addition to the earth pressure, let there be a superload of 450 Ibs, per super foot. Then the pressures “ p"’ from Rankine’s formula</p>
+<p>I—sindg</p>
+<p>): See Table, p. 328.</p>
+<p>p=w,h</p>
+<p>1+ sind mm 120k X +33 = 40h. The superload is reduced to its equivalent height of earth above datum</p>
+<p>‘weight of earth ~ I20 and the pressure per foot super on the back of the wall</p>
+<p>Pe = 40h = 40 X 3°75 = 150 lbs. per square foot. From the Fig. 124 the weakest point in the wall will be at the haunch at rz feet BD at point A. Then the pressure at the point A</p>
+<p>Pp, = 40h = 40 X IL = 440 lbs. per square foot. and the pressure at 13 feet BD</p>
+<p>\~p = 40 X 13 = 520 lbs. per square foot, “* The horizontal thrust on the back of the wall will act through the centres of gravity of the trapeziums of pressure DEFA and CEFB (see Fig. 126). That through DEFA is e ess of the F t through CEFB to determi the overturning moment. ell eee “ue</p>
+<p>The leverage through the C.G, of trapezium DEFA = 4-3 feet</p>
+<p>” ” ” = CEFB = 5:25 feet</p>
+<p>The average pressure from DEFA p= 440 + 150) + 150 = 370 lbs. per square foot.</p>
+<p>( + 150 50</p>
+<p>The total pressure P = 370 x rr = 4,070 Ibs.</p>
+<p>And M, = 4,070 X 51 = 207,570 Ibs. inches,</p>
+<p>To determine the thickness of the wall using the eco - nomic ratio for steel and concrete, refer p. 728.</p>
+<p>B = 137-6 bd?</p>
+<p>Consider a strip 12 inches wide</p>
+<p>_ ade V B _ 207,570</p>
+<p>1376 X I2 137°6 X 12</p>
+<p>= I1-2 inches, say, 12 inches.</p>
+<p>Use 14 inch dia, rods, area = 0-99.40 square inches.</p>
+<p>Ar _ __ 99940</p>
+<p>— 1-2 cake CS</p>
+<p>= 9°25 inches, say 9 inches.</p>
+<p>Then with a 2}-inch cover the thickness would be 15 inches.</p>
+<p>As the stress diminishes towards the top, the whole of the rods need not run right up. Stop half of them at 5 ft. o in. from the top. Above this point the rods are at a ft. 6 in. centres. Distributing bars should be placed at about r ft. 6 in. centres across the reinforcing rods.</p>
+<p>Overturning.—Let the sole plate project 9 ft. oin. beyond the face of the wall, that is, ro ft. 3 in. over all (Fig. 127). Then the moment of overturning about B is</p>
+<p>M; + My + Ms where My; = pressure of the trapezium CEFB acting through its centre of gravity at 5:125 feet above B, Mw = the weight of wall multiplied by its leverage or distance from B, Ms = the pressure of the sole plate and the filling above multiplied ‘ by the distance of its centre of gravity from B.</p>
+<p>“flO Pe-concrete Reinforced concrete.</p>
+<p>e+ 4 7 ‘ ap i</p>
+<p>7" bd well</p>
+<p>Figs. 127—128.</p>
+<p>Be wy</p>
+<p>3: 83;</p>
+<p>Be 8</p>
+<p>— Diagram of Pressure ee F Mr: = 5,330 X 61-5" = 330,000 Ibs, inches. Ww = (=): Xx 144 = 2,100 lbs,</p>
+<p>I Iz My = 2,100 X 675" = 14,200 Ibs. inches. Ws =9 X 3X 144 = 3,900 lbs. Ms = 3,900 X 69% = 270,000 lbs. inches,</p>
+<p>My; + Mw + Ms = 330,000 + 14,200 + 270,000</p>
+<p>== 614,200 lbs. inches. Equate this overturning moment to the resistance moment of the upward earth pressure multiplied by its leverage (z).</p>
+<p>Upward earth pressure = Wy + Ws</p>
+<p>= 2,100 + 3,900</p>
+<p>= 6,000 Ibs,</p>
+<p>Resistance moment = 6,000 +,</p>
+<p>_ +. 6,000 ¥ = 614,200</p>
+<p># = 102 inches. That is the centre of the upward pressure is 102 inches from B and pe 123 — 102 = 21” from the toe. The distribution of the pressure is triangular, i.¢.,</p>
+<p>3 X 2x = 63” = 5-25’. Average normal pressure == 525" = 1140 Ibs. per square foot. The maximum pressure is twice the average, 7.e.,</p>
+<p>Max, pressure = 2 X I140</p>
+<p>== 2280 Ibs. per square foot.</p>
+<p>This is quite safe (see Fig. 127). Refer to p. 30.</p>
+<p>Sliding.—The horizontal force = 5,330 lbs.</p>
+<p>» vertical » == 6,000 ,, The coefficient of friction for masonry on clay =-5. The factor of safety should not be less than 1-25.</p>
+<p>Then pao = -89. This would be unsafe.</p>
+<p>Taking -4 as the safe coefficient</p>
+<p>-4 X 6000 = 2,400 lbs. Leaving 5,330 — 2,400 = 2,930 lbs, to be provided for (see Fig. 127).</p>
+<p>Place a toe beam 1 foot deep, giving an area oi 4 feet pressing against the earth.</p>
+<p>P= = (G33) SAA (See page 327).</p>
+<p>we 120 x 4 x 8</p>
+<p>= 2880 Ibs. (See Fig. 128.) This would under the conditions be sufficient.</p>
+<p>CasE rz.—Consider the case of a retaining wall for vaults under the pavement in a steel frame building. In this case let the earth pressure be resisted by upright rolled steel joists built in brickwork. The upper ends are connected by a channel, and the thrust at the upper ends is resisted by cross joists connected to the stancheons of the steel frame of the building (see Figs. 133 and 134). Provision must be made in the steel frame for this extra thrust (see Fig. 129). If the site is new and the ground is firm, an excavation 5 or 6 feet wide is first made to the full depth, and timbered with poling boards, walings and struts in the usual manner. The base concrete is deposited with channel to receive the lower ends of the retaining joists. A skin wall not more than 9 inches thick is then built against the earth to receive the asphalt coat, the poling boards are removed as the wall is raised. This wall must be temporarily strutted till the retaining beams are in position. The asphalt should be trowelled on in at least two coats. The retaining beams are then erected and bolted at top and bottom ; the lower ends are concreted in, and they are temporarily strutted back to the skin wall. These are then built in solid with brickwork. The temporary struts for the retaining joists should be rakers, The mass of the earth inside the enclosing retaining wall can now be excavated, together with the holes for the pillar bases, and the whole side concreted and asphalted. When the first sections of the pillars have been erected with the ground-floor beams, the upper ends of the retaining beams are connected to the outer pillars with the cross beams and filler joists. The vault roof is then concreted and a shallow wall built to form a bearing for the pavement light. When this roof is asphalted, earth is filled in to support the paving slabs (see Figs. 129 to 134). Ground Fleer 1-0°AD</p>
+<p>' Prigmati</p>
+<p>Paveme Grn 6" shove poring ligh = =a ae at oe A é a "= i T a</p>
+<p>I. (SS #8 8</p>
+<p>&#36;2 48s'20 ths Filer jousts</p>
+<p>2's 34212 Ibs channel = 4</p>
+<p>S atin wall '</p>
+<p>= PAspholte in twe layers</p>
+<p>8% 18 /b3 retaining beam</p>
+<p>—=_ o* lo ee he ferg* brickwork mee eee Ke eee eee —~- Ff q —— Ses = —=74<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">2</a></sup></p>
+<p>The retaining wall in each bay is similar to a floor slab. Layers the same loading as in previous example and consider strip of wall r foot wide subjected to a uniformly distributed load of w, or 150 lbs. per foot run, and also a load increasing from nothing at the top, by w, or 40 Ibs. per foot run to a maximum at the bottom. Fig. 130 shows the Hagrean ore’ Soint agram and Fig. 131 the bending stress 7°2 feet oa foot irom the top.</p>
+<p>he point of maximum bending moment is w, = 150 lbs. /ft.</p>
+<p>w, = 40 Ibs./it.</p>
+<p>W, = 13 X 150 = 1950 lbs.</p>
+<p>eae ee The sets of maximum bending moment is at the point of minimum shear.</p>
+<p>FeR, — w*-— =o<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">3</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">4</a></sup><sup id="fnref:p284-3"><a class="footnote-ref" href="#fn:p284-3">5</a></sup></p>
+<p>Saeed ered 7 a ' i &gt; &gt; A on ii y &amp; rer Bat TN A gt!</p>
+<p>- A in H it 4 th Fa r</p>
+<p>' rn) a 1]</p>
+<p>I os a §</p>
+<p>1 ifs</p>
+<p>Tal id 14</p>
+<p>' Shey ot cer tah</p>
+<p>I 7 Yj youyordg oft eee) wat — Aree” weg</p>
+<p>Connecting Channel_—Connecting channel at top of retaining beams. Load equals o-94 tons per foot run. The main pillars are at r2 feet centres. Then B — = seat Kat = 203125 ton-inches.</p>
+<p>_. 203°125</p>
+<p>B = fz .Z = 254 inches’,</p>
+<p>Use channel 12” x 34” X 25-25 Ibs, Connect the bases with a similar channel (see Fig. 133).</p>
+<p>Beam between Retaining Wall and Main Pillar —Take the pavement load 448 lbs. per square foot, Then the load will be W = 12 x 12 X -2 = 28-8 tons.</p>
+<p>_ _ 28-8 K 144</p>
+<p>B = 520</p>
+<p>3B 8</p>
+<p>B_ 520 P</p>
+<p>Zany mig = 6s inches’. Use a 15” x 6" X 45 lbs.</p>
+<p>Filler Beams.—Placing these at 2 feet centres.</p>
+<p>W = 12’ X 2’ X -2 tons = 4°8 tons.</p>
+<p>Ba wef let f=otons</p>
+<p>48 x 144 _.</p>
+<p>Z= Bx 9 96 Use 5" x 44” X zolbs. Z=10, (See Fig. 134.)</p>
+<p>CasE 111.—This method is suitable for a waterlogged site, where there is trouble with water and running soil. Under these conditions the ordinary method with poling boards would not be practicable. The method with runners (see p. 243) could be employed, but the method of steel runners, driven as sheet piling (see Fig. 137) would be preferable. Two rows of sheeting are driven at a suitable distance apart and to a depth of r to 2 feet below the lowest level of the foundations. The sheet piling consists of a 15 xX 6 X 40 Ibs.RSJ and a steel clutch of the section shown in Fig. 136, which grips the flanges of the adjoining joist sections. It is usual to fix a clutch on each pile at the works, and the two are driven together. Mass Retaining Wall</p>
+<p>Cla heh</p>
+<p>—Detsi! of Stee/ —</p>
+<p>Figs. 135—137-</p>
+<p>The earth between the piling is excavated, the sheeting ing waled and strutted as the earth is removed. At the required depth the base concrete is deposited, and a skin wall of brick or concrete is built against the outer sheeting to receive the vertical asphalt. € mass concrete retaining wall is then deposited between the vertical asphalt and the formwork for the outer face of the concrete. Where there is liable to be much trouble with water, the formation of the trench is carried out in sections, to facilitate pumping operations. Transverse rows of sheeting are driven at the required intervals to form cross walls. At the ends of the first sections of the concrete walls wide vertical grooves are formed. When the final sections are deposited these grooves form vertical joggles at the junction of the sections. The transverse sheeting is withdrawn preparatory to the construction of the final sections.</p>
+<p>en the retaining wall is completed the inner row of sheeting is withdrawn, and the concrete raft over the site is deposited and asphalted. Over the asphalt another layer of concrete to form the floor is laid, and the whole when completed forms a concrete box or enclosure in which the building is erected.</p>
+<p>Let the point of overturning be taken at a depth of II feet below datum. Then the</p>
+<p>Total side pressure = 4070 lbs,</p>
+<p>Leverage == 4°4 feet.</p>
+<p>Batter == 1 in I0.</p>
+<p>My = 4070 X 4°4 = 17900 Jb. it,</p>
+<p>Memmi tis<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">6</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">7</a></sup></p>
+<p>— 155 + 104</p>
+<p>= 5°5 feet.</p>
+<p>The mass of the skin wall can be taken as part of the thickness of the wall. Then the arrangement would be as shown in Figs, 135 to 137.</p>
+<p>Widths of Concrete Foundations.—For heavy buildings the widths of the concrete in the foundation should be determined by the bearing strength of the ground on which they rest.</p>
+<p>The resistance of concrete to tensional stresses is negligible, the projection beyond the wall must, therefore, be so limited or the depth must be sufficiently great to prevent cantilever action. The resistance of good concrete to crushing is so high, that failure under this stress is unlikely. The shearing resistance of concrete is relatively = low, therefore the depth of concrete beds must be such as to give the maximum shearing area for any given width of the bed, It can be shown that the plane of greatest shear occurs at an angle of 45 degrees, Crushing tests on cubes of concrete generally fail by shearing along planes making angles varying between 45 and 60 degrees to the an the cube splitting into six irregular Poet the figure ABCD (Fig. 142) be a prism subjected</p>
+<p>‘amids. to a load P in the direction of its length, on any plane EF the pressure may be resolved into normal and tangential stresses. Then P; =P sin 6 The area of the surface EF</p>
+<p>= A sec 9</p>
+<p>=2sinza in like manner fn = oe = p cost @</p>
+<p>It will be found that pris a maximum when § = 45°.</p>
+<p>As the foundation concrete receives considerable support from the adjacent earth, it will usually be sufficient to determine the depth of the concrete by drawing lines at</p>
+<p>Aeteving Arches.<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">8</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">9</a></sup><sup id="fnref:p290-3"><a class="footnote-ref" href="#fn:p290-3">10</a></sup> _ExamPLe: Calculate the necessary dimensions of brick footings, and the width and depth of concrete for a square brick pier of 3 feet side, stressed to 5 tons per square rt rp the a loads of lias lime concrete and earth g taken as 3 and I tons per superficial foot respectively.</p>
+<p>The area of the base of the footings in feet will be the total load divided by the safe load per super foot of concrete. Let the weight of the brick footings be taken as approximately r ton, then—</p>
+<p>Total load 5+1</p>
+<p>Safe load upon concrete . 3 154 feet super. The side of base footings will therefore equal in nearest brick dimensions 4 ft. 14 in.; but it is usual to make the side of lowest course of footings twice the width of the pier, that is in this case 6 feet.</p>
+<p>The area of the base of the concrete in feet will be the total load divided by the safe load sustained per super foot by the earth. Let the weight of the concrete be taken as approximately 5 tons, then—</p>
+<p>Total load 45 t+I+5</p>
+<p>Safe load upon earth = "7 a and the side of base of concrete will therefore equal 7-14 + feet, say 7 ft. 3 in., as shown in Fig. 143.</p>
+<p>Fig. 143 shows the footings and concrete to satisfy the _ * g calculations and the bye-laws, the brick footings being splayed at the usual angle, and the depth of concrete being determined by drawing lines at 45 degrees from base of wall and the point of intersection with the calculated width of concrete, will give the depth, as previously explained. Fig. 143 shows how the brick footings are. usually arran in practice, which, in this case, may be supposed to substituted for the equivalent depth of concrete.</p>
+<p>Determination of the Resistance of Soils—The absolute value of the resi ce of any soil is indeterminate, but there are two methods of obtaining an approximate value. First, by driving a square-ended pile a short distance into the surface to be tested and noting the distance it sinks under the impact of a heavy weight. Secondly, by dropping a heavy iron bar with a head shaped like a rammer with a flat end of a known area, through a given height and measuring the depth of the impression, Both methods are based on the same principle, and the measure of the resistance can be estimated from the formula given on p. 280, te, R= Zz</p>
+<p>EXAMPLE : A weight of 40 Ibs. with an area of 36 square inches is dropped from a height of ro feet and makes an impression 4 inch in depth. Then R = LA = 9600 Ibs.</p>
+<p>— 9600 X 4</p>
+<p>And R per square ft. ae e= 16 tons per square foot.</p>
+<p>Taking a factor of safety of one-eighth would give a safe resistance of 2 tons per square foot. The weight should be dropped on the bottom of the foundation trench, not on the surface.</p>
+<p>The resistance of any soil increases as its depth from the surface is increased, It is obvious that if a pier or wall settles, the earth immediately under it must be displaced. The resistance to displacement may be obtained from Rankine’s theory of principal stresses, which is fully explained on pp. 328-9.</p>
+<p>Depth of Foundations—For the purpose of calculating the depth of foundations in a yielding soil required for, say, a wall or pier, use is made of formula (7), pp. 323-329.</p>
+<p>fs _t+sing J, and f, are the principal stresses in the material, and ¢ is the angle of repose, and f, is greater than /,.</p>
+<p>With reference to Fig. 144, consider a particle of earth at potion (1). It is subject to two principal stresses f, and f,. At a point (2), there is the same horizontal stress f, and another vertical stress /;.</p>
+<p>Now fi&gt;She fy__t+sing wa I —sn¢g'</p>
+<p>Let w, = weight per cubic foot of earth.</p>
+<p>Let d = minimum depth of foundation. wh ddd, Edda fi f</p>
+<p>My Wt fb = Oo: ]</p>
+<p>Hy itt</p>
+<p>Then from (1) r—sing fa “hiysne and from (2)</p>
+<p>4 = fi aieet oa 1yfsng “'1—sng a wd = nlizees} a- f(r Sel wee ee (3)</p>
+<p>fi{= —sin &#36;*</p>
+<p>The above formula gives the minimum depth of foundation required, The stress f, is easily calculated if the loading cad on wall</p>
+<p>(2 Tons fer feet run ground level on the wall is known. Note carefully that if w, is in pounds per cubic foot, then f, is in pounds per square foot.</p>
+<p>EXAMPLE 1 (Fig. 145).—Let it be required to find the depth of foundation required for a wall having the dimension shown in the figure and carrying a load of 12 tons per foot run. Let the angle of repose of the earth be 30 degrees, and the weight of the earth 120 Ibs. per cubic foot.</p>
+<p>Consider one foot length of the wall. Then the load is spread over an area of 4’ x 1’,</p>
+<p>Hence h= “ae == 6720 Ibs./sq. ft.</p>
+<p>_ 6720 [1 — 05) #</p>
+<p>T20 |r +0°5</p>
+<p>= 6-22 ft.</p>
+<p>Hence take the depth as 6’ 3”.</p>
+<p>Concrete Foundations and Inverted Arches.—Where the ground is yielding and the loads are concentrated by the piers at intervals on the foundations, the piers may be connected by inverted arches, which serve to distribute the pressure uniformly along the whole length of the foundation. The width of the arches should be equal to the full width of the piers, and the most suitable segment for the arch to distribute the pressure uniformly is one having a rise of one-eighth of the span. Figs. 140 and 147 illustrate an inverted arch.</p>
+<p>Steel and Concrete Foundations ——Where heavy loads are transmitted to (z) a stratum of low bearing value, or (2) where it is desirable to avoid the use of the deep beds of concrete required to eliminate tensional stresses in the foundation, it is a common practice to extend the area over which the loads are distributed by the employment of either timber or steel. These materials having a high tensional value, render it possible to have a maximum lateral extension of the foundation with a minimum of depth. Timber should only be employed, where there are reasons to assume that it will be either constantly wet or constantly dry, alternation to wetness and dryness quickly causes the timber to rot. Steel must be embedded in a rich water-resisting cement concrete; when thus enveloped it is preserved from corrosion.</p>
+<p>Timber or steel employed in this manner forms a raft, the walls, piers, or stanchions being concentrated in the centre, leaving the timber or steel sections projecting the requisite distance beyond the footings or bases and forming inverted cantilevers on each side of the wall or pier.</p>
+<p>In the computation of foundations of this type it is necessary first to determine the bending moments on the cantilevers. There are two possible cases, see Figs. 146— 147.</p>
+<p>(x) Where the portion of the beam that is below the wall or stanchion is not fixed and, as a consequence, would bend, the maximum moment would occur at the centre of the beam.</p>
+<p>(2) Where the portion of the beam below the wall or stanchion may be considered fixed, in this case the maxi- 7 fa ne ic a ’ i ree H re ' =e ee x ~ ; = oy Le -—_ sal ne wit Perrot} 6 _-- ee) eee A</p>
+<p>Fig. 146. Fig. 147. mum moment may be taken at the edge of the base, or such point as may be considered the point of fixing.</p>
+<p>Case 1 should be taken when dealing with brick or stone walls or piers ; Case 2 only where the central portion could be regarded as rigidly to the base directly above. In practice, however, Case r is invariably taken, Let i == the width of base</p>
+<p>L = the length of the foundation beam,</p>
+<p>W = the total load.</p>
+<p>Then Case x, Fig. 147.—Consider the load on one side of the centre line, and the BM at the point x in the centre of the beam; x will be distributed over the base and pressing downwards with a leverage of ; The resistance of the earth on one side of the centre will be x pressing upwards with a leverage of + Therefore—</p>
+<p>B= (F x3) -(F x4)</p>
+<p>WoL i</p>
+<p>\~ee-4 (x)</p>
+<p>Case 2, see Fig. 146.—The central portion of the beam below the base is fixed, and the pressure of the load is transmitted through it to the ground direct. Then the BM at * at the edge of the base is deduced as follows: The length of the cantilever beyond * = The upward pressure of the earth over this length = z =) and is acting with a leverage of &gt;) . Therefore—</p>
+<p>B= EH)</p>
+<p>a oe (2)</p>
+<p>Plank Foundations.—These may be used in soft and wet soils where a suitable timber is plentiful and where steel and concrete are not readily obtainable. They consist of a raft formed of two layers of planking, the lower one laid transversely and the upper layer longitudinally to the direction of the wall. The planks in each layer aré iked to each other and the upper layer to the lower. imber for this purpose should be treated to one of the preservative processes, preferably creosoting. -</p>
+<p>EXAMPLE.—Let it be required to support a wall 2 bricks in thickness and stressed with a load of 5 tons per superficial foot by a plank foundation, the safe resistance of the soil’ being }# ton per superficial foot. Determine width of foundation and thickness of planking required.</p>
+<p>Taking a length of x foot—</p>
+<p>. total load width of foundation = ee = j</p>
+<p>—ix tt</p>
+<p>2 = = 10 feet.</p>
+<p>As the length of the transverse planking beneath the</p>
+<p>Sit" L itn belks-~</p>
+<p>Si? FO.</p>
+<p>Figs. 148—149. wall is not fixed, Method (x) for determining the bending moment would be employed. Let elm be selected for the planking. Then the value of f for elm = 2-68 tons per square inch, and with a factor of safety of = -556 tons sq. in. W=7'5 tons. Let/ = the arene width of the projection of the footings and longitudinal planking plus the thickness of the wall = 2’ 7”.</p>
+<p>— oH -F</p>
+<p>7°5 (120 — 31) — 556 X 12 X a and d = 4/75 X 89 X 6</p>
+<p>BX 12 X +556</p>
+<p>= 8-7, say 9 inches.</p>
+<p>See Fig. x48.</p>
+<p>EXAMPLE.—A wall 1 ft. 10} in. in thickness supports a load of 15 tons per lineal foot. The width of footings . at base to comply with bye-laws is 3 ft. gin. The safe bearing strength of earth is 1} tons per superficial foot; thereforethe width of foundation = total load safe resistance of earth</p>
+<p>= A = 10 feet, + Let steel joists embedded in concrete at x ft. 6in. centres. be employed to distribute the pressure over the width of the foundations. Let W = 15 x 1°5 = 22-5 tons, L= 120 inches and / = the width of the footings at base — one projection, #.c., 1 = 3' 9” — rrp" = 45” — 11}" = 333", say 33 inches, Then by Method (1)</p>
+<p>jo =n wiL-)</p>
+<p>Re =F</p>
+<p>22'5 (120 — 33)</p>
+<p>= 30°6.</p>
+<p>Select an R.S.J., 12" x 5” X 30 Ibs. Z = 34°49. This is the beam having its modulus nearest to that required. See Fig. 149.</p>
+<p>Grillage.—In cases where the weight is transmitted by piers or stanchions the foundation is extended on all faces of the pier. This necessitates the system being built up in two tiers. The arrangement is termed a grillage. See Figs. 150—152.</p>
+<p>The B.S.S. No. 449 provides for a considerable increase in the normal working stresses for grillage beams amounting to 50 per cent. in the case of mild steel and 334 per cent. in the case of high tensile steel provided that :— 151.</p>
+<p>15Ta, sets eee [eae f A aires f TA id! 42/ &amp;. (POS iL eo i ih Cle 7s</p>
+<p>152.</p>
+<p>ea el oa aoe nctit =i5= — = —} Figs. 150—152,—Two Tier Steel Grillage Foundation.</p>
+<p>(a) Such beams are so enveloped in a fine concrete (g.v.) that their entire surface is in close contact with such concrete except where they are in direct contact with and transverse to one another.</p>
+<p>(b) The beams are spaced a: not less than 3 inches and the concrete solidly tamped round them.</p>
+<p>(c) The thickness of the concrete above the upper e of any tier is not less than 4 inches.</p>
+<p>d) The thickness of concrete at the outer sides of the beams is not less than 4 inches beyond the external edges of the flanges.</p>
+<p>EXAMPLE.—Let a steel stanchion 15” x 12” overall be formed with 2 No. R.S.J. 13” x 5” x 35 Ibs. and 2 No. flats 12" x r", one on each flange. The load carried is 200 tons. Let the safe resistance of the soil be 3 tons per square foot. Safe longitudinal stress (f) in steel will be (8 + 50 per cent.) = 12 tons/inch.?</p>
+<p>Area of base required = = = 66 square feet.</p>
+<p>say, 8’—o* x 8’—o*,</p>
+<p>Calculate upper tier j= 7 . (p. 565)</p>
+<p>Za 2-4 _ 200 (96 — 24)</p>
+<p>sf 8X 12</p>
+<p>= 150 in.</p>
+<p>Try 4.No. beams. Z required for each one is</p>
+<p>=e = 375 int Use 4 No. 13” x 5” X 35 Ibs. R.S.J. for top tier.</p>
+<p>It is necessary with grillage beams to check the strength of the web for resistance to buckling. (See similar example, p. 586.) Each beam will carry 50 tons.</p>
+<p>Max, shear (Fig. x5ta) = 2 xo</p>
+<p>= 18-7 tons,</p>
+<p>Assume that this is distributed uniformly over’ the gross sectidna] area of the web which, acconting to B.S.S. 449, shall be calculated on the full depth of the beam.</p>
+<p>Max. shear stress = a 4°12 tons/in.*</p>
+<p>13 X 0°35</p>
+<p>Consider a strip of web at 45 degrees to the horizontal. Calculate the safe stress on this as a pillar. This stress should not be greater, numerically, than the shear stress calculated above.</p>
+<p>Net depth of web == 13 — (2 X o-604) = 11-8 inches.</p>
+<p>Length of strip at 45° = 11-8 4/2 = 16-7 inches, pattwct eatin nro a/ Em [Ee =</p>
+<p>' ; T oa? a d@ = web thickness in this case,</p>
+<p>-/%8 "35" oro,</p>
+<p>\: “Gro ~ 765</p>
+<p>16-7</p>
+<p>From Rankine’s curves (Fig. 392) allowable stress = 3°65 tons/in.? This is a little below the value for maximum shear stress calculated above; but a ro per cent. increase in the allowable stress would bring the two figures about the same. As the webs are encased in concrete this is permissible.</p>
+<p>The joists are spaced at 8-inch centres, leaving 3 inches clear between each joist,</p>
+<p>Calculate lower tier</p>
+<p>WIL — A 200 (96 — 29)</p>
+<p>oF 8X 12</p>
+<p>= 140 ins?</p>
+<p>Try 12 No. beams, Z = = = 11-7 in?</p>
+<p>12 No, 8" x 4” x 18 Ibs. R.S.J. spaced out to 8’~0" will leave approximately 4} inches clear between each joist..</p>
+<p>Check the web for buckling as before.<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">11</a></sup><sup id="fnref:p303-2"><a class="footnote-ref" href="#fn:p303-2">12</a></sup></p>
+<p>Ferro-concrete Foundations.—Reinforced foundations suitable for heavy buildings on soft soils may be constructed in one of three ways—first, on piles supporting piers ; secondly and thirdly on rafts. In the first place the ferro-concrete piles are driven in immediately under the piers, the latter forming a continuation of the piles; on the pile heads a floor is constructed similar to those of the upper floors as shown in Figs. 153—154. In the second case on soils having a uniform resistance the concrete raft is constructed as an inverted floor, by first placing a reinforced concrete slab over the whole site, this being stiffened by main girders which support the piers, and also by secondary girders to stiffen the floor slabs, the whole being constructed similar to an ordinary ferro-concrete floor, but inverted, as shown in Figs. 154—155. In the third case, on soils having a non-uniform resistance, a slab of ferro-concrete of uniform thickness is placed over the whole site, the reinforcement being of rods, arranged lattice-wise, or of expanded metal and placed about the centre of the thickness, as shown in Figs. 156—157.</p>
+<p>(r) Pile Foundations.—The foundations are formed by driving piles, which may be of timber or ferro-concrete from 9 inches square and upwards, till their points rest on the solid ground, or till the friction against their sides is sufficient to safely sustain the load. Timber or ferroconcrete piles are driven in at varying distances apart under all the piers of the building ; the timber piles should be connected by inverted arches, as shown in Fig. 164, to distribute the pressure uniformly along the foundation, and the piles being bridged both transversely and longitudinally by horizontal timbers of about the same sectional area as the piles, the whole being arranged as shown in Fig. 164, which also illustrates the arrangement of the piles at the angle of a building. On the top of the timbering may be placed a platform of timber or a laver of concrete, on which the walls are built. Ferro-concrete piles are connected by ferro-concrete beams, as shown in Fig. 153.</p>
+<p>Pile Driving —Piles are driven in the ground usually by means of a ram, which is a block of iron, sometimes called a monkey, weighing from 5 to 40 cwts., raised by a crab winch, actuated by manual or steam power. Fig. 15 is an illustration of a pile engint, capable of being waked by manual or by steam power. The monkey in these machines is to a given height, when, by an arrange-</p>
+<p>Cord fo release Pie rrt sip hook fastened ¢)i sinner to side of pile. falas ment known as a slip-hook, it is released, and descends with a force increasing directly as the height to which it had been raised. This distance ranges from 5 to Io feet, usually 5 feet, as a comparatively heavy monkey with a shorter fall is found practically to be better than a light monkey with a great fall, the latter having the tendency to shiver the pile instead*of forcing it downwards. Piles are considered to be sufficiently driven when the last blow does Bat sink the head more than } ion ds—(a)</p>
+<p>supporting er of a pile depen a) upon the resistance at the Ft penetration ; (6) the friction of the earth upon the sides of the pile ; and (c), if projecting above the ground, its strength as a pillar.</p>
+<p>The following empirical and well-known formula of Major Saunders, U.S. Eng., will give the safe load supported by piles in cwts. :—</p>
+<p>Let d = the distance driven by last blow in inches h = height fallen by monkey in inches</p>
+<p>W = weight of monkey in cwts.</p>
+<p>then safe load in cwts. = &gt;.</p>
+<p>Exampie.—Determine the supporting power of a pile, which at the last blow of a weight of Io cwts. falling freely through the height of ro feet is urged through the ground a distance of a quarter of an inch.</p>
+<p>Then by the formula we</p>
+<p>SL=7</p>
+<p>10 X 120</p>
+<p>SL= Bx</p>
+<p>S L = 600 cwts. that is, 30 tons can be safely carried by every such pile. It can be shown by the laws of falling bodies that the factor of safety taken by Major Saunders is one-eighth of the ultimate resistance, for</p>
+<p>Force or resistance = mass X acceleration</p>
+<p>”. R=Ma but acceleration = velocity’ + 2 space</p>
+<p>- Res Mo? but S is in this case the distance passed through by a body when arrested at its greatest velocity till it comes to rest but mass == weight + gravity</p>
+<p>- Re W v?</p>
+<p>“OR a8 but v® = 2g S, and S here equals h or height passed through by a falling body from its state of rest till the instant it strikes the pile.</p>
+<p>W 2gh</p>
+<p>= 2gS8</p>
+<p>Wah but S in this case is the d of Major Saunders’ formula, being the distance that the pile is urged by last blow</p>
+<p>Small steam hammers are sometimes used as pileing machines. Rankine says that it appears from practical examples that the limits of the safe loads on piles are as follows x. In piles driven till they reach the firm ground, 1,000 Ibs. per square inch of area of head.</p>
+<p>2. In piles standing in soft ground, by friction, 200 lbs. per square inch of area of head,</p>
+<p>Ferro-Concrete Piles ——Of late years piles, usually of circular or square section, have most successfully made of concrete, reinforced with steel. Fig. 158 illustrates a pile, 14" x 14". Ferro-concrete is now rapidly displacing the use of timber for piles. These when properly constructed are imperishable. They are of concrete reinforced with steel rods, the latter giving to these piles sufficient tenacity to resist fracture induced by the blows of the pile driver. A further description of these is given in the article on ferro-concrete.</p>
+<p>Stewarts (Cast in Place).—Concrete or ferro-concrete piles. These consist of driving a steel tube into the ground to the depth required, and inside this to cast the ile. , The manufacturers describe these as follows :—‘ A heavy steel tube, generally 16 inches outside diameter, is placed on top of a loose cast iron point and driven into the ground (until the required final set is obtained) by means of a heavy drop hammer operated by a high speed friction winch. The tube is filled with concrete to a height of several feet (according to length of pile) above the level at which it is desired to finish the head of the pile. A powerful pulling tackle is coupled on, and the tube is slow] and steadily drawn out of the ground. As the tube is withdrawn the concrete sinks and expands, filling up tightly the hole so formed. Prior to depositing the concrete reinforcement of any desired type may be placed inside the tube. Under normal conditions, no reinforcement is used.”</p>
+<p>During the last few years large numbers of these iles have been used throughout the United Kingdom of engths varying from ro to 70 feet. A large proportion of this work has been done under a guarantee of stability. The. cast in place costs less than cast and driven piles, and frequently less than timber without taking into account the much shorter life of a timber pile, The cast in place pile has the great advantage that the concrete never receives a blow, and there is no danger of its being shattered underground nor broken away from its reinforcement.</p>
+<p>Soft Soils —The following are cases that require special treatment :—(r) Soft soils of a great depth; (2) soft soils with hard strata beneath ; (3) soils not having a uniform resistance, formed of rocks which have hollows or fissures filled up with some softer material.</p>
+<p>I. Foundations in the first case may be made in one of two ways, or by a combination of both—(a) by sheet piling ; (b) by forming the foundation on planks or by a concrete raft. i</p>
+<p>(x) Sheet Piling—Sheet piling, as shown in Figs. 160 and 161, is used to prevent the lateral escape of the soft soil. It consists of flat timbers, about 9” to rr" xX 3", driven in and enclosing the site to be built upon, the area of the latter being sufficient to withstand the pressure brought to bear upon it; as the soil cannot escape, it must necessarily remain and support the structure. If the site is to be drained it must be done before the building is erected.</p>
+<p>In order to enclose a site with sheet piling, it is necessary to drive guide piles into thé soil, at intervals of from 6 feet to 10 feet apart. These usually consist of timbers g inches square and upwards, pointed and shod with iron at the</p>
+<p>Piles ofriven ws</p>
+<p>Hal “iu. WS Shee? Mes.</p>
+<p>3 Fler.</p>
+<p>ose e peewee Fig. 162. “&gt;. Secions/ Lrera7i2r consists of a pyramidal block of cast iron, about 6 inches in length, and having a base about 4 inches to 5 inches square ; this has four mortices, about 2” x 4” by about ? inch in depth. This is placed on the end of the pile, which has been cut to the form of a truncated pyramid, the iron block completing the latter. It is fixed with four straps of wrought iron about x ft. 6 in. in length, with the ends turned to fit in the mortices of the cast-iron points. The straps are fixed to the wood pile with large clout nails, the point being thus fixed, as shown in Fig. 162. The guide piles are driven in to within about 2 feet of the ground; they are connected together by horizontal timbers about 9” x 6” bolted to them in pairs, with a space between equal to the thickness of the sheet piles. Two pairs of waling pieces are thus fixed, one at the ground level, and the other near the top of the piles ; in the spaces between these the sheet piles are driven, the walings serving to keep them in an upright position. The joints of the sheet piles are prepared in three general ways: square, grooved and tongued, or bird’s-mouthed together, the first and last being those most commonly used, the second and third being shown in Fig. 163. The sheeting piles are pointed at their lower ends, in the way shown in Fig. 163, to cause them to draw in one direction; they have a piece of sheet iron nailed over the end to protect the point.</p>
+<p>The ground within the enclosure is frequently consolidated by driving in piles, as shown in Fig, 160, the tops of these being covered by a layer of concrete, covering the whole site within the enclosed area.</p>
+<p>The enclosed site below the level of the piles is often removed for a few feet in depth, and es by a layer of drier material. The foundations are formed by a wide layer of concrete, or by timber platforms.</p>
+<p>2. Soft Soils with Hard Strata beneath—Cases of this description are commonly met with where buildings are erected on the banks of rivers ; they are usually dealt with in one of two ways (2) by piling, as shown in Fig. 164, until the pile refuses to be driven } inch at each blow.</p>
+<p>(2) By sinking piers down to the firm stratum.</p>
+<p>3. Soils not having a Uniform Resistance.—Soils of this description, where the ground consists of rock or firm ground in some parts, and in others of a soft soil, require careful treatment to prevent unequal settlement. The best method under these conditions is to cover the whole site with a bed of concrete and a grillage of steel joists, bars or rods embedded in concrete, The soft parts are thus bridged over and a solid, hard platform is obtained over the whole site,</p>
+<p>Sinking Piers.—Piers of concrete or brick may be taken at intervals through the soft soil down to the hard substratum ; these are connected by arches or girders, upon which the superstructure is raised. If the soil is sufficiently firm, timbered excavations are made, and concrete or brick piers may be formed, as shown in Figs. 165 to 167; but if the soil is waterlogged or in any way insecure, brick cylinders may be sunk, or iron cylinders or caissons, as will be described later, these two cylinders being filled up with concrete forming solid piers.</p>
+<p>Concrete Piers—The following example will illustrate concrete piers. Let a bed of soft soil 30 feet in depth overlie a compact gravel substratum with a safe resistance of 8 tons per super foot, It is required to erect a wall with a load of 8 tons per lineal foot. Let the distance between the centres of adjacent piers be 15 feet, then the total load supported by each pier equals 15 x 8 = 120 tons. Let the weight of concrete pier be taken as 40 tons, then the total load on bearing stratum equals 120 ++ 40 = 160 tons. The sectional area of concrete pier at base equals 160 — 8 = 20 superficial feet. Let the horizontal dimensions of pier to suit brickwork be taken as 5’ 6” x 4’, A timbered excavation having these internal dimensions is prepared, and then filled solid with concrete, the timbering being removed as the concrete is deposited, or if the ground is uncertain the timbering is frequently left in. Figs. 165 and 166 show the above case.</p>
+<p>Brick Piers and Steel Girders—Let a wall stressed with a load of 8 tons per lineal foot be carried by steel girders supported on brick piers in cement, the centre lines of which are r5 feet apart. Let the safe resistance of brickwork in cement be taken as 10 tons per superficial foot; cement concrete, 1 of Portland cement to 6 parts of ballast, 12 tons per superficial foot ; and hard clay as 4 tons per superficial foot. The area of piers = total load on pier + safe resistance of brickwork. n</p>
+<p>15 x8</p>
+<p>Area of pier at top course = = 12 super feet,</p>
+<p>Let weight of pier be taken as 2o tons.</p>
+<p>total load on footings Area of pier at bottom course =</p>
+<p>Sale resistance of footings</p>
+<p>120 + 20</p>
+<p>= I4 super feet.</p>
+<p>The resistance of this cement concrete being greater than the brickwork, it is unnecessary to calculate the footings.</p>
+<p>Cylinder Fig. 169. Fig. 70. Fig. t72.</p>
+<p>Figs. 165—171.</p>
+<p>total load on earth 140 +5 Area of concrete = = a Foe r m=: 36°25 feet</p>
+<p>Let the dimensions of the horizontal section of the concrete be taken as 6’ x 6’, and that of the brick pier as 3" 9" x 3' 9". ;;</p>
+<p>The clear span between piers will now equal rr ft. 3 in,, and the total distributed load will equal go tons; then from a manufacturer's list a 162" xX 16” compound steel girder, 144°5 lbs. per foot run, will carry a safely distributed load of 93 tons over a 12’ o” span. Figs. 167 and 168 illustrate this example.</p>
+<p>Sinking Brick Shafts—Brick shafts are sunk in one of two ways. First, by the method known as underpinning. In this a circular hole is dug in the ground as deep as possible without causing the earth to fall, a circular built-up wood curb is then laid perfectly level at the bottom of the hole, on which the brickwork is raised to the top of the shaft, care being taken to pack the earth tightly behind the brickwork. When this part is completed, a hole is dug in the centre of the shaft as deep as possible, usually from 6 to 8 feet, a wood sole plate is bedded, inclined struts are then inserted, with one end resting on the plate, the other supporting the curb. At the completion of the fixing of these the earth is taken from beneath the curb at all parts to the level of the sole plate. A new curb is now inserted, and the brickwork built up to the underside of the old curb, and the struts removed. This process is repeated till the required depth is obtained, as shown in Fig. 169.</p>
+<p>Second method: A wood curb similar to the one in the last method, or an iron curb with a sharp edge, is employed, The curb is laid on the ground, and the brick or stonework raised upon it. The earth inside the curb is removed ° and on being taken from beneath, the curb with the brickwork sinks, fresh courses of the latter being added as the sinking proceeds, It sometimes happens that the friction on the sides of the brick lining is so great as to prevent the same from sinking; where this occurs, a second curb is placed inside the first, and a smaller shaft proceeded with in a manner similar to the first.</p>
+<p>Iron Cylinder or Caissons.—These are sunk similarly to the brick shaft just described, fresh plates being added as the earth isremoved. These being in one mass, as shown in Figs. 170 and 171, there is less likelihood of their going out of the vertical ; there is not so much friction on their sides, they therefore sink easier than the above, and are better where there is much water in the soil.</p>
+<p>If the above-mentioned shafts have been sunk to the firm strata, they are usually filled with concrete, thus forming a number of solid pillars. These are connected by ar _ or girders, and upon these the superstructure is raised.</p>
+<p>Where soft places such as underground brooks traverse the tracks of walls, it is usual to lay the concrete and bed the footings in the usual manner, and subsequently to build a rough relieving arch through the thickness of the wall over the soft parts, as shown in Figs, 138 and 139.</p>
+<p>Soft Soils Subjected to Unequal Pressures——Where the pressures of a building are concentrated at piers placed at intervals in the length of the wall, there is a danger of unequal settlement and fractures in the unloaded portions of the walls; to counteract this tendency inverted arches, as shown in Figs. 140 and 141, are constructed between the piers, distributing the pressure uniformly over the whole length of the foundations.</p>
+<p>Benching.—Where buildings are erected on the side of a hill, and it is not practicable nor economical to excavate the whole site of the building to one level, the ground should be benched—that is, cut into a number of horizontal steps; on these the foundations are laid and the walls raised, The wall, if of brick, should be carried up in cement to the highest level of the foundation; if in masonry, in large blocks of stone, in order to reduce the inequality of settlement due to the varying number of bed joints.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0255.jpg" alt="Page 255 of the scan: a picture, a plate or a page with little text." loading="lazy" width="508" height="779">
+<figcaption><strong>Scan page 255.</strong> Page 255 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0258.jpg" alt="Page 258 of the scan: a picture, a plate or a page with little text." loading="lazy" width="489" height="779">
+<figcaption><strong>Scan page 258.</strong> Page 258 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0260.jpg" alt="Page 260 of the scan: a picture, a plate or a page with little text." loading="lazy" width="489" height="785">
+<figcaption><strong>Scan page 260.</strong> Page 260 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0266.jpg" alt="Page 266 of the scan: a picture, a plate or a page with little text." loading="lazy" width="477" height="774">
+<figcaption><strong>Scan page 266.</strong> Page 266 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0269.jpg" alt="Page 269 of the scan: a picture, a plate or a page with little text." loading="lazy" width="499" height="770">
+<figcaption><strong>Scan page 269.</strong> Page 269 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0274.jpg" alt="Page 274 of the scan: a picture, a plate or a page with little text." loading="lazy" width="477" height="774">
+<figcaption><strong>Scan page 274.</strong> Page 274 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0280.jpg" alt="Page 280 of the scan: a picture, a plate or a page with little text." loading="lazy" width="477" height="774">
+<figcaption><strong>Scan page 280.</strong> Page 280 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0285.jpg" alt="Page 285 of the scan: a picture, a plate or a page with little text." loading="lazy" width="498" height="776">
+<figcaption><strong>Scan page 285.</strong> Page 285 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0287.jpg" alt="Page 287 of the scan: a picture, a plate or a page with little text." loading="lazy" width="511" height="776">
+<figcaption><strong>Scan page 287.</strong> Page 287 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0300.jpg" alt="Page 300 of the scan: a picture, a plate or a page with little text." loading="lazy" width="482" height="774">
+<figcaption><strong>Scan page 300.</strong> Page 300 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0309.jpg" alt="Page 309 of the scan: a picture, a plate or a page with little text." loading="lazy" width="502" height="776">
+<figcaption><strong>Scan page 309.</strong> Page 309 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0313.jpg" alt="Page 313 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="776">
+<figcaption><strong>Scan page 313.</strong> Page 313 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 241–315 of the <a href="https://archive.org/details/in.gov.ignca.19131">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p277-1">
+<p>Le is ia. éars 8" centres; oO es H ' fo-0r [Skt.] - Parement in Ares 4 La, ae wo Bo. post ie, My ta? i</p>
+<p>i by uF 3-0" BOD 8</p>
+<p>Fig. 124. equivalent height</p>
+<p>of earth</p>
+<p>ua lad L0 Datum — Pressure — Z —Diagram—- Fig. 126.</p>
+<p>[Skt.] Ibs</p>
+<p>P= &#36;3304</p>
+<p>5/26/g)</p>
+<p>U-0 8D</p>
+<p>(3-0 BD_</p>
+<p>Figs. 124—126.&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>mtg wosg. 2 t : ? nates up te a 2.532285 Channel ws - Be dis de vie he</p>
+<p>Fig.</p>
+<p>131.</p>
+<p>Figs, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>[Skt.]</p>
+<p>w= 2102 — 150 —-—— = 0,&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>#7 4+ [Skt.] — 2102 = 0,</p>
+<p>x9 75 * — 1055 = 0.</p>
+<p>ge [Skt.] EX [Skt.]</p>
+<p>#=72 feet. (See Fig. 132.)</p>
+<p>General expression for bending moment is</p>
+<p>Bem Rs — 2 - ae</p>
+<p>w,x* i</p>
+<p>Let # = 7-2 feet</p>
+<p>By.g = (2102 X 7-2) — 150 X 7-29 _ 40x 728</p>
+<p>B,-, = 15150 — 3890 — 2490&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-3">
+<p>8770 Ib. ft.</p>
+<p>== 47 ton-inches. Tf rolled steel joists are placed at 2 feet centres</p>
+<p>B= 2 X 47 = 04 ton-inches.</p>
+<p>= = rr-8 [Skt.] use 8” x 4” x 18 lbs. [Skt.] at 2’ o” centres.&#160;<a class="footnote-backref" href="#fnref:p284-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>to }</p>
+<p>ied _u&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>i)</p>
+<p>= [Skt.] (2t — x-r)</p>
+<p>= 660 # — 363 2.</p>
+<p>Me = M;</p>
+<p>660 #​# — 363 [Skt.] = 17900</p>
+<p>660 #— 363 4 — I7900 = 0.</p>
+<p>£2 — o'55f — 27-3 =O&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>ring roughy_-</p>
+<p>i Fig.</p>
+<p>fLievetior:. j r4i.</p>
+<p>bp h&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>Fig. 143.</p>
+<p>Fig. 142. Figs. 138—143.&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-3">
+<p>degrees from the base of the wall to intersect the side of the concrete bed as shown in Fig. 143.</p>
+<p>The following illustrates the application of this theory to piers :—&#160;<a class="footnote-backref" href="#fnref:p290-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>= SSS = = le a Ria el oo econ int Apa ptf ape abe ate ap ph tay a Sam ye f= re fel doetet-r is eg appa yar dates Le fate tebe dented bede dolelallolales im} Ph dad Spee ase * Sinmaeeanke: alaiotuhet</p>
+<p>Ldokng</p>
+<p>abget</p>
+<p>pte}.</p>
+<p>ku Se -4dege' She as St ie&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-2">
+<p>baw der det qer rt</p>
+<p>Ste tasosoe ferro-Concher Figs. 153—158.&#160;<a class="footnote-backref" href="#fnref:p303-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="glass.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. GLASS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. GLASS
+</div>
+</div>
+</a>
+<a href="brickwork.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. BRICKWORK">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. BRICKWORK
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
