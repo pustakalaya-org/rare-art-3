@@ -1,0 +1,639 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-3071384-text/explanation-of-the-plates.html">
+<link rel="prev" href="conclusion.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>EXPLANATION OF THE PLATES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#explanation-of-the-plates_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+EXPLANATION OF THE PLATES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental Memoirs (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-memoirs.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL MEMOIRS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER XXXVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER XXXVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER XXXIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER XL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER XLI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER XLII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CONCLUSION.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+EXPLANATION OF THE PLATES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="explanation-of-the-plates.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+EXPLANATION OF THE PLATES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#explanation-of-the-plates_1" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATION OF THE PLATES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#explanation-of-the-plates_1" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATION OF THE PLATES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="explanation-of-the-plates">EXPLANATION OF THE PLATES<a class="headerlink" href="#explanation-of-the-plates" title="Permanent link">&para;</a></h1>
+<h2 id="explanation-of-the-plates_1">EXPLANATION OF THE PLATES<a class="headerlink" href="#explanation-of-the-plates_1" title="Permanent link">&para;</a></h2>
+<p>of the feathered tribes, in any part of the world. Blue Banana Bird at Rio de Janeiro, on a Sprig of the Guava Tree. The beauty and variety of the birds on the coast of Brazil is astonishing: they are all specifically distinguished by naturalists, but the inhabitants of Rio de Janeiro generally call them red, blue, green, and yellow bananabirds, as those colours predominate; especially the birds which feed on bananas and plantains. ‘The guava is one of the most beautiful and best favoured fruits at the Brazils, and a great favourite with the domesticated songsters among the Portuguese ladies,</p>
+<p>352</p>
+<p>III. Hindoo Peasant ascending the Cocoa-nut Tree, to draw the Tari, or</p>
+<p>Toddy. The mode of extracting the Palm wine, or Toddy, is fully described in this work; to the Cocoa-nut tree the pot containing the liquor distilled in the night is affixed, for the peasant to pour into a larger vessel. In the fore-ground is a banana tree; and a Hindoo temple overshadowed by a banian tree, with other oriental scenery, in the distance. View taken under Cubbeer-Burr, the celebrated Banian Tree in</p>
+<p>Guzerat. This engraving from one of larger dimensions was copied from a drawing made on the spot; and contains about a sixteenth part of that beautiful production the Ficus Indica, growing on an island in the river Nerbudda. This umbrageous canopy is supported by three hundred and fifty large trunks, and upwards of three thousand smaller, all traced to one parent stem: the branches extend over a circumference of two thousand feet, and afford shelter to six or seven thousand persons, as particularly described p- 28, Vol. I.</p>
+<p>Monkeys in the Concan and Guzerat. The Monkey family delineated in this plate was drawn from nature, under Cubbeer-Burr, the celebrated banian tree near Baroche, where<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">1</a></sup></p>
+<p>353 The Jaca or Jac Tree and Fruit—The Gardener and the Fruit us</p>
+<p>Just proportion, The Jac Fruit, (Artocarpus integrifolia, Lin.) often grows to a larger size than is even here exhibited; and, according to the general awconomy of nature, it has been wiscly ordained to grow immediately out of the trunk and strongest boughs of the tree, as it would be impossible for the slender branches to sustain its enormous weight. It is particularly described in the Memoirs.</p>
+<p>VII. The Cobra de Capello, Naga, or Hooded Snake of Hindostan. The Serpent represented in this engraving is not of the largest size of the Coluber Naga: the drawing was made from the Spectacle or Hooded Snake, mentioned in the Memoirs to have killed the market-woman in the bazar at Bombay. The spots and colours vary in this class of serpents, particularly in the spectacle marks in the expanded hood. The Cobra de Capello selected for this drawing was one of the most common, and one of the highest coloured of its kind.</p>
+<p>VII.</p>
+<p>Dancing Snakes and Musicians. Engraved from a drawing taken on the spot by Baron de Montalembert, when aid-du-camp to General Sir John Cradock in India. It is in all respects an exact representation of the Cobra de Capello, or Hooded Snake, with the Musicians who accompany them throughout Hindostan; and exhibits a faithful picture of the costume of the natives, usually assembled in the bazars on such occasions. The Baya, or Bottle-nested Sparrow, on the Rose-Acacia, or Bawbul</p>
+<p>Tree of Guzerat. This impression is from a chalk-drawing on stone, afterwards coloured fron tac original drawing, which was made in the forests of Turcaseer, where these birds abound. It represents the male, with the nest in which he perches and sings to the female during the season of incubation, suspended to a branch of the rose-coloured Mimosa, or Bawbul-tree, which produces a gum similar to the gum-arabic. The baya is fully described at p. 48, Vol. I. Nests of the Baya, or Bottleenested Sparrow, with the Mhadavi</p>
+<p>Creeper. The Nests here represented are smaller than the nidifications of the Baya, especially in the neck of the bottle, or entrance of the nest, which ‘is generally proportionably longer. The Mhadavi (Jpomea, Lin.) is one of the loveliest flowers in the gardens of Ilindostan, and a great favourite with the oriental females of every description. It is mentioned in many parts of these Memoirs, and particularly described in the chapter on the Natural History of Bombay.</p>
+<p>The Tailor Birds of Hindostan, Male and Female. There are many varieties of the A/otacilla Sutoria in different parts of India. Those delineated in this plate were drawn from a pair, who constructed their nest exactly as here represented, (except being more concealed by the leaves of the Convolvulus), in my garden at Bombay, Few Tailor-birds</p>
+<p>355 display more brilliant plumage than the male here selected, and few wild plants in Hindostan are more beautiful than the fruit-bearing Convolvulus. The Bulbul, or Indian Nightingale, ona sprig of the Custard-apple</p>
+<p>Tree. The Bulbul, called also by the Persians, Z/azardasitaun, or “the bird of a thousand songs,” is one of the most beautiful and melodious in the Indian Ornithology. They differ very much in plumage, some being almost black, and others of a lighter brown than that delineated in this plate with the Custard-apple; both of which were drawn from nature at Bombay, and are of the usual size and colour.</p>
+<p>XIII.</p>
+<p>A young Hindoo, among the secular Brahmins of distinction. The different castes of Hindoos are so fully described in the body of the work, that it is only necessary here to observe, this plate represents the usual dress of the younger Brahmins in the house, and a countenance differing very much from that of the Mahomedan youth in another engraving.</p>
+<p>XIV.</p>
+<p>A Hindoo Family of the Banian caste. This is engraved from my carliest drawing, attempting to represent the costume of the natives, and the rural scenery in India; it was made in one of those spots frequently alluded to in the Memoirs, whither the Hindoos are fond of retiring with their families.</p>
+<p>356</p>
+<p>Dancing Girls and Musicians. This is an exact representation of a set of Dancing Girls and Musicians, drawn from the life at Bombay. The costume of these courtezans varies according to their taste, whether Hindoos or Mahomedans, and it seldom happens that two are dressed exactly alike, either in their robes, or ornaments,</p>
+<p>XVI.</p>
+<p>Manner of travelling in a Palanquin in India. This was the general construction of a palanquin, until the late improvements by the Europeans settled in Bengal, especially in one kind, which forms almost a small chamber, with windows of Venetian blinds to admit the light and air, as required. The bearers occasionally relieve each other; and on a journey relays of bearers are placed at convenient distances.</p>
+<p>XVII.</p>
+<p>An Indian Hackeree, drawn by Guzerat Oren. This is engraved from a sketch by Baron de Montalembert, of an Indian Hackerce, or chariot, with two wheels, and is an exact representation of that vehicle, as also of the breed of oxen, peculiarly trained for the purpose, as particularly described im the work. Many hackerees have four wheels, and accommodate a small family. The costume of the natives in the back-greund is equally characteristic.</p>
+<p>XVIII.</p>
+<p>A Mahomedan Youth of Distinction. This plate represents the usual character, appearance, and dress, of the Mahomedan boys, in the best Mogul families settled in the Western pro-</p>
+<p>357 vinces of Hindostan. They do not always wear ear-rings; but when dressed, ‘are adorned with rows of pearl, diamonds, rubics and emeralds; also rings of great value,</p>
+<p>XIX.</p>
+<p>A Mahomedan of Distinction, with a Dervise on his Pilgrimage.</p>
+<p>The sitting figure smoking the Hooka is a Sciad, of a high Mahomedan family, claiming his descent from the prophet of the faithful. He is accosted by a Mahomedan fakcer, or dervise, with his lark and staff, the usual accompaniments of those religious beggars; who, like the Hindoo mendicants, travel throughout Hindostan, living upon alms,</p>
+<p>Parsees at Bombay. The Parsees, descended from the Persian emigrants who left their country on the Mahomedan persecutions, and settled at Bombay, Surat, and Baroche, are particularly described in the Memoirs. ‘They are a people differing very much in appearance and character from the Hindoos and Mahomedans, among whom they reside, and are in all respects perfectly distinct and separate. The drawing was taken from a Parsee family at Bombay. The back-ground represents one of the common wells in India, with the cocoa-nut, papah, and plaintain trees, and a distant view of a Parsee tomb on Malabar Hill.</p>
+<p>XXI.</p>
+<p>View of Bombay in 1778, taken from the Harbour. This view contains the general face of the town towards the harbour; commencing with the dock-yard, and including the Admiralty, Marinehouse, English Church, Pier, Bunder, Castle, Dungaree Fort, or Fort George, and other conspicuous buildings, taken from the shipping opposite the Bunder-pier.</p>
+<p>XXII.</p>
+<p>View from Malabar Hill, on the Island of Bombay. This View contains the fortified town, and harbour of Bombay, connected with Colaba, or Old Woman's Island; beyond the harbour and shipping are the island of Caranjah, and the high land on the continent. The nearer landscape represents the country on Bombay, consisting chiefly of Cocoa-nut woods and rice. fields, interspersed with English villas and plantations. Those in this engraving are the Retreat and Tankaville, on the borders of a tank of fresh water, near Malabar Hill; on which is seen one of the Parsee tombs, or large open scpulchres, where the corpses are exposed, to be consumed by vultures and other birds of prey.</p>
+<p>XXIII. View of Bombay Green, taken from the Writer's Apartment at the</p>
+<p>Bunder. This View is engraved from a drawing made in the year 1767; it includes part of the Government House, the English Church, Secretary’s Office, the residence of the Second in Council, and the scenes daily occurring in this part of the town of Bombay. Among these are introduced the palanquin, hackeree, Bengal-chair, and other objects, which enlivened the spot while the drawing was made.</p>
+<p>XXIV.</p>
+<p>View on Bancoote River, in the Concan, from Dazagon Hill. The drawing of this delightful scene was taken from the summit of a lofty hill near the hot-wells at Dazagon, forming almost a birds-eye view. The winding of the river was peculiarly beautiful, forming many islands, cultivated and inhabited; the landscape altogether presenting a pleasing</p>
+<p>359 picture of the best part of the Concan, or Cokun, which means the low country, compared with the Deccan, situated above the Gaut mountains.<sup id="fnref:p402-1"><a class="footnote-ref" href="#fn:p402-1">2</a></sup></p>
+<p>360</p>
+<p>XXVIII.</p>
+<p>The Conclusion of a Cheeta-hunt at Cambay. The drawing for this engraving was made by Lady Malet, from a picture painted in water-colours by a native of India, taken on the spot, which although deficient in keeping and perspective, exactly described the scene intended: it represents the Cheeta growling over the antelope he has just killed in the chase, and the game-keeper cutting off the haunch to give the hungry animal, to redeem the rest of his prey. Sir Charles Malet and some of his Persian friends at Cambay are spectators. One of the attendants carries a hawk, trained for the chase of antclopes and other game, which formed a principal amusement at Cambay.</p>
+<p>XXIX:</p>
+<p>View in Goa Harbour. This pleasing scene embraces the Fort of Alguarda, near the entrance of the harbour; another fortress at the opening of the river leading to the city; with the convents, churches, and villas in the groves and cocoa-nut woods which surround the bay.</p>
+<p>XXX.</p>
+<p>View of the City of Goa, taken from the River. The drawing was made in 1772, when the public buildings in the city, with the churches, convents, and villas on the surrounding woody hills, were all in good repair, and added much to the general beauty of the prospect.</p>
+<p>XXXI.</p>
+<p>The Mango. The Mango, (Mangifera Indica, Lin.) so deservedly esteemed one of the greatest blessings in India, abounds in most parts of its extensive domi-</p>
+<p>361 nions. Itis a fruit frequently mentioned in these volumes, as differing in form, colour, and flavour, more than usual in oriental orchards, and far ex-<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">3</a></sup></p>
+<p>362 Cochin then belonged to the Dutch, who possessed several settlements on this part of the Malabar coast.</p>
+<p>XXXV.</p>
+<p>Aryengo, on the Malabar Coast. The drawing was made in 1772; Anjengo was then the most southern settlement belonging to the English on the coast of Malabar. The only public buildings were the Portuguese church and the English fort, which terminate the view north and south.</p>
+<p>XXXVI.</p>
+<p>A Jlindoo Temple, near Eddova tn Travencore. This’ Temple was selected, as offering a fair specimen of the different style of architecture in the religious structures of Travencore and Malabar, and the Hindoo Dewals in the northern parts of India. The pillars in front of the temple are each of a single stone.</p>
+<p>XXXVI.</p>
+<p>The Cajew, or Cashew-Apple of Malabar. Thisplate represents the Cajew Apple and Nut in all the various stages, displayed at the same time among the Jeaves and blossoms of this beautiful tree; which is one of the chief ornaments in the Malabar landscape, and is planted on each side of the public roads in many parts of Travencore, to shade the travellers.</p>
+<p>XXXVI.</p>
+<p>View of the large Temple in the Island of Elephanta. This plate is reduced from one of larger dimensions, which was engraved from a drawing taken on the spot in 1774, It givesa general view of the</p>
+<p>363 interior of these extraordinary excavations, in which the Triad Deity of the Hindoos is distinguishable at the termination of the central aisle, or avenue. A strong light is thrown into the cave through an accidental aperture in the side of the mountain, the light originally admitted being only from the principal entrance.</p>
+<p>XXXIX. Comparative View of two principal Pillars in the Excavations at Salsette and Elephanta. The lofty column, surmounted by elephants and something like a bell, was drawn correctly from one highly-finished in the large temple at Salsctte. The other is a representation of the fluted pillars in the Elephanta cavern. Its capital seems well adapted to the situation, giving the spectator an idea of its being pressed and swelled by supporting the superincumbent mountain.</p>
+<p>Hill Fort, on the Island of Caranjah. This island was taken from the Mahrattas in 1774. The fort, built by the Portuguese on the summit of a lofty craggy mountain, contains the ruins of a church, and commands a noble prospect over the island, town, and harbour of Bombay, at a few miles distance.</p>
+<p>XLL</p>
+<p>Scene of a melancholy Event on the Island of Satsette. The little affecting anecdote of a Hindoo mother having her only child carried off by a tiger while gathering fuel on the borders of a forest, is mentioned in the Memoirs at Salsctte. The spirit and interest of the original drawing, which is from the pencil of Baron de Montalembert, have been well preserved in the engraving.</p>
+<p>364</p>
+<p>XLII. Ragonath Row, Ballajee, Pundit-Purdhan, Peshwa of the Mahratta Empire. This portrait, from a drawing made during the campaign in Guzerat in 1775, was thought to be a striking likeness of Ragobah, or Ragonath Row, the Brahmin sovereign of the Mahrattas. On being shewn the original drawing, he said it was rather an unfavourable likeness, but if I would make a sketch of him after gaining a battle, it would be more pleasing, and exhibit his real character. That not according with the general opinion, the drawing remained in its original condition,</p>
+<p>XLII.</p>
+<p>The Mahratta Peshwa and his Ministers at Poonah. My drawing of this interesting party, was made from an original sketch taken in the Durbar at Poonah, in the possession of Sir Charles Malet, bart. during his residence at the Mahratta court; and is an exact representation of the highest order of secular brahmins.</p>
+<p>XLIV.</p>
+<p>Cambay, from the South. The drawing was made when the English detachment from Bombay accompanied Ragonath Row from Surat, and a tent was pitched for the reception of the Mahratta sovereign, between the city-walls and the sea, previous to his interview with the Nabob of Cambay. In the centre is the Jumma Musjid and fallen Minar, mentioned in the memoirs,</p>
+<p>365</p>
+<p>XLV.</p>
+<p>Mohman Khaun, Nabob of Cambay. The drawing from which this is engraved was made at a public interview between the Nabob and the Mahratta sovereign, near the walls of Cambay ; it was thought to be a strong likeness, and an exact representation of the Mogul costume. On that particular occasion the Nabob wore no jewels, nor any kind of ornament, except a fresh-gathered rose on one side of his turban,</p>
+<p>XLVI.</p>
+<p>Sculpture in a subterraneous Hindoo Temple at Cambay. This Temple, called by the English Shawuck pagoda, contains some of the most beautiful marble sculpture in Hindostan, of a variety of deities in the Hindoo Pantheon. This compartment, forming the centre in a row of these images, was selected, from being more highly finished and ornamented than the rest; it represents the Deity called Parisnaut.</p>
+<p>XLVI.</p>
+<p>A Foot Soldier in the usual Costume of the Native Indians. From a drawing made in the Mahratta camp, of a spear-man in Ragobah’s service. ‘Those who carry match-locks, or other Indian armour, are generally dressed in a similar manner, sometimes in a jacket and shorter drawers, according to their own choice; no conformity being attempted, as in the corps of native sepoys in the Company's service,</p>
+<p>XLVIII.</p>
+<p>A Mahratta Horseman. Engraved from a drawing sketched in the Mahratta camp; where, as remarked of the native foot-soldiers, few of them are dressed or armed</p>
+<p>866 exactly in the same manner; nor is there much distinction in appearance between the officers and the troop they command,</p>
+<p>X LIX.</p>
+<p>The Table-Land and Cape Town at the Cape of Good Hope. The Table-land at a distance appears like one long mountain, with a flat surface, a nearer approach discovers its projecting cliffs, craggy sides, and broken precipices. ‘The fortifications and principal buildings in the town being drawn in proportion to the Table mountain, are necessarily on a diminutive scale.</p>
+<p>Baroche, on the Banks of the Nerbudda in Guzerat. This city being fully described in the work, it is unnecessary to add more than that the view was taken from the Melon island in the centre of the river Nerbudda, opposite the south face of the fortifications.</p>
+<p>An English Villa on the Banks of the Nerbudda in Guzerat. This Villa, situated tn the village of Vezelpoor, near Baroche, is particularly described in the Memoirs, with its gardens and accompaniments. The view presents a little scene endeared to the author by many tender recollections; and is introduced into these volumes with a view of giving the European reader some idea of what is called a Garden House, in those distant regions.</p>
+<p>He that holds fast the golden mean,</p>
+<p>And lives contentedly between</p>
+<p>The litde and the great,</p>
+<p>Feels not the wants that pinch the poor,</p>
+<p>Nor plagues that haunt the rich man’s door,</p>
+<p>Imbittering all his state. Horace, ty Cowper.</p>
+<p>367</p>
+<p>Scene in the Garden at V eselpoor near Baroche. This varied and beautiful’spot, drawn from nature, gave rise to the verses addressed to the Hindoo Naiad Afedhumad'ha, in the preceding chapter, and forms a pleasing association of Oriental scenery, comprised within a very small compass.</p>
+<p>Mellifluous murmurings told the fountains nigh,</p>
+<p>Fountains which all the garden's wants supply.</p>
+<p>LIT.</p>
+<p>The Mausoleum of Bawa Rahan, near Baroche. A morning scene soon after sun rise; engraved from an oil painting, which I did from my original drawing, to produce a more biilliant effect in colouring. The fore-ground represents the Mahomedan women, on the anniversary of the death of a husband, child, or relative, strewing the grave with mogrecs and other fragrant flowers; at the approach of night they place a few lamps round the tomb, and pass the hours in the melancholy pleasure of tender recollection. ‘The pensile nests of the Baya, or bottle-nested sparrow, are suspended to the branches of the Cocoa-nut tree.</p>
+<p>LIV.</p>
+<p>The Curmoor, or Vlorican of Guzerat. The plate represents this beautiful bird of about half its natural size; the plumage is extremely correct: it is of the Bustard genus, and esteemed by epicures to be far superior in flavour to the black-partridge, or any other bird introduced at the English tables in India.</p>
+<p>3868</p>
+<p>The Suhras, or Demoiselle of Guzerat. Ardea Virgo. This bird, drawn from nature, is particularly described, and a singular anecdote related of it, in these Memoirs, The Sahras and Cullum, a similar bird, are very common in many parts of Guzerat, and in their most erect posture generally exceed five feet in height.</p>
+<p>LVI.</p>
+<p>The Green Pigeon and Cur-Champa. The bird in the plate is represented about half the natural size ; it is of beautiful plumage, and highly flavoured. These pigeons are met with in most parts of Hindostan, and particularly abound in the Banian trees, whose fruit forms their principal food. The Cur-Champa grows toa large tree, with a rich foliage, and at most seasons is covered with white flowers, which emit a delicate fragrance to a considerable distance.</p>
+<p>LVI. Blue Locust, Thorny-nested Caterpillar, and variegated Mimosa, in</p>
+<p>Guzerat. These three curious and beautiful specimens in the Natural History of Guzerat are particularly described in different excursions in that province. They are delineated of the exact size and colours of Nature, except in the lively azure of the locust, which it would be difficult for art to imitate. The caterpillar, and the elegant Baubul-tree, or Mimosa, from whence it instinctively saws off the thorny materials for its temporary asylum, are fully mentioned in p. 272, Vol. IT.</p>
+<p>369</p>
+<p>LVIII.</p>
+<p>Skeleton Mantis, and Oil plant of Guzcrat. There is as great a variety of plants cultivated for the oil which is expressed from their seeds, as there is of the Mantis tribe of insects, in Guzerat. The plant here delineated is one of the most delicate of’ its kind ; and the mantis, or soothsayer, a singular variety among the creeping-leaves, begging-flies, and other insects of the mantis tribe.</p>
+<p>LIX.</p>
+<p>The Durbar, and adjacent Scenery at Dhuboy. This plate represents the durbar, or palace of the former Hindoo governors, after being a little altered to the English fashion, Itis pleasantly situated on the border of a tank, surrounded by temples and sacred groves of the brabmins. The fore-ground represents that part where cattle were generally led to water, The other sides are enclosed by walls of hewn stone, with steps to the water.</p>
+<p>The Gate of Diamonds at Dhuboy. The Memoirs contain a particular account of the Eastern Gate at Dhuboy, and assign a reason for this distinguishing appellation. ‘The plate represents its present ruinous state, and the remains of its former magnificence, in the temple and adjoining part of the city walls.</p>
+<p>LXI. Specimen of Hindoo Sculpture on the Gate of Diamonds, at Dhuboy. This composition was selected to convey some idea of the immense profusion of sculpture bestowed on this celebrated castern portal, particu-</p>
+<p>370 larly described in the Memoirs. One hundred thousand figures of different kinds would fall far short of the number sculptured on its walls and towers,</p>
+<p>LXII.</p>
+<p>Peasants at a Wellin Hindostan. The engraving was made from a drawing by Baron de Montalembert, and is an exact representation of the subject. The ox carries a double skin filled with water, hanging on each side, which is sold in the cities and towns throughout India at a very moderate price.</p>
+<p>LXIII.</p>
+<p>The Indian Squirrel and Tamarind. These are both of the natural size and colours. ‘There are larger squirrels in India, more like those in Europe; but the little beauty here delineated is common in every town and village throughout Hindostan; perfectly familiar in the houses and gardens of natives and Europeans: the stripes are sometimes of a darker brown, The tamarind leaves and blossoms are of the usual standard; the fruit is shorter than is generally seen, on account of the size of the plate.</p>
+<p>LXIV.</p>
+<p>Grains in Guzerat. Chena, Buntee, Codra, Natchnee.<sup id="fnref:p413-1"><a class="footnote-ref" href="#fn:p413-1">4</a></sup></p>
+<p>371</p>
+<p>LXV.</p>
+<p>Grains in Guzerat. Juarree, Bahjeree, Batty, or Rice. These latter grains, whose Linnean distinctions appear in the work, are more nutritive and valuable than those in the preceding plate. ‘They were all drawn and coloured from nature; and when fully ripe, clothe the fertile purgunnas with the most luxuriant and varied beauty, ina province deservedly named the Paradise of Nations.</p>
+<p>LXVI.</p>
+<p>The Wedded Banian Tree. This tree is so called in Hindostan, where the seed of the Palmyra (dorassus flabelliformis) has been dropped by a bird, or scattered by the wind into the decaying trunk of a burr, or banian-tree, (Ficus indica). ‘The trees thus united form a_ peculiar contrast, especially when the Palmyra soars loftily above the spreading branches and picturesque trunks of the burr. The trees from which this drawing was made grew near the bottom of the excavated mountains in the island of S; Isette; and were much frequented by the Baya, or bottle-nested sparrow.</p>
+<p>LXVII.</p>
+<p>Hindoo Devotees of the Gosaing and Jetty Tribes. The various tribes and castes of Hindoo mendicants are fully described in the Memoirs. ‘The Gosaing with his lark is one of the Gymnosophists, who generally travel throughout Hindostan without clothes, The Jetty, or Bramacharee, is another kind of beggar, who always tics a cloth over his mouth, from the fear of inhaling some animalcula with his breath, and</p>
+<p>372 thereby hastening a spirit into another state of existence, according to the doctrine of the Hindoo metempsychosis.</p>
+<p>LXVIII.</p>
+<p>Hindoo Devotees of the Jungam and Byragee Tribes. These superstitious mendicants have some characteristic difference from those in the preceding plate, the detail of which would be neither interesting nor entertaining to the English reader. Some of the distinctions in the artificial gradations of caste among these people are slightly mentioned in the Memoirs. The contrasted appearance of the well-fed Jungam and the meagre habit of the abstemious Byragee are sufficiently obvious.</p>
+<p>LXIX.</p>
+<p>Scene on the Banks of the Nerbudda, near Chandode, Although mentioned near Chandode, this drawing, made considerably more to the westward, contains a view of the village of Succultera, and the sacred groves in that part of the Baroche Purgunna; with the costume of the natives.</p>
+<p>LXX.</p>
+<p>“Ll Bralonin Woman of Distinction in Guzerat. This drawing was taken from a brahmin female of high rank, who could not, from religious prejudice, drink water drawn by a woman of inferior caste. There is a grace and dignified air peculiar to these women, arising from the simple custom of carrying jars of water upon the head; sometimes two or three are placed on each other. A Hindoo temple and Ficus Indica in the distant view.</p>
+<p>373</p>
+<p>LXXI.</p>
+<p>Small Hindoo Dewal on the bank of the Nerbudda. These little temples, generally shaded by a banian-tree, are built near a Hindoo village, for the convenience of the peasants; and also for the comfort of the boatmen navigating the river; who on festivals, and stated ceremonies, frequently land, and perform their devotions to the deity therein worshipped. The Raje-pipley hills form the distant prospect.</p>
+<p>LXXII. A Banian Tree, consecrated for Worship ina Guserat Tillage. This tree was sketched, not only for its perfect form, and the ramitications and trunks surrounding the parent stems, (from which they did not then extend to a great distance,) but because it gave an exact representation of a village deity often mentioned, in those small hamlcts where no building is appropriated to Hindoo worship. ‘To this stone, sometimes rude and shapeless, and sometimes sculptured into the form of a deity, the peasant repairs to perform his daily devotions.</p>
+<p>LX XIII.</p>
+<p>Scenery among the Sacred Hindoo Groves at Chandode. This view contains some of the smaller dewals, or temples, under the Ficus Indica and groves of Mango and Pepal trees, on the banks of the river Nerbudda, where the brahmins pass their lives in voluptuous indolence, with the female choristers, and dancing girls, Sacred bulls stray unmolested, and monkeys are cherished, while the poor out-cast Chandalah is not permitted to enter, nor even to breathe the surrounding atmosphere.</p>
+<p>374</p>
+<p>LXXIV.</p>
+<p>A Coolie Chieftain in Guzerat. The engraving is from a drawing of a chieftain, or head of the Coolies, a tribe of robbers and pirates settled near the river Mihi, in Guzerat, who are particularly mentioned in these Memoirs: the scene of their depredations is piincipally in the gulf of Cambay, and the navigation between Surat and Bombay.</p>
+<p>LXXV.</p>
+<p>Specimen of the Inlaid-work in the Taje Mahal at Agra. The Mausoleum called Taje Mahal, or the ‘Crown of the Seraglio,” at Agra, erected by the Emperor Shah Jehan, in memory of his favourite Sultana Montazal Zumani, “ Paragon of the Age,” is so fully described in the Memoirs, that it would be superfluous to add any thing further, than that the plate exhibits a fac-simile of the ornaments inlaid in precious stones on the marble and alabaster of the tomb, for many hundred feet.</p>
+<p>LXXVI.</p>
+<p>Lhe Jumma Musjid, or Grand Mosque at Ahmedabad. The engraving is made from a drawing taken on the spot, of one of the most magnificent buildings in Hindostan, still remaining in perfect repair. The minars, or minarets, are uncommonly beautiful; and the plate conveys a complete idea of this style of Mogul architecture,</p>
+<p>375</p>
+<p>LXXVII. Shah Bhaug, a Summer Palace, built by the Emperor Shah Jehan, on the Banks of the Sabermatly, The palace, park, and gardens, at Shah Bhaug are fully described in the Memoirs. This imperial villa was built in’ the beginning of the seventeenth century, and is still in complete repair. The external decorations and interior apartments exhibit an excellent specimen of Mogul architecture.</p>
+<p>LXXVIII1.</p>
+<p>Temple of Fountains, at Cambay. The drawing was taken from a temple of marble, with perforated columns, each supplying a fountain round the dome, as described at large in the work. It stood in the centre of a canal in the garden called Dil- Gusha, or the “ Expansion of the Heart,” belonging to the Cambay Nabob, surrounded by fragrant flowers and aromatic plants; especially the keurah, mogree, roses, jasmin, and double tubc-roses.</p>
+<p>LX XIX.</p>
+<p>The Keurah Tree, in its common Form. The Keurah tree, (or rather shrub, as it seldom exceeds cight or ten feet in height,) is a universal favouriee with the natives of India, of all castes and descriptions. The flowers and farina of this plant are exquisitely fragrant, and more delicate than the mogrce, champaca, and other powerful flowers in the oriental gardens ; it is common throughout Hindostan, and planted in many parts for hedges, scenting the atmosphere with a delicious perfume. The Keurah is called by various names in different parts of India; and is the Pandanus Odoratissimus of Linnacus.</p>
+<p>376</p>
+<p>LXXX.</p>
+<p>A Branch of the Keurah Tree. This, and the other three plates of the Keurah, are struck off from drawings on stone, made from the sketches taken at Cambay.</p>
+<p>LXXXI.</p>
+<p>The Flowers and young Fruit of the Keurah. This shews more distinctly the blossoms and early fruit of a plant so highly esteemed by the Indians. The men wear the flowers falling . wracefully from the turban—the women in various ornaments.</p>
+<p>LX XXII.</p>
+<p>The Fruit of the Keurah. This plate shews the fruit in a ripe state; it is sometimes eaten by the, poorest natives; also the pulp of the stalk in time of famine.</p>
+<p>LXXXIII. A Gracia Chieftain, or Rajah, with his Suaree, or usual Attendants. This print, taken from a drawing by Baron de Montalembert, gives an excellent idea of the general costume of the inferior Hindoo Rajahs and Princes throughout the greater part of Hindostan ; with the usual appearance of their guards and attendants.</p>
+<p>S77</p>
+<p>LXAXXIV.</p>
+<p>Ryjee Sihng, a Bhaut in the Zinore Purgunna. This Bhaut was a native of Scrulah in Zinore; the head of one of the chief families in that very extraordinary tribe of bards and heralds, described in the Memoirs: and the principal security for the Gracia chief: tains in Guzerat,</p>
+<p>LXXXV., View of Cubbeer Burr, the celebrated Banian Tree, near Baroche. This sketch, which I drew on stone, represents the general appearance of this wonderful specimen of the Ficus Lidica, so often mentioned in these Memoirs, of which a finished engraving has been given in the first volume, to accompany the fullest description, ‘The sketch was taken from the bank of the Nerbudda, opposite to the island on which this beautiful tree has flourished for so many ages, and presents a correct outline of this celebrated oriental production.</p>
+<p>LXXXVI.</p>
+<p>Ramifications of a Banian Tree, drawn from Nature. During the many sultry hours passed under the shade of Cubbeer Burr, when the hot winds prevailed in the surrounding atmosphere, T amused myself by sketching the singular roots and extraoidinary ramilications of this umbrageous canopy: froma number of these sketches PE scleeted the present, to make a drawing on stone, by way of multiplying the original sketch for my friends. As such, with the Keura, Baya, and a few other polygraphic attempts on stone, it is introduced into this work.</p>
+<p>378</p>
+<p>LXXXVII.</p>
+<p>Bridge over the River Biswamintree, near Brodera. This being the only bridge of any consequence I ever saw in India, I have introduced it asa specimen of those structures. —It is built of stone; and during the floods in the rainy season, when the stream frequently rises thirty or forty feet, and rushes with astonishing velocity, through the upper arches, it is of so great use in the province, as to render it astonishing it has not been imitated near other principal towns. This bridge was erected when the Moguls possessed Brodera.</p>
+<p>LXXXVIII.</p>
+<p>The Red, Blue, and White Lotus of Hindostan. These Water Lilies were drawn and coloured from nature : they are particularly described in various parts of the Memoirs; and almost cover the Indian lakes. When gently agitated by the breeze, they give them a beauty and freshness not easily conceived by the inhabitants of a colder climate.</p>
+<p>LXXXIX.</p>
+<p>View of Onore Fort, after the Siege in 1785. This engraving was made from a drawing taken on the spot by an officer, after the siege by Tippoo Sultan's forces in 1783, when it was most gallantly defended by Major Torriano and a small garrison, as fully related in the Memoirs. The Black and White Kingfisher, and Spotted Frog of Malabar. These are both mentioned in the preceding account of the natural history of ‘Tellicherry. The former frequently varies in its plumage; the</p>
+<p>379 black marks being sometimes less regular and more predominant; but it always forms a pleasing contrast to the brilliant azure, green, and golden plumage of the other birds of this species. The Frog, so richly adorned by nature, is not uncommon in the lakes of Malabar; which also abound with the aquatic plant introduced in the plate, and many others of singular beauty.</p>
+<p>XCI.</p>
+<p>View on the Island of St. Helena. This is selected from a number of drawings made at St. Helena, some of which, containing the Town and shipping at anchor in the road, would, perhaps, be deemed more picturesque and interesting. The present engraving gives a preferable view of the interior landscape, and manner of enclosing the fields and plantations round the farm houses, to any of the other drawings.</p>
+<p>XCII.</p>
+<p>Flying Fish, Exocoetus Evolans. This unfortunate inhabitant of the ocean was drawn of the natural size and colours, from one which alighted on the deck of the ship, in its flight from its watery focs, and pursued by the sea-fowl hovering over the shual from which it separated. When the oceanic flying fish first emerges from the water, it is of the most beautiful silvery hues, softening the varied shades of purple and blue.</p>
+<p>Medusa, or Portuguese Man-of-War. The latter is the usual appellation to this beautiful production of nature, which expands its light transparent sail at pleasure, and with thousands of its comrades scuds before a light breeze, and cnlivens the surface of the ocean in the tropical latitudes.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0423.jpg" alt="Page 423 of the scan: a picture, a plate or a page with little text." loading="lazy" width="929" height="1273">
+<figcaption><strong>Scan page 423.</strong> Page 423 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 394–423 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_Memoirs:_Selected_and_Abridged_from_a_.../nid=3071384">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p395-1">
+<p>they abound, and furnished the interesting anecdote mentioned at p. 27, Vol. I. There seems very little difference in the gencrality of these animals in the Concan and Guzerat. Malabar affords several varieties.&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-1">
+<p>XXV.</p>
+<p>The Golden Lizard, on a Sprig of the Neva Tree. Nothing can exceed the brilliant colouring of the lizard attempted in this plate; when the sun shone upon the blue and yellow divisions of its body, the richness baftled all attempts at imitation, ‘The Neva tree, when covered with its pensile blossoms, is one of the most elegant vegetable productions in Hindostan.</p>
+<p>XXVI. A distant View of the Hindoo Temple at Alla Bhaugh, with different</p>
+<p>Natives in the Concan. This elegant Hindoo structure was drawn from the temple erected by Govindsett, particularly described at p. 226, Vol. I. The men in’ the foreground, and the women with the water-pots near the well, are in the costume of the better sort of natives in the Concan.</p>
+<p>XXVII.</p>
+<p>Surat on the Banks of the Tappee. The engraving represents this celebrated city in the most interesting point of view, from the English factory to the Dutch bunder, taken on the opposite side of the river. In the centre is the castle, with the British and Mogul colours on the towers; the more distant flag surmounts the Portugueze factory.&#160;<a class="footnote-backref" href="#fnref:p402-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>ceeding the variety of apples in Europe. The Alphonso mango at Gioa, and that of Mazagon on Bombay, have deservedly obtained the preference to every other sort. The fruit is delineated in its various stages, as is sometimes seen on the same tree, adorned by one of the most beautiful Indian butterflies. In this plate Mr. Hooker has exhibited a charming specimen of that correct taste and ability in colouring subjects of Natural History, so eminently conspicuous throughout these volumes, as to make me regret that the plan of this work would not admit of a larger selection of embellishments of this description.</p>
+<p>XXXII.</p>
+<p>Tellicherry, on the Coast of Malabar. The drawing was taken from a ship in the road, and gives a view of this pleasant and healthy settlement, extending frem Tellicherry to Maylan, a fort about a mile distant.</p>
+<p>XXXII.</p>
+<p>Calicut, on the Coast of Malabar. This humble fishing town scattered among the cocoa-nut woods on the Coast of Malabar, is all that remains of the grand emporium of Calicut, which was esteemed amoung the first commercial cities in India, when Vasco de Gama arrived there, after his adventurous passage round the Cape of Good Hope, at the end of the sixteenth century ; as particularly mentioned in the Memoirs.</p>
+<p>XXXIV.</p>
+<p>Cochin, on the Coast of Malabar. This view was taken from a vessel at anchor in the road, and includes the handsomest part of the town, with the entrance of the river. Cochin</p>
+<p>VOL. IV. 3A&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-1">
+<p>‘The carly grains were all drawn from nature, at the commencement of the different harvests in the Dhuboy Purgunna. The Linnean names, and specific distinctions are mentioned in the work: their varied tints, and rich appearance add much to the beauty of the luxuriant plains of Guzerat. These grains are all reaped, in what is called the first harvest, commencing soon after the periodical rains are over.&#160;<a class="footnote-backref" href="#fnref:p413-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="conclusion.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. CONCLUSION.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. CONCLUSION.
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
