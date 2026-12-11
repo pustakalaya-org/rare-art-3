@@ -1,0 +1,502 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-3075206-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Industrial Arts of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>the manner in which general principles operate in one economic type are not necessarily true of their operation in another. When, therefore, we approach the study of the economic phenomena of India, we must bear in mind that we are about to deal with a type of industrial organization which is not the type tacitly assumed in most books upon abstract economics. From this it follows that we shall not be at liberty to assume the truth of any economic theory until we have assured ourselves that the premises on which it rests are satisfied by the Indian conditions. Our ultimate goal ought to be the construction of an independent body of economic doctrines which could be logically -deduced from the observed facts of Indian society. I do not think that the time has yet come when it is possible to attempt a complete statement of the economics of Indian industry; the material at our disposal is at present too scanty. Before constructive speculation can be profitably undertaken the economic facts of Indian life need to be collected, sifted, and, if I may use such an expression, cross-examined to find out exactly what interpretation they will bear. This book is intended to be a contribution towards such a collection of evidence. I shall attempt to sketch in very meagre outline the industrial organization of a particular province, and in so doing expose what I believe to be the principal economic facts in a society of this type. If this investigation could be made complete, it should reveal the premises from which the economics of Indian industry could be framed ; it should make clear which of our current economic doctrines are applicable to Indian society and which are not. Strict logic would demand that this investigation should be a plain record of fact, and should be absolutely free from constructive speculation. But unfortunately it is not easy to collect economic facts without some bias of theory; the possibly relevant, facts are so numerous that it is only from a selection of them that any definite meaning can be extracted, and the very act of selection implies a theory. In the succeeding chapters, therefore, I propose to recognise the necessity of employing some theory about which the evidence can be grouped, and for the most part I shall-make use of the familiar theories which have been framed for European conditions of industry ; but it must be borne in mind that these theories are for India only tentative and provisional, and that they are to be accepted only if they are found upon examination to be adequate explanations of the Indian facts. When the evidence has been collected and examined, it will be possible to point out the exact difference between the Indian and European type of industrial organization. I do not think that this can be done with profit now, but even in the present state of our knowledge it is possible to point to certain broad re-semblances and contrasts between the two types. I do not chink it can be maintained that there are economic forces at work in the one which are inoperative in the other. Thus, to take a. specific example, I do not think that competition is a force of less importance in Indian than in European industry. I cannot find any support for the opinion that competition is in India neutralized by custom. Undoubtedly there is in India a great deal of what is known as ‘economic friction,’ impeding the operation of general laws; but in no country is economic friction absolutely negligible, and when we compare the agricultural classes of Europe with those of India, the difference between them in this respect is not very remarkable. At most, there is a difference in degree, and not in kind.</p>
+<p>But if the economic forces are much the same in India and Europe, there is the greatest difference between the distribution of.economic functions among the various classes in one society and the other. To my mind the most important difference between the two types of industrial organization is this: in India the labourer usually works on his own account; in Europe he is usually a hired man, working for an af employer. There are, of course, in each society some workmen of the type which is characteristic of the other. Thus, although in England the labourer usually works for an employer, and receives wages irrespective of the price at which his employer sells the product of his industry, yet there are a few examples of the labourer working on his own account, such, for instance, as the tinker and the cobbler, who are survivors from an earlier industrial organization. And in India there are some labourers who occupy he the same position as wage-earners in Europe. In all t Indian towns there is a considerable number of men i engaged in manual labour who receive daily or monthly wages, but as the urban population is only a small fraction of the total population, they are relatively of small importance. In the villages also there are almost always a few persons serving for wages. But the great bulk of the labouring class of India are men who work on their own account, and not for an employer, In addition to supplying the labour neces- { sary for the production of wealth, they direct industry and undertake the risks of production—that is to say, they discharge the functions of the entrepreneur or ‘business manager in Europe. ‘Many important consequences follow from this distribution of economic functions, and they are those which most clearly differentiate the Indian from the European organization of industry. To the student this particular distribution of functions is important, because it invalidates the application to India of most of the current economic doctrines about the working classes. Thus the rate of wages, which appears to . i: an American writer ‘the paramount question to the vast majority of the people of civilized lands,’ is.a matter of very slight concern to the working class of India.*</p>
+<p>Dear bread, too, the apprehension of which causes so much anxiety to a working man in Europe, is to the small farmers who form the majority of the Indian population welcome evidence that their produce will fetch a good price. And to take a historical case: the inflation of the currency, which inflicted a great injury on the English working classes in the reign of Henry VIII., was in-the last century a positive boon to the Indian working man, for it gave him a small but much-needed advantage over his creditor the village money-lender. But it is not in its relation to economic theories, but in its bearing upon the production of wealth, that the distribution of functions: most deserves attention. The part of the entrepreneur may be played by either the landlord, the capitalist, or the labourer, or, as is often the case in Europe, by a fourth person who is only an entrepreneur—one, that is, who leases his land, borrows his capital, and pays wages for labour, and whose only function is to initiate industrial opera~ tions. But the efficiency of industry will differ very much according to the class of man upon whom the responsibility of directing it happens to be thrown. The production of wealth is most likely to be large in countries in which, as in Europe, the direction of industry is in the hands of a man who. by education and natural ability is specially fitted for the task. In Europe and America the ideal entrepreneur is a man fully conversant with all the processes of production, and always on the alert to discover more efficient or more economical industrial methods; he grades his ‘workmen to their work according to their individual capacities, and he studies the demand of his market in<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">1</a></sup> order to dispose of the product to the best advantage. ° When industry is so directed, it is likely to terminate in the production of a greater volume of wealth than when it is controlled by an uneducated labourer who has to combine these delicate tasks with exhausting manual toil. In India the direction of industry is in the hands of men who have no chance of learning about new methods of production, new mechanical appliances, or of studying the condition of the market.. The peasant who cultivates a small holding, for instance, is not in a position to learn of the existence of unfamiliar varieties of grain or cotton; he has no opportunity of finding out what devices for lifting water or crushing sugar-cane have been invented, or what degree of success they have achieved. His acquaintance with the market is confined to knowing of a demand which has clearly manifested itself; he has no means of ascertaining what the future movements of the market are likely to be. The hand-weaver is in the same position: he has no opportunities of learning of the mechanical improvements by which the efficiency of his loom could be enormously increased, and he continues to ply his craft in the fatiguing and ineffective fashion which his predecessors followed a thousand years ago. In these circumstances the total output of wealth cannot be as great as in a society in which industry is directed by men possessing technical skill, commercial knowledge, and administrative ability. Between one society and the other there is the same difference as there is between a mob and a highly-disciplined army led by competent officers.</p>
+<p>The wealth produced in. a country is the national dividend. fro m which all. the factors. of. production. Feceive their.reward. Where the national dividend is , Small, the share which falls to the labourer’s lot is ‘small also, and it is a natural result..of his methods of production that the Indian labourer gets a scanty ‘reward for his toil. Theory and evidence alike confirm the paradox that where the labourer works on his own account, as in India, the reward of his toil is much smaller than where, as in England, he works for an employer.* ..</p>
+<p>In some respects, however, the Indian industrial organization is more favourable to the labourer than the European. In Europe the labourer cannot begin to work without the. permission of the employer; the land, the implements of production, and the raw _material are all under lock and key, and the labourer can only get access to them if he complies with the terms which an employer offers him. The European workman who is thrown out of work not only sees his children ill fed and ill clothed through no fault of his own, but has to bear the added bitterness of the injustice of his misfortunes. Among the lower orders of labour there is the further danger that the workman will be degraded by the irregularity of employment. The man who has to get his living out of a little plot of land is at least free to work when and for as long as he likes, and has the strongest inducements to industry. To the Indian cultivator, ground down<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">2</a></sup> between a rack-renting landlord and a usurious moneylender, it may be but small consolation to learn that the armchair philosopher thinks he is in a position which favours the growth of the economic virtues, but it remains true that he enjoys some advantages for which the English workman sighs in vain, There is one other general observation to be made regarding the Indian organization of labour—namely, that it is one in which it is not possible that the division of labour should be carried very far. Owing to the necessities of agriculture, the people are scattered over the face of the country in small villages, and, owing probably to the defectiveness of communication in the past, these villages constitute self-sufficing industrial units; as the division of labour is limited by the possibilities of exchange, there is no opening in such villages for specialized skill. In agriculture, which is the main occupation of the rural population, this is not a great evil, because it has not in any country been found possible to carry the division of labour very far in agriculture; but the subsidiary industries would be made much more efficient if labour could be further divided. As however, the object of this book is to record the phenomena of Indian industry, and not to speculate upon the data we already possess, I will proceed at once to an examination of the facts. My survey will be confined to that portion of India which has been known at different times as the Ceded and Conquered Territories, the North-Western Provinces and Oudh, and the United Provinces of Agra and Oudh. My reason for confining attention to one particular province is to bring out distinctly the essential features of a particular type of industrial organization. Were I to attempt to embrace all India in a single survey, I should be compelled to subject every general statement to some qualification, and thus the distinctive features of the Indian organization of industry would Poe be blurred and confused ; but in a particular province the economic conditions are sufficiently uniform to permit of general statements which present clear-cut and intelligible outlines. If the industrial organization which prevails in the United Provinces is found upon examination to be typical of the whole of India, then the examination of the type in one province is sufficient for the understanding of the whole country; if, on the other hand, it is found that in Madras and Bombay other economic conditions prevail, then there would be loss instead of gain in attempting to make general statements about two dissimilar economic types.</p>
+<p><em>Scan pages 8–15 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Industrial_Arts_of_India/nid=3075206">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p11-1">
+<p>‘The paramount question—the one which is of prime importance to the vast majority of the people of civilized lands—is, What makes the rate of wages ?’—‘ The Distribution of Products,’ by Ed. Atkinson,&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Those who amuse themselves by the manipulation of conjectural statistics may be interested in the result obtained by comparing Mr, F. J. Atkinson's estimate of the annual income of British India with Mr. Chiozza Money’s estimate of the annual income of the United Kingdom. Such a comparison yields this result : Wages of 35s.a week in England represent the same proportion of the national dividend as Rs..7 a month in India. I am inclined to think from personal observation that this is not very far from the truth : the man who, earns. Rs..7 a. month. in India probably does. occupy. about. the same position in.the social scale as the artisan who earns 35s. a week in, England. The figures for wages in ‘Prices and Wages’ are so untrustworthy that no statistical comparison can be made. The figures upon which the above calculation is based are:</p>
+<p>Population Income</p>
+<p>\: in Millions, in Millions.</p>
+<p>United Kingdom... ee 42 ee [Skt.]</p>
+<p>British India _- wee oe eae, Q3T age 584&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

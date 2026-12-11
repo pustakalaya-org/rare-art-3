@@ -1,0 +1,512 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-3078757-text/grouping.html">
+<link rel="prev" href="introductory.html">
+<link rel="next" href="architectural-treatment.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. GROUPING - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-grouping" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. GROUPING
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Residential Buildings Suited to India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="residential-buildings.html" class="md-nav__link">
+<span class="md-ellipsis">
+RESIDENTIAL BUILDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-books-consulted.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF BOOKS CONSULTED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. GROUPING
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="grouping.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. GROUPING
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-grouping" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 GROUPING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="architectural-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Architectural Treatment
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="furniture-and-interior-decoration.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Furniture and Interior Decoration
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mitigation-of-heat.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Mitigation of Heat
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="business-aspect-of-house-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Business Aspect of House Property
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-plans.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Introduction to Plans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-key-to-the-reading-of-plans.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A Key to the Reading of Plans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bungalows.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BUNGALOWS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="storied-cottage.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STORIED COTTAGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-grouping" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 GROUPING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-grouping">Chapter 1: GROUPING<a class="headerlink" href="#chapter-1-grouping" title="Permanent link">&para;</a></h1>
+<h2 id="11-grouping">1.1 GROUPING<a class="headerlink" href="#11-grouping" title="Permanent link">&para;</a></h2>
+<p>In this chapter if is intended to take each department such as, drawing room, bed room, kitchen etc. separately and to discuss it in detail with regard to its internal conveniences and its relation to others. But before doing so, it would be well to take specific instances of Indian houses and to consider what accommodation is required in each case.</p>
+<p>Let us leave aside the poor cultivators or men belonging to the class of an unskilled labourer, commonly called a ‘Coolie’. These, on account of their abject poverty, have to be content with a small verandah and one room which has to serve them as a kitchen, a dining room, a purlour and a bed room, all in one.</p>
+<p>Let us take the case of a lower middle class family, belonging, say, to a clerical or artisan class. The minimum requirements in this case are: a verandah, a kitchen-cum-dining room and two bed rooms, the principal one of which serves also asa parlour. People of slightly better means add a dining .room, which is also a female apartment, and a closed bath room. People on whom worldly favours have shone still more brighily, require a drawing hall, a dining room, a separate female apartment, with one or two additional bed-rooms according to the number of members in the family.</p>
+<p>The air on the first floor being undoubtedly much drier and purer than that on the ground floor, itis desirable to arrange all the bed rooms on the first floor and the remaining apartments such as kitchen, dining room, sitting room etc. on the ground floor. But in India people, particularly those belonging to the middle class, find it more convenient to have ail the rooms on the same floor, as it saves them—particularly the ladies of the household—the labour of going up and down the stairs several times a day. Hence semi-detached houses with kitchen, dining, parlowr and bath recom on the ground floor and bed-rooms on the first floor, do not find favour in India.</p>
+<p>Lt will be seen from the above ‘that the maximum accommodation required by an Indian family consits of (1) a Verandah (2) a Drawing room (3) Bedrooms {4) Kitchen (5) Dining room (6) a Ladies apartment (7) a Store room (8) Worship or prayer room (9) a Bath room (10) a Staircase (11) a W. C. or a latrine.</p>
+<p>Detailed discussion of grouping of all these rooms will cover the requirements of families of all grades of society.</p>
+<p>(i) A Verandah,</p>
+<p>A verandah ora loggia is almost an essential feature of an Indian home as it serves many purposes. Firstly, it is used for keeping shoes, sticks, umbrellas etc. directly as one enters the house; and also for storing prams and cyeles. Qndly, if serves the purpose of a waiting voom - for a stranger or a visitor before he is ushered into the reception or drawing room. 3rdly, it’ serves as a passage giving an independent access to other rooms of the house, thus preserving their privacy. The fourth purpose is its use as a sitting out place in the evening or by night after dinner, enjoying some light reading or post-prandial talks with friends in a flood of cool breeze. In the cottages of people of humble means this is often the main sitting room. The fifth and the most important purpose served by a verandah is, that it protects the walls of the house on that side from being heated by exposure to the sun’s rays. This it does in two ways: firstly, by sheltering or screening the wall from the sun’s rays and andly, by offering to them a buffer or a sort of cushion of air, whichis a very bad conductor of heat. Thus the air entering the rooms behind it, is first cooled down to a considerable extent.</p>
+<p>To secure comfort, verandahs on the South and West are indispensable, but if funds permit, they should be provided also on the Bast and lastly on the North. The latter is rather a luxvry than a necessity. If exigencies of money do not permit fo provide them onthe South and West side, there should be one especially on that particular side on which the bed rooms require protection from the heat of the after~noon sun especialy in summer. Not only are verandahs Necessary on the ground floor, but also on the upper ones,</p>
+<p>When a verandah is required only for mitigating the heat of the summer and noi for the purpose of serving as a waiting room, an excellent arrangement is to havea cheap structure built of wooden ballies or posts supporting a trellis above, on Which is trained a vine creeper. The thick foliage which the vine gives forth in summer effectually excludes the sun and cools the hot breeze, and in winter, when its foliage ig thin it allows the warmth of the sun to be freely enjoyed. The vine has a luxuriant growth and if well manured and trained it would cover the trellis not only on the ground floor but on the first floor also in a couple of years and would last for many years.</p>
+<p>Verandahs are very often specially placed on the East or South-east and so designed, that they should be flooded with the morning sunshine and afterwards when the shutters are closed the sun’s heat is, to a certain extent, ‘trapped’ inside. Such verandahs are called ‘Sun-traps’ and are most enjoyable in cold climate. The sun’s rays have got the power to kill all noxious germs and give’ healthy and cheerful appearance and purify the air. For this purpose some times special “Sun-baths” are constructed in Western countries. Particularly in the first stage of tuberculosis sun-baths have got, it is said, a great curative effect on persons affected by it. In the lattitudes covered by India the sun is very hot in the latter part of the day. However, a few hours’ sun-shine in the morning, particularly in winter, is very pleasant. To take full advantage of such a sun~trap, the verandah should be protected by walls on the North and South and there should be windows on the East of the full height of the verandah, closed by glass shutters so that when sufficient sun-shine has been admitted the shutters could be closed.</p>
+<p>Tf a verandah is designed simply for the sake of a passage or corridor giving an independent access to certain rooms, it need not be more than 3 or 4 ft wide. Any width more than this for this purpose is a waste. If, however, itis to be used as a sitting or waiting room, its width should be 614 ft. as a minimum, (although 7 to 10 ft. would be better ), in which case one can conveniently spread a camp cot and lounge on it whenever necessary. Any intermediate width serves neither of these purposes satisfactorily and hence, is practically a waste. Thereis a disadvantage also from a deep verandah, in as much, as its roof is likely to darken the room inside and make it look dull and gloomy, unless rooflets (also called ‘gablets’) are provided. If the room happens to have one wall exposed to open space, itis possible to light it independently from windows in that side; but if it is a central one, the projecting low verandahs prevent 16 from being sufficiently lighted which is unavoidable, ft is possible to cover the roof of the verandah with glass tiles, but it is both expensive and inconvenient from the heat point of view.</p>
+<p>Projecting balconies, which are also a sort of verandah are useful, particularly, when opening from a landing of a stair case. These we see in many of the ancient public buildings such as the Gol Ghumat at Bijapur. After winding on a few steps when one has got a feeling of slight exhuustion, these balconies serve as a resting place where one can breathe fresh air and enjoy a view of the landscape, and are good in that respect. But when they stretch out from windows in private houses, particularly in an urban locality where houses are not far removed from each other, they do not serve any better purpose than an additional relieving feature in the elevation of the building, which adds elegance to it. It also protects the room inside from the piercing rain, which purpose could be equally served by suitable bonnets over the windows. But this is secured at a sacrifice of considerable amount of money for a small doubtful advantage. From another point of view, they do a positive harm to our neighbours viz. they seriously interfere with the privacy of the neighbouring houses. No one would raturally like to be watched by his neighbours from a projecting balcony.</p>
+<p>(2) Drawing Room,</p>
+<p>Every cottage, whatever its size, should contain at least one spacious room,call it by whatever name you like, a ‘drawing room’ a ‘parlour’ or ‘a main or living room®. To the Indian it is almost indispensable. Many and varied are the purposes served by it. It is mainly used as a reception room, as also for holding social functions. It is required to be used as a dining room on special occasions like marriage, feasts etc.; or on holidays when a number of friends are invited to dinner, the drawing room is required for boys and girls of school going age to study their home lessons. It is at times required to accommodate occasional guests who are never wanting ina middle class Indian family; It is also required as a congregation room on occasions of some religious discourse or some such festivities and so on.</p>
+<p>The miniinam size for a drawing room should be 15 ft.«12 ft. Th should be well ventilated and lighted with large windows preferably starting from the floor level. The doors especially the one at the front and the other at the rear, should have a minimum size of 3°« 6’ so that pieces of heavy furniture could be easily moved in and out. The position of heavy pieces of furniture such as tables, almyrrahs, suites, sofas eta, should be invariably shown in plan and the positions of wall cupboards etc. should be aecordingly fixed. This simple matter, if neelected at this hour, is likely to cause a great inconvenience afterwards.</p>
+<p>As tegards the position of the drawing room in an Indian home, it is best situated on one side ‘im the house with an entrance from the front verandah. Amongst Europeans it is usually placed near the front door. In that position it occupies a central place which though convenient to the style of living of the Europeans, causes inconvenience in Indian families. It interferes with the free movements and actions of the ladies working in adjoining rooms. Amongst Mahommadan and other communities, where privacy in an exageerated form, viz. Pardah, is still in vogue, the drawing room in a central position causes 2 positive ine convenience.</p>
+<p>Mouldings of any sort, even comices and ekirtings on the inside of the drawing room, ov in fact, of any room, to give a decorative effect should be scrupulously avoided as they present an ideal breeding place for germs of disease.</p>
+<p>Very often, a wooden plank about 6 to 9 inches wide is fixed, flush with the plaster surface all round the drawing room, horizontally at a height of 3 ft. above the floor level and polished well. This is for protecting the plaster of walls which is likely tobe damaged by the backs of chairs siviking against it, A picture rail fixed about 9 inches above the level of the top of doors provides a means for resting picture frames. This serves also as a dividing line between the costly oi] paint or distemper below, and the simple plain whitewash above, which arrangement is not only economical, but also pleasing to the eye and excellent from the sanitary point of view. _ As far as possible, pegs should not be fixed into the walls at random. some clothing or other is bound to be hung from them which looks unseemly. If necessary, a set of a few pegs should be fixed ta the wall in a corner for the purpose.</p>
+<p>Often times the drawing room of the usual size proves to be too small on some of the special occasions mentioned above. To mieet such an emergency, a double drawing hall is sometimes provided. For this, the partition wall extends a foot or two from each side, over which an arch is built. The space below the springing of the arch is closed by a moveable or sliding, thin, wooden partition which can be closed or opened at will, so that one big room could be made out of two. A partition wall could be safely built on the top of this arch on the first floor. If, however, additional safety is desired a joist may be placed on the top of the arch to support it.</p>
+<p>A skirting of black japan, coal-tar or a paint of dark, chocolate or slate colour, a foot wide all round the wall above floor, not only looks well, but is sanitarily good and allows the floors to he freely washed with a disinfectant in water without staining the distempered surface.</p>
+<p>(3) Bed Rooms,</p>
+<p>These are the most important rooms in a house. One spends more than 14 of his life at rest in sleep here. Amongst Europeans two persons are commonly supposed to occupy one room without constituting a case of overcrowding. Thus if there are 5 or 6 persons ina family they require a house with three bed rooms.</p>
+<p>It is a pity, that on account of poverty and ignorance of the importance of ventilation, little or no attention is paid in India to this most vital question. In many places, especially among the poor classes residing in villages, the number of occupants of a bedroom is determined by the possible number of mattresses which could be spread on the floor from wall to wall in the room. Four, five, or even more persons ure in the habit of sleeping in it Of course, in many paris of India cots or charpois (four legwed coir-matied wooden cots) area luxury which even the middle classes cannot afford to enjoy. In farmers’ huts, even young calves and dogs are allowed to occupy a corner of the same room, The one or two small windows (if such holes, in wall, deserve the term, ) that there may be in the walls, are also closed for fear of draught,</p>
+<p>* © According to the census report of 1921, there ave 1,75,001 one-room tenements in Bombay, giving an average of 4.03 persons per room and no less than 65.8 per cent of the population live in one-room tenements !</p>
+<p>Many of the rooms are occupied by more than one family! The rent of these rooms is from Rs. 10 to 12 per mensen; the average monthly wages of this class is Rs 30 per mensem. The result of all this could be very well imagined. The low vitality, the very high death-rate, anwmia, tuberculosis ( particularly in females) and high infant mortality etc. are all directly traceable to the overcrowding in bed rooms, The farmers, who have to work all day in the open field, get pure air by day and thus have got this relieving feature partly to compensate for the overcrowding in bedrooms by night. But the mill hands and other labourers whu have to work the whole day in an atmosphere congested with smoke, and who do not get a chance to breathe in free air also by night, fall an easy prey to diseases. In old times, Agriculture was the main industry of India, which required the majority of people to do work in the open air, and that preserved their health. In this industrial age, people are leaving agriculture behind them in the villages and flocking to industrial centres in cities, which have attracted large numbers even from the middle classes who follow pursuits of clerical or other allied nature. Males go oul of doors during af least a part of the day, but females have to spend all their time at home doing domestic work, which has resulted in lowering the - * Satutation in Iudia by Turner and Goldsouth p. 961 general stundard of vitality amangsi them. Tb is futile to expect that the children born of such mothers who ave the future citiens of Endia, would be strong and healthy. Therefore, if India watts to live amongst the nations of the world, she must solve this problem of housing the middle and working classes satisfactorily, and the sooner she does it, the better,</p>
+<p>The minimum window area, requized bv the municipal by-laws, is 1/10 of the floor area. But this should abways be exceeded. In domestic buildings a minimum of 350 cubic fl. of space for an adult and 200 c. rt. for every child under ten, should be made while designing bed rooms. Besides this, a suitable allowance should be made for every piece of furniture. However, the quantity (square ft. of window area} and quality (eross and through openings) of ventilation is of greater consequence than either the floor area, or the cubic space allotted per head.</p>
+<p>The above considerations will give sume clue tu the sizes of bed rooms. From a practical point of view 15’x 12’ has been found by experience to be a good size for a bed room in the houses for the middle classes. As has already been stated, an oblong room is more convenient, particularly as a bed room, than a syuare one and thiit ao room should be less than 100 sq. fit. in floor area.</p>
+<p>Bed rooms should be placed on the side of the direction of the prevailing wind and if this happens to be the west, the wall on that side should be protected from being heated by the sun’s afternoon rays by the provision of a deep verandah on that side. The ideal conditions ure, that the sun should shine in the hed rooms for some part of the day, preferably in the morning, and a free breeze should veniilate it by night.</p>
+<p>Asmall bath room combined with a dressing room attached to bed room, is more or less a modern necessity inthe houses of the well-to-do. Hlowever, in small cottages, is is desirable to so arrange the bed rooms that the services viz, bath room and the w.c. are easily and independently approachable from every bed room. In the designs given in the following pages, a special attempt has been made in this respect.</p>
+<p>(4) Kitchen.</p>
+<p>{f the room for the kitchen is a spacious one, there is no need of a separate scullery for the Indian manner of living. As far as pousible, the kitchen should be in a separate block cut off at least 10 ft. by a cavered passage from the main building. However, with this arrangement it is not possible to keep an eye on strangers entering the front door. Besides the ladies feel the isolation of their sphere of life (wherein they practically spend their whole time, } from the rest of the household, and sometimes resent It.</p>
+<p>For the Indian manner of living, especially in the cottages of the poor, there is no necessity of a separate dining room if the kitchen is a little more spacious, For this purpose the room should be rather oblong; 10°x 15 to 18 ft. is the best size. The length should be at least 114 times the width, so that, the actual portion used for dining is far removed from the heat of the chulla range,</p>
+<p>There should be as many wall cupboards aid shelves in the kitchen as could be accommodated without interfering with the strength of the walls. One of them viz. that forthe larder should be situated in a cool corner and should have shutters of perforated zinc or fine wire meshing with “ air bricks’ behind, for a thorough ventilation. This would be useful for storing milk and its products such as curds, butter, ghee and the Like.</p>
+<p>There should be at least two windows with half glazed and half perforated zine plate shutters—one for lighting the chullas and the other for lighting the other part of the room. The provision of halt shutters of perforated zinc sheet or fine wile meshing is necessary for the purpose of ventilation and prevention of flies entering the kitchen. Flies are vehicles of disease germs and must be vigilautly guarded against, by making suitable provision for the purpose.</p>
+<p>The chullas should be located below an arch 4 ft. wide, 19” deep and 3 ft. high at the centre above the floor level. There should be a hole about 8 inches in diameter at the top of the arch as an outlet for the smoke. This hole should be plastered smooth on the inside while still the masonry work is in progress. This should end at the top in a chimney which should be carried at least 213 FL. above the ridge.</p>
+<p>There should be a small sink near the chulla in the opposite corner with a Nhkani-lruptixed in its bed, The bed and sides of the sink should be lined with glazed tiles or polished shahabad or katni slabs and if that is found to be too costly the sides should be lined with cement plaster and the bottom witha whole shahabad piece with a good slope in the corner towards the Nhani-trap.</p>
+<p>The kitchen should be placed as far as possible in the corner opposite to the direction of the prevailing wind, In the Deccan, the North-east corner is found to give the best results and South-east the next best, the object being, that the smoke and strong smells emanating from the kitchen, should at once escape aut of the house through windows in the outside wall, instead of escaping into other tooms of the house. As an additional precaution towards the latter end, the kitchen should be separated, if possible, by a small Jobby; and the doors opening from the kitchen into other rooms, should have no ventilators or fanlights, so that when these doors ave closed the kitchen smells are effectually shut out from the living rooms of the house.</p>
+<p>(5) Dining Room</p>
+<p>Tithe kitchen is sufficiently spacious, even a verandah on the rear side closed with a dwarf wall 3 ft. high and a trellis work above, will serve the purpose of the dining room in small cottages. When a separate dining room is to be built it should be located as near the kitchen as possible. Provision of one or two cupboards and a few 1/2 inch galvanised iron pipes, galvanised steel wires or at least long bamboos fixed horizontally in wooden blocks fastened to the opposite walls a foot below the ceiling, for drying wet linen, make the arrangements in the dining room complete.</p>
+<p>(6) A Ladies’ Apartment</p>
+<p>This roomis a necessity man Indian funit y Ladies do require a senarate sitting room to reepive their friends and enjoy spare time chats with them, This room also should be airy and well Ughted and should be situated year the dining roou. dn humble cottages, the dining room also serves as a ladies’ apartment.</p>
+<p>(7) Store Room</p>
+<p>This room also is a necessity in houses for the middle classes. Jn very small cottnges roonry wall cupboards and a Joft, either in the kitchen or in the dining room, serves the purpose of a store reon, One or two underground cupboards (described on p. 40) would be very much appreciated in smalt cottages in particular. The store room should, as far as possible, be situated near the kilchen and should have a stone paving soas to preclade the possibility of rats entering and making their home there. Rais, not only, do a lot of damage, hut alsa eatry on their body, the potential danger of fleas affected by plague. The store room = should be well lighted and ventilated and there should be a vow of shelves all round. The lowest paw should be at Jeast 9inches above the floor level se that the floor could be easily cleaned and washeat of all dust. For an ordinary faqily a store room of about 10 ft, 6 ft. should be adequate enough.</p>
+<p>In rural districts a bigger store room is required to store staple food grains ets., which are avatlahle at a cheaper vate during the harvesting season. Besides a fuel room or a coal cellar spacious enough to store fuel suffvient for the requirements of 4 months of the monsoon season, is required in addition.</p>
+<p>With large families there is always a heap of lumber which though not quite useful, cannot be thrown away. One of the rooms of the detached out~buildings should be devoted to this purpose.</p>
+<p>In addition io this, some space for putting bicycles or a perambulator is very often required in the cottages of the middle class people. The space below the flight of stairs is suitable. if the latter he situated not far from the front entrance.</p>
+<p>(8) Worship or Prayer Room</p>
+<p>Of late, very few people can afford to devote 4a special room for this purpose especially in cottages in the urban area, for many reasons. The chief amongst them is, that one finds very little time for this purpose in the midst of a modern busy life. @ndly, the space is very much restricted and thirdly, there is a want of funds for building on any more area that what is absolutely necessary. In the up-country places all these things are favourable. There is any amount of leisure; site is unrestricted In extent, and the building materials and labour are comparatively cheaper. Ifa provision of this room is desired, it should be situated ina secluded part of the house, free from disturbance of any sort. It should be well ventilated and lighted, but there should be an arrangement to make the room partially dark when required. Slight darkness particularly combined with seclusion tends to increase} the solemnity which is very much desirable in this room for inducing concentration of mind.</p>
+<p>(9) Bath Room</p>
+<p>The main bath voom should be on the ground floor and near the kitchen. If a hot water boiler is to be kept in the bath room a minimum size required for it, is 6x10. Tf used omly sor bath purposes 5’x8’ isa sufficient and convenient size. There should be two windows in a bath room—one for ventilation, situated at a height of 5 ft. above the floor level und another ata low level with frosted glass shutters for admitting light but maintaining privacy. It is convenient in small cottages to keep the height of the bath room low (say about 714 or 8 ft.) and te provide a loft above it for storing fuel or any other articles of lumber. The loft should be well lighted and ventilated and it should have a hinged door of expanded metal to keep rats out.</p>
+<p>The Indian way of taking a bath requires some part of the floor say 3’x 3’ preferably that in corner to be lawered in level by about 3 inches than the remaining and a smoothly dressed stone 18’« 18’ and about 6 inches high, fixed im the centre for squatting, while taking a bath. The entire Boor of the bathroom and the inside lining of the wall to a height of about 4 { should preferably be of whtite glazed tiles, or, if its cost be found to be prohibitive, -the floor should be paved with Shahabad or some other kind of slabs and the sides with cement plaster. As far as possible lime in the form of mortar or calcareous composition of flagstones, should not be allowed at Jeast in the sink or the lowered part of the floor, as urine, which contains an acid, acts chemically on the calcareous matter, and unless copious water is poured for flushing immediately after use, it causes a bad stink and wears the stoneaway. Even trapstone paving is preferable in rural districts, though from a sanitary point of view a smooth surface cannot be given to it so easily. A Nhani trap should be fixed in the bottom of the sink towards which the floor should slope, Inno case should the water be allowed to stagnate near the house. It causes not only damp, but also breeds mosquitto-larvaa.</p>
+<p>The provision of a cormer—shelf at Sleft for keeping a soapbox, a towel rack, another cornershelf 9 inches above the floor level with perforations for draining off water from wet and soiled lmen and a shower-tap, if feasible and necessary, make the arrangements in the bath room complete.</p>
+<p>Whether water is heated in a boiler or in an open copper pot placed on a chulla, a smoke*outlet is a necessity; still to preclude the possibility of the smoke entering the house, the main bathroom should be located in a place opposite to the direction of the prevailing wind and should have no ventilators over the doors opening into other rooms from the bath room.</p>
+<p>Though a bathroom attached to every bed room isa luxury which only the rich people can afford, there should be, in addition to the main one, a common bathroom, which guests and other occasional visitors, could use without encroaching wpon the privacy of the family. If bed rooms are located on the first floor, there should he a bathroom equipped in all respacts, also on the first floor with an independent passage to it from each bedroom.</p>
+<p>(40) Staircase</p>
+<p>The staircase is the main thoroughfare of intercommunication between the floors and as such is of very great importance. Bat generally there is a tendency with people, of effecting an economy of space in this particular respect ata sacrifice of considerable comfort. If the upper floor is exclusively devoted to bedrooms, the staircase could be located at any convenient place inside the house. Butif aome of the rourss on it are to be used as silting roams as well, which outsiders may occasionally visit, the position of the staircase must be such as will afford it an entranes independent of the other rooms on the ground floor. That is why many people like to post it in the front verandah. If it is situated in the latter place, another staircase on the rear side, for the use of the ladies, will add much to the convenience and privacy of the household.</p>
+<p>In order that a staircase may be comfortable it must satisfy the following requirements:</p>
+<p>(1) It should be airy and will lit.</p>
+<p>(2) Thestairs should be easy and comfortable. There are two rules for guidance to determine the mutual relation between the tread and riser: one IS, tread &lt; riser = 66 inches and the other is, tread+2 x riser =28 to 24 inches. Note:—The limiting dimensions are, that the riser should never be more than 8 inches and the tread less than 9 inches. 6” riser and 11" tread are very satisfactory dimensions; 614" and 10” are next best. These will be appreciated by old people and invalids who find stairs in general difficult to negotiate.</p>
+<p>(3) There should be at least 614 ft clear headway above any step.</p>
+<p>(4) The width of the stairs in a winding flight should be the same as in the straight one.</p>
+<p>(5) The stairs should be sufficiently wide (314, if not 4ft.) so that. two people should be able to stand abreast comfortably and pass by each other. it also easily permits pieces of heavy furniture to be carried to upper floor. This precept, however, in Indian cottages, is honoured more in the breach than in the observance. 3 ftis the minimum width’ required even in the smallest cottages.</p>
+<p>(6) As a rule a staircase should not have triangular or winding steps at ali, Not only do they tax the ingenuity ‘of carpet Jayers, but they cauge a positive harm. Firstly. people going down the stairs are much more likely to slip on the “winders” than on the stright steps and, secondly, if they slip they fall down a large number of stairs which is likely to make the fall a serious one. Young children are very susceptible to this in particular. It is therefore prudent to leave no chance for possible risks by spending a few rupees more and altogether avoiding winders even at the sacrifice of an easy riser. Jf for exigencies of space they are unavoidable, they should be at the beginning of the flight near the ground, so that, if a fall does occur at all, it should not be a severe one.</p>
+<p>(7) As far as possible the height of the risers should be uniform. A difference of even 146 inch in the height of one single step, though not gnite apparent to the eye, is at once susceptible to one’s jegs and causes one to startle and stumble.</p>
+<p>(8) Each flight should have not less than three steps at Jeast, and as far as possible the number of stairs in each fight should be uniform.</p>
+<p>(10) The staircase should, asa rule, be fireproof, especially if there be only one.</p>
+<p>(lt) Not more than 10 steps should come together in one Aight. But this is not always possible.</p>
+<p>(12) A staircase just in front of a house gives @ poor appearance. Aesthetically a geometrical staircase (one having three or more flights at right angles to each other) is good. It also affords easy facilities for lighting and its “well”, or the central hollow portion, forms a geod position for a lift. But it involves a danger in case of an outbreak of fire, as it provides an air chamber anda sort of chimney which causes the conflagration to spread. Moreover, it totally blocks the descent under those circumstances.</p>
+<p>In flats and tenement houses in particular, unless there is a separate emergency exit, the staircase should necessarily be fireproof.</p>
+<p>val</p>
+<p>Comfort Room.</p>
+<p>You may be strong and stout, and your entire family enjoying excellent health, now, at the time of building your house; but you should not lose sight of the rainy~day too. There is every chance of yourself or some one of your family falling sick, some time in future. Again, it is likely that there might be some aged or an infirm person in the house dependent on you—why,. you yourself cannot escape old age in course of time. Henee, itis prudent to have in view one room mainly designed for comfort of the aged and the sickly, which can be properly called a “hospital or a sick room”, but at the time of building a new house in the expectation of health and happiness, the word may sound rather inauspicious or freakish, hence, to follow M. Coule and make it suggestive, let us call it a “Comfort Room.” For being really comfortable, it should satisfy the following requirements :—</p>
+<p>(1) It should preferably be on the ground floor to save the sick or the aged person, the troubles of going up and down the stairs. Ef there be any lift for the purpose, then the Ist floor, which is healthier, is preferable, still there should be an easy staircase without any winding steps, for use in times of a possible break~down. of the lift,</p>
+<p>(2) A bath room, anda w.c., where there is a Water carriage system, or a commode arrangement whore there is a conservency system, should be quite close to it, preferably in an ante-room.</p>
+<p>(3) The room should be so situated that it will be flooded by the morning sunshine, and will also get a free breeze by night. A south-east comer would be appropriate for this reason, witha verandah on the South.</p>
+<p>(4) In the cottages for the middle classes i should not be far removed from the kitchen, so thai it should be possible for the ladies to attend or render prompt service especially to the aged who are not in need of a constant attendance. Still, it is advisable to have another room, close to the comfort room which an attendané could occupy.</p>
+<p>(5) There should be windows for ample light and a thorough ventilation, with blinds for obscuring light whenever necessary. Some sick persons find strong light unbearable.</p>
+<p>(6) The room should be rather commodious 15°« 12" is a good size. but that depends upon the size of the cottage to be built. The floor should be of such material as will permit of easy washing and cleaning with a disinfectant, Architectural Treatment</p>
+<p><em>Scan pages 59–81 of the <a href="https://www.indianculture.gov.in/rare-books/title=Residential_Buildings_Suited_to_India/nid=3078757">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introductory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTORY
+</div>
+</div>
+</a>
+<a href="architectural-treatment.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Architectural Treatment">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Architectural Treatment
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
