@@ -1,0 +1,699 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-2556116-text/jacquard-figures.html">
+<link rel="prev" href="double-cloth.html">
+<link rel="next" href="pile-or-plush.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. JACQUARD FIGURES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-jacquard-figures" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. JACQUARD FIGURES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Practical Treatise on Weaving and Designing of Textile Fabrics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving-and-designing.html" class="md-nav__link">
+<span class="md-ellipsis">
+WEAVING AND DESIGNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving-and-designing-of-textile-fabrics.html" class="md-nav__link">
+<span class="md-ellipsis">
+WEAVING AND DESIGNING OF TEXTILE FABRICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WEAVING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beating-up-of-the-weft.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BEATING UP OF THE WEFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="designing.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DESIGNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="double-cloth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DOUBLE CLOTH
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. JACQUARD FIGURES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="jacquard-figures.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. JACQUARD FIGURES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-jacquard-figures" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 JACQUARD FIGURES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pile-or-plush.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PILE OR PLUSH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-arrangement-of-patterns.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GENERAL ARRANGEMENT OF PATTERNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slaying-or-setting-fabrics.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SLAYING OR SETTING FABRICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculations-of-materials-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CALCULATIONS OF MATERIALS, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="colour.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. COLOUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summary-and-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SUMMARY AND CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-jacquard-figures" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 JACQUARD FIGURES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-jacquard-figures">Chapter 5: JACQUARD FIGURES<a class="headerlink" href="#chapter-5-jacquard-figures" title="Permanent link">&para;</a></h1>
+<h2 id="51-jacquard-figures">5.1 JACQUARD FIGURES<a class="headerlink" href="#51-jacquard-figures" title="Permanent link">&para;</a></h2>
+<p>binations have been dealt with and arranged for healds; but, as before explained, by the use of healds only limited patterns can be produced, although by ingenuity in the arrangement of the draughting and treading, considerably greater diversity may be produced than would appear possible at first sight, but the figures will of a necessity be of a stiff character, consequently the Jacquard machine becomes necessary.</p>
+<p>The Jacquard machine having been described in a previous chapter, it now remains to explain the arrangement of the designs for it, and in many respects this is a much simpler process than the arrangement of designs for healds. For instance, there are no cross draughts to contend with; the whole of the harness being a straight draught from beginning to end, the treatment of the design is just the same as if it were being made for the number of healds which the Jacquard represents; a three hundred and four. Jacquard representing that number of threads in what is termed a division of the harness, the pattern must be . made to occupy that number of threads on the paper, or. such smaller number as will divide a given number of times in three hundred and four, otherwise some of the . hooks in the machine will have to remain idle, and the harness threads attached to them must not in that case -have any warp drawn through them. The same thing of course also applies to every other size of machine, whether two hundred, four. hundred, or six hundred. Then the first question which requires to be dealt with is what is termed casting out, or in other words, where the pattern cannot be adapted to the harness, the harness must be adapted to the pattern.</p>
+<p>I will endeavour to give illustrations of every form of casting out, and the causes which give rise to it, for casting out has frequently to be done for other reasons, but the illustrations in this branch will have to be of a somewhat limited character. A full design for any Jacquard machine would be too large for this work, but those-which are given will I trust be of such a nature as-to convey fully to the reader a knowledge of the system, and enable him to understand not only the theory but also the practice of designing for Jacquards,</p>
+<p>I will begin as I have done in the previous classes by</p>
+<p>Ct It Jemtet ft tT oot I</p>
+<p>OmeeDCmeac§d</p>
+<p>TT Jale) ele</p>
+<p>SECeCCeselleee</p>
+<p>S888) 8lleee will suppose that the designs are to be made for .a. three hundred and four Jacquard (which is the machine regularly used in the Bradford worsted trade). The machine contains thirty-eight rows of hooks, eight in each row, The design paper is ruled to correspond with this, viz., thirty-eight large squares, each containing eight small ones, which represent the warp threads, and usually thirty squares of eight each in the weft way, but of course so far as the weft way of the design goes the number of squares is a matter of no moment, because the pattern may be made to go any length. The number of squares on a sheet is simply a_ matter of convenience as to size, &amp;c.</p>
+<p>Take a given pattern, Fig. 226, it is desired to arrange .this pattern to be woven upon a Jacquard of the above extent, The first thing to examine is the number of times this pattern will repeat upon three hundred and four aCe! fala</p>
+<p>Seto : -</p>
+<p>T {al see Para Om sia ot eis ieee tele #00 eeUCe ae : Peer a (aha al ec talet 4 rare a eta Ta z @ EQoss0</p>
+<p>CeCe OO ee O@eO0</p>
+<p>See e0 lee sg Om ise) ea eels ee ala] a OeeC)</p>
+<p>COC [olor eS Ce lla m0 2 aa ila Ti eed)</p>
+<p>Ome OO@ea Omg Oo iat See0Be@ 00</p>
+<p>Fla oe) Oey</p>
+<p>Oo [ala ats</p>
+<p>OSs 0ee lo [fet as Ow aa</p>
+<p>0) [al Coe</p>
+<p>Inia isl ae)</p>
+<p>ial ial e010)</p>
+<p>5 ay @CCie eC) ao fala 2 dial: rae ee iat a e000</p>
+<p>Fo. 227. threads, or, in other words, the pattern takes sixteen threads, 304 -- 16 = Ig, so the pattern must be repeated nineteen times across the paper; or if the card cutter is expert at his work the actual repetition upon paper is not</p>
+<p>‘SGORERCRSGONERE near oae ti Cem [| acon</p>
+<p>Eat ou pict</p>
+<p>Fig. 228. necessary, he will read it the requisite number of times ‘upon the card. Take again the design Fig. 227, which occupies thirty-eight threads, 304 + 38 = 8, the pattern must be repeated eight times; but it must be understood that although the pattern must be repeated a number of times to make up the numbers represented by the Jacquard it is not necessary that it should be repeated in the weft way. The number of threads occupied by the pattern in the weft way indicates the number of cards that will be</p>
+<p>Fig. 229. required to weave the pattern (this design might also be woven upon healds by reducing the draught). Thus in the two examples given the number of cards required would be respectively sixteen and thirty-eight. In both these cases the number of weft picks which the design occupies</p>
+<p>ECR eQe@0s0e0</p>
+<p>OSC!</p>
+<p>Tia.</p>
+<p>O208!</p>
+<p>aus</p>
+<p>Cr isl fat tal elt oar</p>
+<p>Tai</p>
+<p>SOS0B0E0e0m!</p>
+<p>fat ta</p>
+<p>De0s0e!</p>
+<p>OROB02080</p>
+<p>Sen S Slee</p>
+<p>ORI e Oe!</p>
+<p>meee 0e0elelsle</p>
+<p>0a CeOB0R0208 ea 080s eeeee080S0eC</p>
+<p>Fig. 230. = is the same as the warp threads, but this is not always the case. At all times attention must first be paid to the number of warp threads being such as will divide in the number of the machine. Fig. 228 is an example of this.. The number of warp threads is such that it will divide, thus 304 + 8 = 38, but the number of weft picks will not. Yet on examination it will be found that the pattern will meet on all sides, and would make a continuous pattern all over the piece. Figs. 226 to 228 are therefore all examples of designs upon such a number of threads as will divide evenly in 304.</p>
+<p>Two of these are examples of stiff set figures or spots. two of the spots making a complete design, by simply being set across each other or alternated; but another practice prevails of so arranging the spots that they shall appear to be more evenly scattered over the surface of the cloth. To effect this the spots are arranged after the order of a satin. Fig. 229 is an example of a figure arranged in the order of a five-thread satin. Take the number of threads which the five</p>
+<p>OoOmOo0o#8o000080 eae oteiet teeta oe Deiam e7o00m Or a bide OOO hala SO000</p>
+<p>Osnone OAOO!</p>
+<p>@nO08 Ow aU seat OOca@OocouEo0CR ialalelal DOBOODOSO000BO1</p>
+<p>Be I BOOUOB8NOOOB#O000</p>
+<p>@005</p>
+<p>Fig. 231. Fig. 232. spots are to occupy, divide them equally into five, or as near equally as possible; number these spaces in the order of a five-thread satin, and place the spots in order upon the spaces as they are numbered. Fig. 230 is an example’ of this system of arrangement in the order of an eight-thread satin.</p>
+<p>In these examples the ‘figures are made upon plain grounds, but upon twilled, or any other ground, the system of arrangement is precisely the same, the only difference being made by painting the ground pattern upon the design. Fig. 231 is an example of twilled ground. Fig. 232 is an example of a satteen ground. Of course it must be understood that whatever the nature of the ground the pattern must be so arranged that not only will the figure meet all round and make a continuous pattern, but the ground must also do the same. In both these instances only one spot is given, as the complete arrangement would occupy too much space.</p>
+<p>It may occur to the beginner that in the arrangement of a design for a spot figure it will be difficult to determine at first sight at what distance to place the figure apart upon the paper, or if the same spots have been worked out upon one arrangement, and it is desired to alter the arrangement, as say from a five to an eight-thread satin order, it will be difficult to preserve the same distance apart. This is not so difficult as may appear. Suppose in the first place it is desired to arrange a new design, and the order of arrangement is to be a satin. To make the matter as clear as possible, I will further suppose that the design has been already arranged with two spots, for the purpose of determining the distance at which they may be placed apart; and that the whole area occupied by the two spots and the ground surrounding them consists of eight ends and eight picks, that is apparently an allowance of four ends and four picks for each spot ; and consequently it would appear that if there are to be five spots instead of two, twenty ends and twenty picks would be required. We will see what is the case. Eight ends and eight picks give on the design paper an area ‘occupying sixty-four small squares. (For this purpose the small square may be made the unit of measurement.) We have therefore thirty-two smal] squares allotted to each figure, that is—for the spot and the ground surrounding it. If we take ‘the twenty ends and twenty picks we shall have 20 X 20 = 400 small squares; this divided amongst five spots gives 42° = 80 small squares allotted to each spot. Consequently the area in this case would be two and a half times that of the two spots on eight by eight.</p>
+<p>If we were putting eight spots and were to adopt the four picks and four ends for each spot we should have thirty-two picks and thirty-two ends, then 32 x 32 would give us 1024 small squares, this divided amongst eight spots would give us “4 = 128 small squares each.</p>
+<p>Then to find the proper number of ends and picks which may be used in the arrangement of a given number of spots to occupy a given area, or an area similar to ‘another given arrangement, we must adopt another method. Taking again the two spots upon eight ends and eight picks, we find the area for each spot to be thirty-two small squares. Multiply the number of small squares for each spot by the number of spots; that will give us the total number of small squares which must be used. Then extract the square root of that, and we shall have the number of ends and picks required, or in other words we shall have one side of the square in which the number of spots which we are to use must be placed. Thus, suppose we require to use five spots, 32 X 5 = 160, the number of small squares to be used, and the square root of 160 is over twelve but not quite thirteen, and as we cannot use any but full numbers we should have to use thirteen ends and thirteen picks. Again, supposing it were eight spots we required to use, then 32 x 8 = 256 small squares, and the square root of 256 is sixteen, con-s» sequently if we put eight spots upon sixteen ends and sixteen picks in the order of a satin, exactly the same area will be occupied by each spot as if we had two spots upon* eight ends and eight picks, and the arrangement will be much better. It will invariably be found that for eight spots exactly the same area can be found as for two spots, and the number of ends occupied will almost as invariably suit the Jacquard, whereas for five spots the area cannot be exact, and the number of ends occupied will not be suitable for the Jacquard.</p>
+<p>If the ends and picks differ in number in the arrangeof two spots, one of two courses may be adopted, either work the square of each side separately, or get the total area, extract the square root, and find the length of each side by proportion ; both methods will obtain the same result. Fig. 180, page 210, will be a good example for the student to work out as an illustration.</p>
+<p>The examples given here are all for figures formed with the weft, which constitutes the ground cloth. Fig. 233 is a pattern in which the figure is formed by both warp and weft upon a twilled ground, the portion which has a cross in the square being the warp figure. This principle of figuring may be applied also to any of the other grounds, or the figures may be made entirely of warp, and no weft shown, or the pattern may be formed entirely with warp</p>
+<p>BQODSQ0ss00e8s008808</p>
+<p>DOSO0GS0meaO tei tes</p>
+<p>OS00ssOO0lss0 seen</p>
+<p>SO08S800B00e et ee</p>
+<p>OOS 8) /80080088US0USs</p>
+<p>Oms00es0Ceolsslleo at at eet tare ttt ttt Oeaa0e</p>
+<p>OSSDUSE088DUS0OasO ahaha et ee eet Teta om</p>
+<p>Se0se0e8 00se80Us0o sia fai</p>
+<p>Peete fee eet ei eit ae sCOsscee</p>
+<p>Oss008 Jem fe ata ee00s80 eeOs800</p>
+<p>Fig. 234. and weft figure, all over the piece, and no ground discernable, as Fig 234.</p>
+<p>Then another kind of figure presents itself which may be said to be made on the double cloth principle to some extent. This consists of a solid, perfectly plain, twilled, or other make of cloth, and upon this a figure is formed by a warp or weft of a different colour. Fig. 235 is an example, the shaded squares represent a perfectly plain ground, and the black squares the figure, which is formed with a separate colour (A being the design shown separately), the order of weaving being one pick of the ground cloth, and one of the figuring. In this class of weaving it will be observed that the pattern is formed by the figuring weft passing alternately to the face and back, the point at whjch it changes from face to back, and vice versa, being determined by the form of the figure. Fig. 236 is</p>
+<p>Fig. 235. an example upon a twilled ground (a being the figure and 8 the ground pattern). The same principle also applies to patterns made with the warp. Instead of weft being thrown in to form the figure, warp threads of the colour desired are drawn through the desired number of figuring healds alternately with the ground warp, the latter being drawn upon two or more healds to weave the ground, if they are to be woven in healds; or if in a harness the ground and the coloured warp threads are drawn alternately all over the harness, and the design arranged accordingly, as shown in Fig. 237, which would produce a simple diagonal pattern, as shown at a.</p>
+<p>Instead of the figures being made all over the piece, they may be made to run in stripes, crossovers, or in the form of checks, the longitudinal stripes being formed by the warp, and the transverse by the weft.</p>
+<p>Small spot figures are also worked upon the same principle. The difference between working spot figures and those just mentioned is mainly that, whereas in the patterns mentioned above the whole of the figuring material</p>
+<p>SEC OOC0or a ee J</p>
+<p>20} IDEORt</p>
+<p>OO! IDB!</p>
+<p>Fig. 236. fs worked loose on one or other side of the cloth; ‘in small spots the figuring material, when not forming the pattern on the face, is thrown to the back—if the cloth is a light one—loosely, and afterwards cut off, but if the cloth is sufficiently thick te allow of its being worked in at the back, without showing through to the face, it is so worked in.</p>
+<p>Illustrations without number might be given of this class of figuring. For instance, the spotting warp and the spotting weft may be of different colours, and each form separate spots, or portions of the same:spot; they may be of different shades of the same colour and both be worked into the same figure so as to produce shaded effects, or in such a multiplicity of other ways that a whole volume of illustrations might be given without exhausting the</p>
+<p>OOS00OsmOoRMe</p>
+<p>ZOUse 8am</p>
+<p>GOP a aeeOoe fool TT at ial ia eae</p>
+<p>OSS eCO8000Es an se00g0 i. as</p>
+<p>DoBoo i. ae00os</p>
+<p>@0008m aQooss</p>
+<p>DomeOm A eae</p>
+<p>Pale sifbject. The reader has only to walk through a fancy goods establishment to be at once convinced of this,</p>
+<p>We now come to the consideration of figures upon double cloths, formed by bringing one through to the face of the other. The method of making double-faced cloths ese, wee eee ee</p>
+<p>SOS</p>
+<p>MOBO alam ees al wistule</p>
+<p>ACEO</p>
+<p>CeO</p>
+<p>Canim mem</p>
+<p>Ose0 seU0R fal [oy</p>
+<p>Bel)</p>
+<p>DeCOLeO iH cy tet</p>
+<p>O@00Ue0e ml</p>
+<p>ESO S000a0Sme0s000 clam</p>
+<p>Yel</p>
+<p>SOeeeleOloe</p>
+<p>2C80CCRCSSeCeOCOsOSee</p>
+<p>ZCa00UROESEO!</p>
+<p>jee et</p>
+<p>Tae]</p>
+<p>eee eee le ae laeiel</p>
+<p>‘SeRC RSC ajay aOBe!</p>
+<p>sCRuems je) J sUaeeUer ee sles</p>
+<p>SSS 0S00</p>
+<p>Prt</p>
+<p>COUSLem</p>
+<p>@! tate et et ia ie s2E000!</p>
+<p>Sas sOeCUD</p>
+<p>O@000 eee</p>
+<p>. REECECCCECAS</p>
+<p>@Ba0S00CEL2 eOeRe</p>
+<p>OOSCSRR08Ci</p>
+<p>Deri eat gocuaom aCeeaCe</p>
+<p>EC ema</p>
+<p>B080D00 tale?</p>
+<p>SEels aoe</p>
+<p>ODe upon one warp has been pointed out at page 220, as well as the suggestion that figures may be.very easily produced by using two colours of weft, one for each side, and at certain intervals bringing the weft from the back to the face, and taking the face weft to the back. Fig. 238 shows the way to do this. It will be observed that the face pick when it comes to the figure passes to the back, and vice versa. Fig. 239 is an example of figure also of this kind of cloth, the figure taking the form of a diagonal.</p>
+<p>Then with reference to figuring with two separate cloths, at page 223 the system of making double cloths has been fully pointed out, and applies also to harness or jacquard figures; but in harnesses the warps for the two</p>
+<p>Dec</p>
+<p>Ose</p>
+<p>Ooo ial</p>
+<p>Sets</p>
+<p>OOM a0 id</p>
+<p>IIE ia</p>
+<p>Du a ea etal os ou</p>
+<p>Be fat ra 2)</p>
+<p>O J@Lj0)</p>
+<p>a KE:</p>
+<p>‘ai Bose</p>
+<p>Priel |] ial el email</p>
+<p>Fig. 239. cloths must be drawn alternately, as shown at Fig. 205, page 208, and the design arranged accordingly.</p>
+<p>Until some amount of dexterity has been acquired it is best for the student to arrange his patterns upon paper, ‘as if they were for single cloth, and then put them on together for the double cloth, because every alternate end belonging to separate cloths, the design will appear to occupy double the amount of space upon paper which it ought to do, in addition to which the beginner is very liable to get his dots or crosses upon the wrong lines. As pointed out at pages 223 to 226, the formation of double cloth is produced by the warp being divided into two portions, which are kept and worked separately ; while the weft is being passed through one the other is kept apart from it. This is arranged upon the design by putting dots to raise the whole of the warp belonging to the face while the pick is being put in the back cloth, &amp;c. As this is the principle upon which the two cloths are kept separate, it is also the principle upon which figures are made; the fact is that no matter what the figure is, whether large or small, the two cloths throughout retain their individuality, whether plain, twilled, or otherwise.</p>
+<p>wlOCeC</p>
+<p>SOOOOSCOCESCESECES</p>
+<p>SCOGBEOSSH I</p>
+<p>. ‘aia</p>
+<p>Ty lass tia]</p>
+<p>ooo</p>
+<p>OCEBELBe)</p>
+<p>Fig. 240.</p>
+<p>To illustrate this we will turn to Fig. 240, which, supposing the two cloths are black and white respectively, will produce a black and white stripe alternately across the piece from side to side, a being the white stripe and B the black stripe. Now, as to the cause of this change of colour, for at a glance there appears no difference between the arrangement of a and 3, yet there is a difference, and one of a very important nature. If we examine the stripe B we shall find the lifting marks, which are represented by a a, as we may term them, and which are intended to lift the face warp up while the back pick is put in, are placed upon the .-second pick, and lift the first thread. The first thread and the first pick are supposed to be black, the second thread and the second pick are white, consequently the black threads being lifted when the white picks goes in will bring the black cloth to the face, and the white to the back, then this accounts for the first stripe being black. If we examine the second stripe we shall find that the reverse is the case, viz., the lifting mark is on the first pick and the second thread, consequently the white is lifted when the black pick goes in, thus bringing the white cloth to the face, and in this way making alternate black and white stripes. The stripes it will be perceived, may be made any size, by weaving the length required before changing the lifting mark.</p>
+<p>From the foregoing the reader will have very little difficulty in following through, step by step, the varipus leh s}es]mn]=e].</p>
+<p>OL) Fiat</p>
+<p>ODSSSsa888</p>
+<p>POO</p>
+<p>S0OSe0has0e</p>
+<p>S008000800 pCO EaOns</p>
+<p>000 stages of double cloth figuring, and understanding easily the principles upon which they are worked. We will now suppose that instead of the stripes being transverse they are intended to be longitudinal; the same principle as to the lifting marks applies as in the last case; in fact, all throughout double cloth figuring this is the one system of working, and in whatever. form it may be put the real work cannot be done in any other manner. The differerfte between this form of stripe and the last is, that in the last case the weft pick traversed the whole width of the piece on one side, whether face or back of the cloth, while the warp threads changed from face to back as required to form the stripe; in the present case the warp threads traverse the full length of the piece, on one or other side of the cloth, while the weft pick passes from face to back as required, Fig. 241 is a design for a stripe of this kind. The. portion of the design a, it will be observed, has the lifting marks upon the first pick and the second thread, thus bringing the white cloth to the face (supposing, as in the previous case, that the first thread and first pick are black, the second thread and second pick are white, the principle which I shall observe throughout these examples) ; on B, the lifting marks are upon the first thread and second pick, bringing: the black cloth to the face, consequently, as explained, the weft will work on the face in one portion of the cloth, and on the back in another portion, and this is repeated throughout the entire length of the cloth..</p>
+<p>Gy fet fe]</p>
+<p>fesii@ites] (224</p>
+<p>Oo00</p>
+<p>OOS</p>
+<p>Coeacan tml jes!</p>
+<p>OOSSEREeeoEsS ng, ele"</p>
+<p>S0hesORSe</p>
+<p>OOo0000!</p>
+<p>BUBUESC g00caO!</p>
+<p>Fig 242.</p>
+<p>We will now suppose that instead of a stripe it is, desired to make another pattern. Take, as an example, a chess board pattern, alternate squares of black and white. We have only to combine the two foregoing patterns and wa have the thing at once. Fig. 242 is the design for this. The square a of the design is white, 8 is black, the result being obtained by the lifting marks being changed in the Iternate squares from the white thread to the black, and vice versa, always carefully observing that when the white is intended to be brought to the face the lifting mark must be on the black pick, and when the black is to come to the face the lifting mark must be on the white pick.. It will be easily found out if it is on the wrong pick or thread by coming into immediate collision with the working dots or crosses, which it will never do otherwise.</p>
+<p>We may now produce more elaborate and extensive figures, The readiest and surest way is to sketch the design upon squared design paper, colour it over with some transparent colour, put on the working dots for both cloths all over both the coloured and uncoloured portions, then, instead of having to go over the whole design with the lifting marks, the coloured portion answers for the lifting marks when cutting the cards for, say, the white</p>
+<p>SRE ata Tatar ee ee</p>
+<p>SORRSReeRBeeeeCoO ae ey EB a ae et Os000B000E 8</p>
+<p>Haste eee hata eee ae tml Jeshss]e3]</p>
+<p>BORRBRRBHe ae 2) EE</p>
+<p>BORRSSERaO! et fetal nmi foal feejesteey [ee]</p>
+<p>@ eee aie OOUGARHE RE ttt et tata lee and ate tate OSO00200U ERR Rea</p>
+<p>BOS8S000US0l0SlOCBHRgSaaaeaa</p>
+<p>@ + iter aletereraias C@BRRe aa eae a tale late eames</p>
+<p>® aie pe OMB BR RHR eae)</p>
+<p>BgoO00ea0 mata [jeslealesl Jes[eelsel” [ee]estee] [am]</p>
+<p>Oe fata fcales|se}ss(ca}se|selsel:alss|es|sa}ca] malta]</p>
+<p>aOR [femme feetssyeet [esfzeyesy [es]eeies| fama]</p>
+<p>#D0 fa reset eta eae tale a iatetatn feehss|ssl_(eelss[ss{_[eehesies{ _[aulaalms] (uw</p>
+<p>BOOS fe eaten ate te OM)</p>
+<p>a hata (omy Jscleslsel (sefesiee| [estes|ea| {all fatwa</p>
+<p>#00 pa eeea st ee eel ae 8</p>
+<p>Ha eS aS tet tate im tata</p>
+<p>BOOBR RRR Raa a eae eet t lanl _feslesyes] Yeslestse] ezlsztes][imlen[aa]_{m) tater</p>
+<p>OODOOODUDODODODDRBDORRDUDOD</p>
+<p>DOS2S HRP R See ee epee</p>
+<p>Fig. 243 cloth, and the uncoloured portion for the black cloth, as shown in Fig. 243, where the coloured portion is represented by the small cross inside the square.</p>
+<p>The reason I have dealt so fully with the lifting marks as I have named them in the examples just given, is, because I find it much more readily understood and followed up generally by students, than if the colouring was given first ; because the colouring being painted over all the threads which form both cloths it is difficult in the extreme to separate in the mind of the student one cloth from the other, and to make him understand that every alternate pick and every alternate thread represented on the design paper belong to separate cloths.</p>
+<p>Fig. 244 is an example of a figure worked in this manner, and Fig. 245 is the same thing worked with the lifting marks, which shows the working clearly, but when the principle is thoroughly understood, the value. and</p>
+<p>BCOSOUGE OS0008 san ise</p>
+<p>_ SSO aes</p>
+<p>SEREECKORCKD e000</p>
+<p>RRBeBOOBIDOBODDs</p>
+<p>BRBHEE IOOOsO0080</p>
+<p>BERR ROOBOOUBOD</p>
+<p>BHabepseeEcooso00</p>
+<p>BOBS REROUSCo Ue</p>
+<p>QOU0sO ot OO</p>
+<p>Jesteslsel selects] [ee|cetes) [00] |i]</p>
+<p>fse[ee|zs|ca}eslse|sa]-d)se|ss)ee|&lt;a]se] mm M@lc.</p>
+<p>sss]sa] _[es]ss]c=]_feelesleg [es|es]ss] [Om</p>
+<p>1=5]ca)se]ee)se|cales]ea|ss iss] ss}se) 6d]ee]</p>
+<p>fSesleslee] [esles|ss) Jsefsslss) Jeslesied</p>
+<p>Fig. 244. simplicity of the method shown at Fig. 244 will be obvious at a glance.</p>
+<p>In all these examples I have kept to plain cloths ; that is, the two cloths, although they form figures by passing to reverse sides of each other, are in themselves each quite plain; but, of course, it is not at all necessary to keep to plain cloths, they may be twilled or otherwise equally as</p>
+<p>BOOROOOSO00E00o8</p>
+<p>CJ sZOne</p>
+<p>Limo</p>
+<p>SaCBORUIe</p>
+<p>BER OR m@eC)</p>
+<p>DCOSODOEoe</p>
+<p>Eig. 245. well. Fig. 246 is an example of a design upon twill ground. Other grounds may be worked equally as well on ‘the same principle. Nor is it necessary that the two cloths should each be solid in colour. They may be varied in every conceivable form, one solid colour, and the other ‘striped or checked, as fancy may dictate.</p>
+<p>The way in which the figure is formed will perhaps. be made more intelligible by reference to the section, Fig. 247, which shows the manner in which the face cloth passes to the back, and the back cloth to the face, for the purpose of forming the figure.</p>
+<p>We must now return to what was said at the beginning of this chapter respecting casting out in harness, Assuming pen QOO0B#020 goroBoeo oo0n8 a Cus sOOO0UsUEacOUGdso</p>
+<p>OODeIBOC O@O08U00U0BOS</p>
+<p>OI 0eO00O0SOSO00U0soso</p>
+<p>OODBDBOUDOLBRHOUIOOB0es0 ea eee beck eteteteete trator</p>
+<p>D@O@U00UDE RS HaRsROBCHOU0O</p>
+<p>BUBQUULDUSHEHSRHREOBOOOOU ao eeieiete Eee a aie aC OSssse0008aese0u0EU</p>
+<p>OOD 8 SBS BUOUBDERRAROROs</p>
+<p>Re ctetatatat tet eteteeet ett</p>
+<p>DOUBROXBRROBOBORRAAeBAO</p>
+<p>A SOSHHHeHSOSJUsaaeaseouo</p>
+<p>MOB OUBRBHHeOUBEHeBaOOOI</p>
+<p>BUSQOOD REE LaAeaeOoOOO0</p>
+<p>O@c JOC i BB JOD</p>
+<p>{oa JOS Shhh: Omso at Ow lIB@OURERBR ei i)</p>
+<p>OOOoOsUSEcOoOIhBHEol Caled</p>
+<p>Pia ee De BwOOe 00 ete atta ra sOE0U00UsSUEOOO</p>
+<p>MOG OOOO BOB OOOOUB OBO</p>
+<p>BOsSUCUOOREOREIOUCOELEOIO</p>
+<p>Fig. 246. that we are working with a Jacquard having 304 hooks, the first three designs given, Nos. 226, 227, and 228, would not require any casting out; as has been already shown they occupy such a number of ends as will divide evenly in 304; butin Fig. 229 that is not the case. In this design the pattern occupies twenty ends, then 304 + 20 = 15 + 4, consequently, there being a remainder of four, four hooks must be cast out, or allowed to remain idle, otherwise the pattern could not be made to meet and join properly at the sides. Again in Fig. 230 the pattern occupies thirty-two ends, then 304 + 32 = 9 + 16; consequently, there being a remainder of sixteen, that number of hooks would require to be cast out, and so in all cases where the design will not divide evenly in the total number of hooks in the machine. After dividing the total number of hooks by the ends in the pattern the remainder must be cast out so as to make the pattern join properly at the sides,</p>
+<p>Another reason for casting out in Jacquards is to change the sett, or number of threads per inch, from one number to another. In all cases the harnesses are tied up to what is termed a certain sett or degree of fineness, or with a certain number of threads per inch, and it frequently happens that some other sett is desired to be woven than that which the harness represents. This sett must of necessity be lower than that of the harness, because, although we tnay reduce the sett by casting out, we cannot add to it. Therefore, in any case where the harness is tied up to a " given sett, and it is desired to weave some lower sett in the same harness, it becomes a question of simple proportion. Supposing the Jacquard to contain 304 hooks,*and the harness tied up to sixty sett (Bradford or any other system), and it is desired to weave a fifty-four sett cloth, then as 60 : 304 :: 54 : 283, consequently the number to be cast out is represented by the difference between 283 and 304, which would be twenty-one; but it is not usual to deal with odd ends, therefore twenty might be cast out, and so leave a number which would be a convenient dividend for patterns. Or suppose the machine to contain 400 hooks, and tied up with eighty threads per inch, and it is desired to reduce that to seventy per inch, then as 80 : 400 :: 70 : 350, consequently the difference between 350 and 400 represents the number of hooks to cast out or remain idle. - - These are the two principle reasons for casting out, and in any case by observing these two rules fittle difficulty will be experienced in adapting the harness to any design or sett,</p>
+<p>PILE OR PLUSH.</p>
+<p>All the varieties of cloth hitherto dealt with belong to or are combinations of, two of the three primaries, whict</p>
+<p><em>Scan pages 241–259 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Practical_Treatise_on_Weaving_and_Designing_o.../nid=2556116">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="double-cloth.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. DOUBLE CLOTH">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. DOUBLE CLOTH
+</div>
+</div>
+</a>
+<a href="pile-or-plush.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. PILE OR PLUSH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. PILE OR PLUSH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

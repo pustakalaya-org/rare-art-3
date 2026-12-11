@@ -1,0 +1,560 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-2556116-text/colour.html">
+<link rel="prev" href="calculations-of-materials-c.html">
+<link rel="next" href="summary-and-conclusion.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. COLOUR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-colour" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. COLOUR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Practical Treatise on Weaving and Designing of Textile Fabrics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving-and-designing.html" class="md-nav__link">
+<span class="md-ellipsis">
+WEAVING AND DESIGNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving-and-designing-of-textile-fabrics.html" class="md-nav__link">
+<span class="md-ellipsis">
+WEAVING AND DESIGNING OF TEXTILE FABRICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WEAVING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beating-up-of-the-weft.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BEATING UP OF THE WEFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="designing.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DESIGNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="double-cloth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DOUBLE CLOTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jacquard-figures.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. JACQUARD FIGURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pile-or-plush.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PILE OR PLUSH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-arrangement-of-patterns.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GENERAL ARRANGEMENT OF PATTERNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slaying-or-setting-fabrics.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SLAYING OR SETTING FABRICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculations-of-materials-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CALCULATIONS OF MATERIALS, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. COLOUR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="colour.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. COLOUR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-colour" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 COLOUR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="summary-and-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SUMMARY AND CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-colour" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 COLOUR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-colour">Chapter 10: COLOUR<a class="headerlink" href="#chapter-10-colour" title="Permanent link">&para;</a></h1>
+<h2 id="101-colour">10.1 COLOUR<a class="headerlink" href="#101-colour" title="Permanent link">&para;</a></h2>
+<p>is of the first importance to the designer.</p>
+<p>The science of colour teaches the nature and causes of colours, their distinctions, their relations to each other, their classification, the mental effect that attend them, and the causes and laws of their harmony.</p>
+<p>It. also includes the modifications of colours arising from varying sensibility of the eye, and the peculiarities of. colour visions which are found to exist in different individuals. It enables the eye to dintinguish and recognise the different hues in their various tints and shades, and to acquire a correct judgment of the constituents of colours, upon which their effect in any composition depends; it Mmproves and directs the natural taste, and aids the student in arranging as well as appreciating good compositions ‘of colour.</p>
+<p>The whole subject is full of interest and beauty, and an acquaintance with it adds extremely to the pleasure to be derived from the contemplation of natural objects and scenery, as well, as works of art; and it has one advantage, perhaps, over any other branch of natural philosophy, it teaches us in a remarkable way to distinguish between sensations and their causes, and not to judge hastily according to the appearance of things; and as the chief difficulty .of the student of colour arises from this, it is necessary to call his attention specially to it, to guard against those misconceptions which might otherwise very ‘much retard its progress.</p>
+<p>Then, first of all, what does the science of colour teach us? It teaches that colours are simply and purely sensations, excited by the action of light on the nervous tissues of the retina, which forms a screen at the back of the eye; and a little reflection and observation must convince us that they must be so, since they are only seen by the aid of the light and vary considerably with different kinds of light.</p>
+<p>But when we look at an object we see so clearly the colour on its surface at a distance from us, and that colour under the ordinary light of day is so constantly the same, that it is difficult to believe it is not some inherent quality of the surface, belonging quite as much to the object as the form which we see, and this belief, which is certainly a commog one, is with some persons* so strong that it is extremely difficult to make them understand the difference between colours (properly so called) and the colouring matter or pigments which are known by the same names.</p>
+<p>To enter fully into the science of colour, and to trace all the sensations to their ligitimate origin, would be sufficient for a volume, and indeed should be dealt with and studied as a science, quite apart from any other sub. ject, before its laws and teachings are applied to any branch of industry; but as it is not possible for every one whose business may cause them to require some knowledge of the laws of harmony to study the subject so thoroughly, it becomes necessary to give the leading features of the subject in as concise a form as possible, thereby enabling them to acquire such information upon the subject as will be of some assistance to them in their daily avocations, and also assist them to a higher appreciation of all the beauties which nature so lavishly displays before them, as well as all that is high and noble in art.</p>
+<p>Then, to return to our subject, it has been said that colours are sensations excited by the action of light. Whenever, therefore, the term light- is used to express a sensation, it must be understood and accepted as a general term, including each and all of the colour sensations, and when we say that light is composed of certain colours, we intend to convey that under certain conditions it excites one or all of those sensations of colour. For instance, it is said that a ray of solar light is composed of an indeterminate number of variously coloured rays, which simply means that a ray of solar light has the power of exciting sensations of colour, according to the conditions under which it is presented to the eye, or to the condition in which the eye is prepared to receive it.</p>
+<p>These colour sensations may be divided into simple and compound” sensations, the eye being so constituted as to be capable of three simple or elementary sensations- of colour, except in the case of some individuals, in whom some of the sensations are deficient, this deficiency being commonly known as colour blindness.</p>
+<p>These colour’ sensations are beautifully revealed and may be accurately analysed by means of the prismatic spectrum.</p>
+<p>The three simple or elementary, sensations are best described and understood by the terms of red, yellow, and blue.</p>
+<p>The simple sensations are never excited separately on any part of the retina, but always accompany each other in a greater orfess degree, thus causing the endless variety of colour which we observe.</p>
+<p>When all are excited at once with an equal intensity on the same part of the retina, the result is the sensation of white.</p>
+<p>The theory of colour established by SirtIsaac Newton, ind adopted by Sir David Brewster and others, was that light was composed of seven different colours. The experiments which led to this conclusion were conducted by Sir Isaac Newton in the following manner :—In the window shutter of a darkened room he made a hole about a third of an inch in diameter, behind which, at a short distance, he placed a prism, so that a ray of the sun’s light might enter and leave it at equal angles. This ray, which before the introduction of the prism proceeded in a straight ” line, and formed a round spot upon a screen placed a few feet from the window, was now found to be refracted, appeared of an. oblong shape, and was composed of seven different colours of the greatest brilliancy, imperceptibly blended together, viz., violet, indigo, blue, green, yellow, orange, and red. This is what is termed the solar ‘or prismatic spectrum.</p>
+<p>The theory thus said to be established was that the white light of the sun is composed of several colours, which often appear by themselves, and that white light may be separated into its elements. Sir Isaac followed up his experiments by making use of a second prism, by making a hole in the screen upon which the spectrum is formed, opposite to each of these colours successively, so as to allow it alone to pass, and by letting the colour thus separated from the rest fall upon the second priem he found that the light of each of the colours was alike irrefrangible, because the second prism could not separate any of them into an oblong image, or any other colour than its own; hence he called all the colours simple or homogeneous. °</p>
+<p>From this it would appear that light is composed of seven primary colours; but Sir David Brewster, in a communication read to the Royal Society of Edinburgh, in 1831, showed that white light consisted only of three primary colours, red, yellow, and blue, and that the other colours shown by the prism are composed of these. This theory receives its first: suggestion from the fact that each of the other colours are placed between those two of the primaries whose admixture will produce it. A discovery made by Buffon, and frequently illustrated by succeeding philosophers, also tends to strengthen this theory. If we look steadily for a considerable time upon a spot of any given colour, placed on a white or black ground, it will appear surrounded by another colour. This colour will invariably be found tobe that which makes up the harmonic triad of the three primaries, red, yellow, and blue; if the spot be red the border will be green, which is composed of yellow and blue; if yellow, the border will be purple, which is composed of blue and red; and if blue, the border will be orange, which is composed of red and yellow, in all cases ' making a tri-unity of the three primary colours.</p>
+<p>The composition of the secondary colours may also be proved by following ot the experiments with the prism. If two of the primary colours be separated from the rest and thrown together by means of a second prism, the result will be to produce the secondary or intermediate colours with as much purity and intensity as in the spectrum.</p>
+<p>Another theory which was originally advanced by Aristotle, and afterwards adopted by Leonardo de Vinci, is that, transient colours are more likely to be the result .of the action of light upon shade than the separation of light into its elements. This theory has been taken up by Goethe, who gives his opinion in the following terms :—</p>
+<p>‘“‘ Light and darkness, brightness and obscurity, or if a more general expression is preferred, light and its absence, are necessary to the production of colour. Next to light a colour appears which we call yellow, another appears next to darkness which we call blue. When these in their purest state are so mixed that they are exactly equal, they produce a third colour called green. Each of the first-named colours can of itself produce a new tint by being condensed or darkened. They thus acquire a reddish appearance, which can be increased to so great a degree that the original yellow or blue is hardly to be recognised in it; but the intensest and purest red, especially in physical cases, is produced, when the two extremes of the yellow red and the blue red are united. This is the actual state of the appearance and generation of colours. But we can also assume an existing red in addition to the definite existing blue and yellow, and we can produce contrarywise by mixing what we directly produce by augmentation or deepening. With these three or six colours, which may be conveniently included in a circle, the elementary doctrine of colours is alone concerned. All other modifications, which may be eXtended to infinjty, have reference to the technical operations of the painter and dyer, and the various purposes of artificial life. To ‘point out another general quality,’ we may observe that colours throughout may be considered as half lights, as half shadows, on which account, if they are so mixed as reciprocally to destroy the specific hues, a shadowy tint or grey is produced.’’*</p>
+<p>Eastlake observes that the opinion so often stated by Goethe, namely, that increase of colour supposes increase of darkness, may be granted without difficulty. And he also observes, “Aristotle’s notions respecting the derivation of colour from white and black may be illustrated by the following opinion on the very similar theory of Goethe :—</p>
+<p>**Goethe and Leeback regard colour as resulting from the mixture of white and black, and ascribe to the different colours a quality of darkness by the different degrees of which they are distinguished, passing from white to black through the gradations of yellow, orange, red, violet, and blue. This remark, though it has no influence in weakening<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">1</a></sup> the theory of Newton, is certainly correct, having been confirmed experimentally by the researches of Herschel, who ascertained the relative intensity of the different coloured rays by illuminating different coloured objects under the microscope by their means.</p>
+<p>“Another certain proof of the difference in brightness of the different coloured rays is afforded by the phenomena of ocular spectre. If, after gazing at the sun, the eyes are closed so as to exclude the light, the image of the sun appears at first as a luminous or white spectrum upon a dark ground, but it gradually passes through the series of colours to black, that is to say, until it can be no longer distinguished from the dark field of vision, and the colours which it assumes are successively those intermediate between white and“black in the order of their illuminating power or brightness, viz., yellow, orange, red, violet, and blue. If, on the other hand, after looking at the sun for some time we turn our eyes towards a white surface, the image of the sun is seen at first as a black spectrum upon the white surface, and gradually passes through the different colours, from the darkest to the lightest, and at last becomes white, so that it can no longer be distinguished from the white surface.’ ’’*</p>
+<p>These authorities may be considered sufficient to warrant the adoption of the theory that shade as well as light acts in the production of transient colours, or, in other words, colour is produced by the action of light upon the ‘retina, the quality of the colour being determined by the conditions under which it is presented to the eye.</p>
+<p>Having examined the causes of colour, or rather the conditions under which colour is seen, we may now proceed to examine colours generally and divide them into the classes to which they belong.<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">2</a></sup></p>
+<p>There are only three classes of colour,.and they are termed primaries, secondaries, and tertiaries, or hues.</p>
+<p>A primary colour is a simple element that cannot be separated into parts, but may be reduced to a tint by white, or to a shade by black. The admixture ef either of the other two primary colours changes it to a secondary colour.</p>
+<p>A sécondary colour is consequently produced by the combination of two primary colours. The secondary, like the primary: colours, may be reduced to a tint by the admixture of white, or to a shade by black, and may also by the subordination of either of their component parts be changed in tone, still generally retaining their name, with perhaps the addition of the name of the primary which predominates prefixed, as blue-green, &amp;c. Hence arise an immense number of modifications of each of the secondary colours; of green from the yellowest to the bluest; of orange from the yellowest to the retidest; and of purple, from the reddest to the bluest.* A secondary colour cannot be changed in character, but by the admixture of its contrasting primary, or by its combination with one of the other secondaries, it becomes a tertiary or hue.</p>
+<p>As a tertiary colour or hue is compounded of two secondary colours, and is consequently a mixture of three primaries, therefore it may be modified in tone to a much greater extent than either primary or secondary colours, such modifications being effected by the predominance or subordination of any of its component parts, as also by the power of neutralisation possessed by each of those parts upon the other two. Of these hues three may be taken as primary hues, as follows:—Olive, produced by the mixture of purple and green; citron, by the mixture of green and orange; and russet, by the mixture of orange<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">3</a></sup> and purple. - These hues are all produced by the combination of the three primary colours, which neutralise each other, the most neutral of hues being grey, the mean between black and white, or the mean between light and darkness, as the secondary colours are between two of the primaries. This colour may with propriety be termed the seventh colour.</p>
+<p>Tertiary colours stand in the same relation to the secondaries as the secondaries do to the primaries.</p>
+<p>From the tertiary colours given above, and which I have called primary hues, by repeating a similar process of combination and proper balancing of their relative powers, arise the secondary hues, which are known by the name of brown, maroon, and slate.</p>
+<p>Then having determined the primary colours, and by their combination produced the secondary, and again in turn having combined the Secondaries and produced the tertiary, it remains to show the relation which these respective colours bear towards each other, and to examine the laws of contrast and harmony.</p>
+<p>Having shown that white light is composed of three primary colours, it must be evident that if a colour which is the result of a combination of two of these primaries, or if a series of colours in which one of the primary colours is absent be presented to the eye, the sensation produced cannot be perfectly harmonious, being of an imperfect. character, consequent upon the absence of this primary element. Thus, if green is presented to the eye, green being composed of blue and yellow, the primary element which is absent is red, consequently red is said to be the complementary colour of green; orange being composed of red and yellow, blue is the complementary colour of orange; and purple being composed of blue and red, yellow is the complementary colour of purple.</p>
+<p>Before proceeding to deal with the laws of harmonious colouring it may ‘perhaps be as well to glance at the laws of contrast. As the eye glances backwards and forwards from one part. of an object to another, the consequence of the variableness of its sensibility is, that the different colours of neighbouring parts more or less modify each other. For they are sure to be some mixture of the ‘three primary sensations, and the proportion must become altered according to the nature of the previous excitement of the eye.</p>
+<p>These modifications are commonly termed the effects of simultaneous contrast, the general effect of which is to make the difference of two colours in brightness and hue appear greater than it really is.</p>
+<p>If we look at the same time at two stripes of unequal tints of the same colour, or at two stripes of equal tintg of different colours, placed side by side, if the stripes are not too wide; certain modifications of the sensations will take place; in the first case the intensity of the tints will be affected, and in the second a modification of the composition of the two colours. Thus bright white subtracts whiteness from any contiguous objects, and causes their colours to appear darker and deeper than they really are, but without in any degree altering their hues. In like manner, if red and orange be placed together the red will take red from the orange and make it appear yellow. Dark green will subtract from light green, strong blue from blue, &amp;c. On the other hand colours placed together which are complementary to each other, tend to increase their intensity. For instance, red is the complementary of green; if they are placed side by side both colours are increased in intensity by the contiguity. If orange and blue be placed together the same result occurs, and so on throughout the scale of colours. This result may be easily understood. We have only to remember for a moment that white light is composed of the three primaries, consequently any one of the primaries will reflect its own rays and tend to create in the vision the rays of the other two, and any of the secondaries will reflect the rays of the two primaries of which it is composed, and tend to create the rays of the primary which is complementary to it. Thus green will tend to create red rays, and red will tend to create green rays, so that when placed in juxtaposition the result is to heighten the effect of both colours by the tendency of each to create the rays of the other.</p>
+<p>Black of course seems to brighten white, and to make all other colours appear lighter and clearer in the same manner as white makes them appear darker.</p>
+<p>‘Harmony of colour is one of the greatest sources of beauty, and that harmony of colour is guided by definite laws there can be no doubt, for if various colour compositions of like character are compared, no matter whether they consist of different colours, or of the same colours differently arranged, it {s seen at once that some are ‘more pleasing than others, and in whatever form we contemplate colour, whether in nature or art, the majority of those who see colours alike are quite agreed in the objects of their preference.</p>
+<p>Colour compositions are endlessly varied in character. They may be composed of two or three colours, or they may be composed of many. The colours may meet in sudden contrast, or they may blend into each other by imperceptible gradations. The different hues may be bordered with other hues, or with white, grey, or black. The colours may be of the deepest or the lightest possible, or they may be nearly neutral in hue, They may be dark or light, or they may be a mixture of -all sorts, and as some of these are found to excel in beauty, it would seem then that harmony consists in something independent of all accidental circumstances.</p>
+<p>Certain rules for producing this harmonious -arrangement of colours may be laid down, We have endeavoured to point out the necessity.for the presence of all the primary colours in any composition, but the3se colours must only be present in certain quantities, as the circumstances under. which. they appear will permit. Then, first and foremost, this pleasing composition must have a leading feature, and some one of the colour sensations excited to a slightly higher degree than the rest, so as to give to that colour a force or prominence in the group. There is no doubt that the excitation of each colour sensation is attended with a certain degree of pleasure, but its cessation becomes necessary after a certain interval, and as the eye leaves this colour it must be directed to some other. In contemplating a colour composition the eye is almost unconsciously directed to its different parts in succession. The colqur sensation becomes affected or relieved, according as the object sends or does not send to the eye the rays which excite such sensations, so that a ‘composition which is complete in itself should affect the eye with all the colour sensations either jointly or separately, and in such degree as to preserve the tone of the compesition. Each colour sensation must be relieved also at proper intervals, which relief may be easily afforded by the introduction of black, or by one or more shades intervening, or by regular gradations, the rule being observed that the darker any colour, the less it will require relief.</p>
+<p>Colours which are nearly related to each other, none ° of which excite the colour sensations to a much higher degree than the others, always produce a good effect when placed in juxtaposition, Thus very dark colours, whatever their hue, are” all congruous with black and with each other; in like manner very light colours, whatever their hue, are all congruous with white and with each other, This may very easily be proved by reference to nature, where associations of this description are very common. Take, for instance, the gradation of shades from crimson to pink in roses, arising not only from the different colours of their parts, but also from the reflections produced between the petals, and in numerous examples to be met with in every-day life.</p>
+<p>Colours which differ mainly in light and shade, whatever their hues, always associate well, and have a good effect when placed in juxtaposition, especially if the quantity of unneutralised light contained in both of them is but small.</p>
+<p>Thus complementaries, and other colours which differ widely from each other in hue, may very frequently be placed in juxtaposition, and with great advantage, if these conditions are observed, such, for instance, as a deep primary, and its opposite pale, clear secondary. The most striking contrast between colours of different hues in nature are of this character, as in flowers, between the yellow and purple of the pansy, and the dark blue and light crimson in some kinds of fuchsias.</p>
+<p>But if bright colours which are complementary to each other, or differ widely in hue are placed in juxtaposition, the effect in general is not of such an agreeable character. There is generally a certain harshness in the association of such colours, which is commonly called a discord, caused doubtless by the difficulty experienced by the eye in accommodating itself to the sudden change from one powerful predominating hue to another. When colours of this kind come together in a composition in large quantities it is difficult to avoid a glaring effect, but they may sometimes be used together in’ small quantities with a good effect, provided they are accompanied by neutralising colours, In all compositions of colour there should be some degree of accordance between the breadths of the spaces occupied by the different colours in the composition. These breadths should be such as the eye is capable of viewing distinctly and with satisfaction, (taking into account the distance from which it is probable it will in general be yiewed) without changing its direction more slowly or more quickly than is usual in contemplating an object.</p>
+<p>If the parts of a composition which are differently coloured are much too small they become blended together in the vision, producing the effect of some indistinct colour partaking somewhat of the hue which would be produced by the blending of the most prominent colours in the composition; while on the other hand if the breadths are much too large so as to require the eye to move over any considerable space or angle in passing from one to another, the beauty of the composition is in great measure lost from the inability of the eye to take in readily the different parts, and thus enable the composition to make an impression on the mind of the spectator; this arising from the want of excitement while dwelling on the dark or most neutral parts, and a want of relief while it dwells on the bright parts. °</p>
+<p>Hence, in general, the breadth may be greater for colours that do not differ very widely from the medium grey, than for colours which are more nearly allied to light or darkness, or which have some very powerful hue.</p>
+<p>Similar considerations apply to breadths of space occu. pied by groups of colours of a kindred nature, which have on the whole a similar effect on the eye.</p>
+<p>Variety of colours may be introduced into a composition; and conduce very much to its beauty, provided the conditions and laws of harmony be ,not contravened by their introduction. Doubtless, by increasing the number of colours differing widely from each other in character, the difficulty of assorting and arranging them in such order as to satisfy the eye with their harmony is considerably increased owing to the number of gradations and contrasts which are thus introduced or increased; but if well arranged, a composition consisting of many colours will always far excel one containing few in beauty and continuity ,of charm. ,, « For instance, if we take a pattern containing a number of equi-distant stripes of neutral grey upon black ground, and compare the effect with another pattern having equi. distant stripes of three striking colours, say, red, green, and blue, the effect of these colours will be to neutralise each other. In each case all the three colour sensations may be equally excited, each one neutralising the effect of the other, but in the first case there is no variety of colour, simply because all the three colour sensations are scattered everywhere, combining in one uniform grey, while in the second case each colour sensation is excited and relieved in turn ingan appreciable degree; the beauty arising from variety being thus made distinctly apparent.</p>
+<p>The application of the rules of harmony must of course be restricted and guided by the exigencies and proprieties of the subject of design, and the purpose to which it is to be applied. Such considerations must obviously affect our choice, and in any case in attempting to fulfil the laws of harmony the designer will find himself hampered with various influences, which tend to make full conformity ‘with one law, much more with all the laws, almost impossible. But a moderate compliance with sound principles produces a good effect, and if the eye is pleased with some good features in the composition, it will in general be very indulgent towards, and disposed to overlook, inevitable deficiencies. ”.</p>
+<p>But however thorough the acquaintance with the principles and laws of harmony, and with the true relations of colours to each other, useful as this. acquaintance undoubtedly is, it does not, nor can it supersede, although it must materially assist, good natural. taste and sensibility to colour, or the skill and facility of harmonious arrange- “mhent which can only be acquired by careful practice.</p>
+<p>“It is frequently required in colour compositions to produce some special effect, congenial with the circumstances of the case, and for this purpose it is essential+to study the mental effects which seem to attend different classes of colour, and their modes of treatment.</p>
+<p>Colour, like music, produces different effects on the mind, and in like manner it is well known to those who have made music their study that there are three fundamental notes, viz., the first, third, and fifth of the scale, and that these notes, when sounded together, produce the common chord, which is the foundation of all harmony in musical composition.</p>
+<p>It has been pointed out that upon the eye being fixed upon any given colour it appears to be surrounded py another colour, which is its complementary. This also applies to music; when any given note is sounded it is either accompanied or immediately” succeeded by others, which are called its harmonics, this efféct resulting from the vibrations or sound waves, as it results in colour from the vibrations of light, or the combination of rays.</p>
+<p>The senses of hearing and seeing each convey to the mind sensations or impressions of pleasure or pain in the modes in which they are acted upon or excited by external objects ; hearing, by such objects in their motion producing an effect upon the surrounding atmosphere, and seeing, by the action of light upon them, or, perhaps more correctly speaking, by the rays which are reflected by them through the medium of light.. _ It is a well-known fact that sounds when addressed to the ear in intelligible language convey to the mind a meaning, either descriptive of an idea or sentiment, or of some object which is acknowledged by the understanding. In like manner colour conveys to the mind a meaning, or produces an impression. The deepest colours impress the mind with a certain idea -of solemnity and magnificence, the ‘deepest notes of music produce upon the mind a like impression. Clear, bright colours are equally striking, but in a different way—their effect is lively ; in like manner the clear, lofty tones of music seem to raise the spirits of the listener, and if well blended together, have a most exhilarating effect.</p>
+<p>But one remarkable difference may be observed between these two classes of colours. While the deep colours are always impressive, and from their nature must always have such an effect on the mind, clear colours lose all their excellence in the presence of brighter colours. Thus what may appear to be a full white, in a composition which is equally illuminated, is obscured at once when a bright light is introduced into a part of the composition which before had been of a less brilliant character.</p>
+<p>The three primary colours produce different effects upon the mind, the intermediate colours partaking more or less of these charactefistics, accordingly as one or other of these colours predominates or neutralises the effect of the other. As has just been said, the bright colours have a lively effect, which may be described as exciting, warm, advancing, while blue has a cool, retiring effect; but if we mix the lightest of the primaries with this cool retiring colour we produce an intermediate, viz., green, which has a refreshing, soft, pleasant effect.</p>
+<p>To compare the effects of different colours in this respect, they,should be reduced to the same intensity, made equal in brightness and strength, for the eye seems ‘to estimate the effect in proportion to the whole brightness of colour.;</p>
+<p>Compositions of colour partake of the character of their predominant colours, When'a variety of colours of like characters are brought together, the result is generally to give a more marked character to the composition, and this effect is considerably enhanced when the colours are so arranged that they mutually improve each other. Thus a good composition of the deep primaries with black, and with some-of their deep intermediaries, or of the clear secondaries with white and some of their clear intermediaries, is far more impressive or more lively than any single colour possibly could be, and the effect is more lasting, because the variety enables the eye to contemplate it with more pleasure and less liability to fatigue. So also a combination of warm colours of various hues produces a stronger and better effect of warmth than any single colour could do, and a combination of cool, retiring colours has the same effect in that direction. Compositions of a dull or neutral character are uninteresting, and if the colours are dark the effect is even gloomy and sad, unless relieved in some degree by the manner in which they are arranged or relieved by some spark of bright, attractive colour.</p>
+<p>On the other hand, colours differing widely in character may form compositions of the moste beautiful description, presenting admirable examples of the harmony of colours, though not necessarily of a very lively or very impressive character, nor very warm, nor very cool.</p>
+<p>The character of a composition may be affected by the number of colours, as well as bythe manner in which they are put together. The fewer the colours the simpler the composition in that respect, and simplicity itself has a charm, where other causes of beauty are present. ©</p>
+<p>If the colours are too numerous there is great danger lest the advantage of variety be lost in complication, confusion, and superfluity.</p>
+<p>Sharp contrasts in colour, provided they are not harsh, tend to give strength and vigour to a composition; easy gradations, if they do not degenerate into tameness and weakness, produce soft and gentle effects, but should thegradations be of too tame a character the result is insipidity.</p>
+<p>Then these principles which govern harmony and contrast may be reduced to definite order, or what is termed laws. It has already been pointed out what is meant by contrast, but this may be further qualified by dividing contrasts into three orders. First, what is termed simultaneous contrast, which simply means the intensifying of any colour by the presence of its complementary, as has already been shown; second, successive contrasts, or the tendency of the vision to create the complementary to that which is seen, and upon which the law of simultaneous contrast depends; and third, mixed contrasts, the tendency of the successive or created colour to blend with that of the object being viewed. Each of these laws of contrast is separate and distinct from the other, yet each is necessary for the existence of the other. Each one of the three may be fully and easily demonstrated by a simple experiment. If we take a bright-coloured object and look at it intently for some time, the colour begins to lose its power and become dim; at tlfe same time the eye becomes fatigued, and cannot look steadfastly at the object. If we then turn our vision to another object, the colour of which is complementary to that of the first object, the eye is at once relieved, and at the same time the colour of the second object appears bright and intense. For example, suppose we take a red piece of fabric, and look over the piece from end to end, the colour may at first appear to be an excellent “bright colour, but after a short time it begins to appear dull. This is the result of the successive contrast, or the tendency of the vision to create the complementary green, and of the mixed contrast, or the tendency of the vision to blend the green thus created with the red of the fabric, and so impair the brilliancy of the red. If we then lay aside the red fabric and take up a green we see the green in an intensified degree, because the eye has created a tendency to see green by the presence of the previous red, but after looking for a time at the green piece, a reaction takes place, and the eye begins to create a tendency to see red, and so causes the green to appear dull and approach a grey. Turn again to the red piece, and it will appear more intense than before. Thus we have all the sensations of contrast illustrated at once. Then from this it will be evident that the effect of any colour in a composition will be heightened by the presence of its complementary, but, as will presently be shown, they must be present under certain conditions only. Again, it must also be manifest that the presence of any two colours in juxtaposition, each having the same common element, will detract from the quality of both, but perhaps in a greater degree from one than the other. If we place, for example, a red and orange, a yellow and green, or a blue and purple together, we shall find in each case that one colour will detract from the other; or we may carry this still further, if we take a black, which appears at fifst sight to be a dense black, and place it in close juxtaposition with blue, we shall find that the blatk appears to have lost some of its density and has assumed a somewhat russet hue. This arises from the blue causing a tendency in the vision to create its complementary orange. The orange thus created mixes with the black and so produces the russet hue. On the other hand, if the black in the first place has a russet hue, if it be juxtaposed with orange or red it will at once appear as a dense black, because the blue ray is created in the vision and compensates for the russet hue on the black.</p>
+<p>It has been said that in all colour compositions the three primaries must be present to produce perfect harmony, ‘Then the question arises, In what proportion should they be present? There is some slight difference of opinion as to what may be considered the exact equivalence of each, but the proportions laid down by:Field are generally accepted by our most practical writers as being sufficiently near for practical work.</p>
+<p>In the scale of chromatic equivalents as laid down by Mr. Field, the fundamental powers of the primary colours in compensating and neutralising, contrasting and harmonising their opposed secondaries are approximately as three yellow, five red, and eight blue; consequently the secondary orange, composed of three yellow and five red, is the equivalent of élue, the power of which is eight. They are accordingly equal powers in contrast, and compensating in mixture, and as such are properly in equal proportions for harmonising effect.</p>
+<p>Again, green, being composed of blue, the power of which is eight, and yellow, the power of which is three, equivalent in contrast and mixture as eleven, to red, the power of which is five, being nearly as two to one.</p>
+<p>And finally, purple, composed of blue as eight, and red, the power of which is five, is equivalent in mixture and contrast as thirteen to yellow, the power of which is three, is nearly as four to oné. And such proportions of these. opposed colours may be employed in forming agreeable and harmonious contrasts, in colouring and decorative painting, either in pairs of contrasts, or several, or altogether, and also for subduing each other in mixtures.</p>
+<p>The tertiary colour citrine harmonises with the secondary colour purple, in the proportion of nineteen citrine to thirteen purple. The tertiary colour olive harmonises with the secondary orange, in the proportion of twenty-four olive to eight orange. The tertiary colour russe¢ harmonises with the secondary green, in the proportion of twenty-one fusset to eleven green, &amp;c.</p>
+<p>And further, it is apparent that all corhpound hues of these colours will partake of their compound numbers, and contrast each according to a compound equivalence. Thus an intermediate red-purple will contrast with a like opposite green-yellow, with the power of eighteen to fourteen, and so on without limit all round the scale, and the triple compound or tertiary colours are subject to like regulations, But there is no absolute necessity that these proportions should be exactly adhered to. Some one may be made to predominate so as to give a key tone and character to the composition.</p>
+<p>In determining which colour shall be allowed to predominate, or give tone to the composition, due regard must be paid to the mental effect of the several colours, and to the purpose to which the composition is to be applied. It has already been pointed out that each of the three primaries produces a different mental effect. Blue conveys the impression of coolness, and appears to retire from the spectator ; blue also is nearly allied to black, or darkness. Red conveys the impression of warmth, is stationary as to distance, and is the mean between light and darkness. Yellow conveys the impression of light, and advantes towards the spectator. Any compound colour will partake _of these characteristics just as one*of the three primaries predominates, or as it is neutralised by the presence of the others. Therefore in all compositions, to whatever purpose they are to be applied, these mental effects should be duly considered, and that one selected to give tone which will be most in accordance with the object of the composition or the purpose to which it is to be applied.</p>
+<p>Then to return to the necessity for all the three primary colours being present in any composition, either in the form of primaries, ‘secondaries, or tertiaries. Although, as has been shown, they must of necessity be present, they need not necessarily be present in their full intensity or power, but they may be diluted or reduced to shades, tints, or hues, and in proportion as they are reduced or diluted their areas may be increased. We very rarely find either primary or secondary colours present in their full intensity, and extending over large areas, in any composition. The composition will invariably be more effective and pleasing if large areas are occupied by tertiary or neutral tints, and enlivened by brilliant flashes of colour in the form of a full primary or secondary. Nor should powerfully contrasting colours be placed in close juxtaposition to each other without the presence of some neutral to subdue or modify their effect upon each other. If we place, for instance, red and green in close juxtaposition in any composition, although they are complementary to each other, and the presence of one is necessary to the existence of the other to produce perfect harmony, yet the effect is unpleasant. Suppose we have alternate stripes of red and green, or if we have red figures on a green ground, or vice versa, the eye could not rest long upon them without experiencing an unpleasant sensation, the two colours would begin to swim into each other as it were, and the longer the eye rests upon them the stronger and more unpleasant will this swimming sensation become; but if the two colours be separated by black or whit&amp;, or some tertiary or neutral colour, then this swimming sensation will be entirely prevented, and yet perfect harmony will prevail. In the same manner if blue and orange be juxtaposed the swimming sensation will result, but it may be again prevented by the intro. duction of neutral. If purple and yellow are placed together the effect is not quite so unpleasant, because the two colours, although complementary, are more nearly allied to light and darkness respectively. Yet even in this case the effect is much improved by the presence of tertiary or neutral colours. Therefore at all times colours which are complementary to each other should either be present in subdued form or separated from each other by the presence of some neutral colour.</p>
+<p>In addition to this quality of modifying the effect of complementary colours, neutral colours also possess the property of modifying the effect upon each other of colours which possess the same common element. As has been shown, colours which possess the same common element, if placed in juxtaposition, have the effect of detracting from each other, but if separated by black, by white, or by neutral colour, this mutual detraction is prevented or modified. If, for example, we place blue and green together, one colour will partly destroy the other, and the point of junction of the two will be scarcely discernable; but if we separate the two by either a black or white line, we shall find the effect materially improved. In the same manner we may deal with red and orange, or with any other two powerful or bright colours, and the result will invariably be the same.</p>
+<p>In speaking of neutral colours, the peculiar properties of gold as a neutral may be pointed out. Although the appearance of the colour of gold is decidedly yellow, yet it is one of the most neutral colours to be met with. Not only will it harmonise with any or all colours, but it will modify the effect of any two colours, or compositions of colour, upon each other. It is for this property as much as for its peculiar richness that gilded frames are so much preferred for pictures, the richness and neutrality of the colour of the gold not only tending to improve the effect of the colouring of the picture, but at the same time effectually preventing the interference in an undue degree of any surrounding colours.</p>
+<p>Gold is a colour which is very rarely used in textile fabrics, yet it may sometimes be used with advantage, and whenever it is used this peculiar property may be borne in mind.</p>
+<p>Then the whole theory of colour treatment may be briefly summed up as follows:—We have three primary or simple colour sensations, and in any compositions these three sensations must be excited if we have harmony, or, in other words, the three primary colours must be present either in their pure form or in a compound form. As each colour sensation is excited it must also in turn be relieved, thus implying that if any one is present in its most intense form the others must also be present in an equally or nearly an equally striking degree, either as to its intensity or its area, Colours which are kindred to each other will associate well; but if they partake in a large degree of the same common element they must be divided or separated from each other by some other neutral colour, or by the intervention of white or black, or light and shadow. In this latter case the light and shadow need not necessarily be present in the definite form of black and white, but it may be present in the form of an admixture of light with one colour and shadow with the other. If we take, for example, two blues or two greens, or any other colours, and place them in juxtaposition, to produce perfect harmony, or an effect pleasing to the eye, one must be reduced to a tint by the admixture of white, and the other to a shade by the ddmixture of black, and just in the degree in which the two approximate to light and darkness respectively will their power of pleasing and producing harmony exist; because the two colours, possessing the same common element, would tend to detract from each other but for the existence of theJight and shade, therefore just in the degree in which the light and shade separate them from each other will the effect be pleasing.</p>
+<p>If we are dealing with gradations of colour precisely the same principle will apply, whether we are gradating from light to dark of the same colour, or from one colour to another, therefore the more perfect the scale of gradation from one extreme to the other; the more equally balanced the extremes of the gradations are with each -other, the more pleasing will be the effect. Then not only should the gradations be true and regular throughout, but the ends or extremes should be equally striking, and so balance or sustain each other. In compositions where gradations contrast and single colours’.occur, as will frequently happen, there should be a correspondence or equivalence between the parts throughout, and the grouping should be so arranged that the eye is not attracted too much to one part to the detriment of the rest. This again further implies that the whole should occupy appropriate breadths, so that the eye can take in the whole of the composition at once; or if not, such parts as do come within the range of vision must be so arranged that they do not suffer in effect by the absence of the other, or that the eye can travel from one part to another without any great effort, so that the absence of one part from the range of vision is compensated for to some extent by the facility given for viewing the whole group. By bearing carefully in mind these rules and principles, by careful observation and practice, combined with some natural aptitude, it becomes a comparatively easy task to treat variety of colour in such a manner as to coffduce to beauty and to be pleasing both to the cultured and the uncultured eye.</p>
+<p>Occasionally restrictive conditions may occur which will have to some extent the effect of marring a composition. These restrictive conditions are various, and their effect may be different under different circumstances; but a careful consideration of their cause and effect will enable the colourist to deal with and overcome them in the best possible manner.</p>
+<p>SUMMARY AND CONCLUSION,</p>
+<p>As has been fully pointed out in the foregoing chapters, weaving is simply the interlacing of threads or fibres with each other for the purpose of making a fabric which might be applied to some useful purpose, and the whole art of</p>
+<p><em>Scan pages 329–354 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Practical_Treatise_on_Weaving_and_Designing_o.../nid=2556116">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p334-1">
+<p>“Goethe's Theory of Colours,” translated by Eastlake, Introduction, pp- xlii and xiii,&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>Elements of Physiology,’’ by J. Miiller, M.D. Translated from the German by William Bailey, M.D., London, 1839,&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>It is only right to say here that the red, yellow, and blue theory is said by most of our eminent scientists to be exploded, yet in practice. there is no doubt it is the one upon which most people work, and certainly work satisfactorily ; and forthis reason has been adhered to here.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="calculations-of-materials-c.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. CALCULATIONS OF MATERIALS, &amp;c.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. CALCULATIONS OF MATERIALS, &c.
+</div>
+</div>
+</a>
+<a href="summary-and-conclusion.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. SUMMARY AND CONCLUSION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. SUMMARY AND CONCLUSION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

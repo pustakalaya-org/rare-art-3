@@ -1,0 +1,634 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-2556169-text/introduction.html">
+<link rel="prev" href="chapter-i.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dyes and Dyeing (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dyes-and-dyeing.html" class="md-nav__link">
+<span class="md-ellipsis">
+DYES AND DYEING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>would have been totally impossible for their ancestors of a few generations before them.</p>
+<p>It would seem hardly worth while to dwell further upon this subject, were not the idea so fixed in the minds of craftsmen in general that to get permanent and artistic effects in dyeing we must go back to the colours of our ancestors, if not to those of the ancient world. To this day we hear of new industries being started in the lines of hand-made tapestries, hand-woven linens, homespun cloths, and the like, where, as a great inducement to prospective purchasers, the goods are loudly proclaimed as dyed with ‘“‘pure vegetable colours”; and the first question commonly asked about a pretty piece of dyed work is, “Are you sure that it is fast? Did you use the vegetable dyes?”</p>
+<p>As a result of this ignoring and scorning of the wonderful results of modern science in its application to this most important industry, the work of textile craftsmen all over the world is far behind the times, and comparatively far behind other lines of craftwork.</p>
+<p>Nobody expects a modern sculptor to do his-carving with the bronze tools used by the old Athenians; nor do we consider that the present-day worker in metals should refrain from using the modern gas furnace, or limit his products to the few metals and alloys known in the Middle Ages, ignoring those which modern chemistry has developed. And yet, all over the world, craftsmen are still pottering with long since obsolete dyestuffs and obscure and antiquated formulz, instead of spending their energies in getting, with the minimum expenditure of time and trouble, results of a quality never dreamed of by the most skilful dyers of half a century ago.</p>
+<p>As a matter of fact, so far from Mr. Ruskin’s estimate of the value of ancient dyes being correct, it is actually no more than fair to say that hardly a single dyeing process, known and used more than seventy years ago, is of the slightest practical importance now to any one.</p>
+<p>DYES OF THE ANCIENTS</p>
+<p>So far as we can tell, the art of dyeing is an extremely ancient one. It seems to have developed in every country and to have been practised by every race of mankind, as soon as that race ceased to rely exclusively upon the skins of fur-bearing animals for clothing and coverings. Wherever we find people using woven goods, whether vegetable, like cotton or linen, or animal, like wool or silk—or wherever, as in the case of the North American Indians, they have learned the art of dressing skins so as to make them soft, pliable, and with a comparatively smooth surface, we find at least the rudiments of the process of dyeing, in the staining of these materials to add to their beauty and interest. Vegetable Dyes The earliest dyes were probably of vegetable origin, discovered by accidentally staining garments with juices of fruits or plants. Thus, for instance, in the Bible we read of “garments dyed in the blood of grapes”; and we can all call to mind fruits in common use—blackberries, huckleberries, peaches, and the like, whose juice could be used, if nothing better presented itself, to dye or stain light coloured fabrics.</p>
+<p>In most cases, as in those just mentioned, the colours would be fugitive, and after a short time become dull and uninteresting. But in the process of time vegetable dyes were discovered, in one part and another of the world, which, in the hands of those who knew how to work with them, gave colours both fast and beautiful. And thus grew and developed the art of the professional dyer.</p>
+<p>For instance, in many widely separated countries, such as India, Java, South and Central America, plants are found, known as indigoferae, whose juices, yellow when fresh, rapidly turn blue when exposed to the air. These juices impart a rich and permanent blue stain to objects moistened with them while they are still yellow; and this blue is the colouring matter known as indigo. The plants bearing it have been cultivated for hundreds, if not, indeed, thousands of years, and used for dyeing. Garments and blankets found in the so-called Inca graves in Peru and Chili, dating from long before the Spanish conquest, as well as the oldest specimens of Hindoo workmanship, and even some of the textiles found in the tombs of Egypt, all show examples of this same dyestuff. It was so valuable that, in small quantities and at vast expense, it was imported by the Romans from India, as is shown by its Latin name, Indicum (Indian), from which its present name, Indigo, is directly derived.</p>
+<p>But, curiously enough, exactly the same dyestuff, but in a very impure form, and derived from an entirely different plant, the isatis tinctoria, commonly known as woad, had been discovered and used in Western Europe from time immemorial. And when Julius Cesar, nearly two thousand years ago, led a Roman army for the first time across the channel into England, he found the native Britons adorning themselves by smearing their bodies with a dirty blue dyestuff obtained from this source.</p>
+<p>So, little by little, the knowledge of these natural dyestuffs and their application grew and expanded. But as a matter of fact, so far at least as can be gathered from the old writers, those known and used by the ancient Greeks and Romans were few in number and of comparatively little interest.</p>
+<p>For blues they were obliged to use the inferior colour derived, as above mentioned, from the native woad, excepting when, for some special purposes, a little indigo was imported from the East at enormous expense. Their principal yellow dyestuff was saffron, which is derived from the flowers of the common yellow crocus. This gives pleasant, warm shades of golden yellow, not fast, however, to either light or washing. This same saffron, though long since entirely abandoned as a dyestuff, is still used in small quantities for staining candy and foodstuffs, and occasionally for medicinal purposes.</p>
+<p>The ancients are known to have discovered the dyeing properties of the root of madder—rubia tinctorum—(the dyer’s root), and to have used it in small quantities for producing purple and brown and, possibly, even red shades, on cotton and wool. Whether, however, the art of dyeing the brilliant crimson and scarlet shades known as Turkey red was ever worked out before the Middle Ages, is more than doubtful. Animal Dyes</p>
+<p>Unquestionably the best red dyes known to the people of those early times were of animal origin, and were used for various shades of red and of purple. Kermes One of these, called kermes, is very closely related to the more important and, up to a few years ago, the very generally used, cochineal, and to the lac dye. These three dyestuffs—kermes, cochineal, and laccome to the market in the form of little dark coloured grains, which, when ground up in hot water, give a red solution called carmine, containing a considerable amount of a colouring matter known as carminic acid. When wool or silk that has been previously mordanted—that is, impregnated with chemical agents; in this case salts of tin, aluminium, iron, or copper—is boiled in one of these solutions, it becomes scarlet, crimson, purple, or claret colour, according to the mordant employed. From the appearance and form, as they come to market, of these dyestuffs, the shades thus derived are commonly known as the “grain colours.”</p>
+<p>When these granules are soaked for some time in warm water they swell, and their true character becomes apparent. They consist of the dried bodies of small insects, known as “cocci” (berries), which are carefully cultivated on particular kinds of trees or shrubs and when full grown are brushed off and dried for market. They are very small—the cochineal grains, which are the most important, running about 70,000 to the pound.</p>
+<p>Kermes, which was the only one of the three known to the old Greeks and Romans, consists of the dried bodies of the “coccus ilicis,’ a variety of the insect which lives on a species of oak, and which, it is said, is still occasionally used in Southern Europe, and in Morocco, for dyeing leather and wool.</p>
+<p>Tyrian Purple</p>
+<p>The most highly prized ancient dyestuff, and one concerning which much interest has always been felt, was the so-called “Tyrian purple.”” This was obtained from the juices of certain species of snails found in the waters of the Mediterranean Sea, and, indeed, in the ocean waters of many other warm climates. Two species of this class—the murex Brandaris and the murex trunculus—were used extensively by the ancients, and great mounds of their shells, such for instance as the so-called Mount Testaccio at Tarentum, are still found along the shores at places famous, in old days, for their dyeing establishments.</p>
+<p>Ahad NVA MOLE SOINEDON NY SPELT AG GS) ST SEEES oo AMO st mpi Dig] roa yy Sa fp Manfpaigg</p>
+<p>Other shellfish of the same general type, known as purpura lapillus, are found quite abundantly, not only in the Mediterranean, but also on our own coast and along the shores of Central and South America. They have been used by the natives in Nicaragua and elsewhere, from time immemorial, for obtaining a similar colour.</p>
+<p>These shellfish were so much sought after in the old days that, by the time of the early Middle Ages, they were almost exterminated, and the dye disappeared from commerce entirely. But, long before that, in the early days of the Roman Empire, the colouring matter was so expensive that fabulous sums were paid for cloth or yarns dyed with it, and its use was practically confined to the imperial family. In fact one of the imperial titles in the Eastern empire—pur pureogenitus, “born to the purple”—was due to this monopoly.</p>
+<p>Some interesting information upon the value set on this dyestuff by the ancients is afforded by the so-called Edict of Diocletian, fragments of which, engraved on stone tablets, have been found in different parts of the old Roman Empire, ranging from Egypt to Asia Minor. By this edict, issued in a.p. 301, the emperor Diocletian attempted to fix the market price of the principal articles of commerce, for the Eastern empire. According to this, the price of wool of good medium quality was set at about &#36;1.50 a pound. The same wool, heavily dyed with this colour, was worth about &#36;350 a pound, in gold. The dyestuff, as we learn from the description of the process by ancient writers, was obtained from a whitish or yellowish liquid found, two or three drops at a time, in a particular vein in the body of these animals. This juice, when exposed to air and especially to sunshine, forms the purple or violet colour, much in the same manner that the blue colour of indigo is formed from the yellow juice of the indigo plant.</p>
+<p>The shellfish in question, having for many centuries been left undisturbed, are now quite common in the waters of the Mediterranean, and are occasionally to be found in the poorer quarters of Venice and other Italian seaports, exposed for sale as food.</p>
+<p>Shortly before the war a German chemist, famous for his discovery of the brilliant and extremely permanent reddish-violet dyestuff, known as Thio-indigo red B., made a careful investigation to see whether, by any chance, this colour of his might happen to be the same as the famous old Tyrian purple.</p>
+<p>He managed to secure some twelve thousand specimens of murex Brandaris, and, with an immense amount of labour, obtained from these twelve thousand specimens about twenty-one grains of pure dyestuff. This he carefully analysed and experimented with, until finally he was able to prove that. while it was not identical with his own Thio-indigo red dyestuff—which, as the name shows, is a compound of indigo and sulphur—the Tyrian purple was a similar compound of the same indigo dyestuff, with the comparatively rare acid element, bromine. In fact it is what the chemists would call a brom-indigo; and this same famous chemist, Dr. Friedlaender, of Biebrich on the Rhine, after discovering its composition, amused himself by manufacturing some of it artificially; and, with the artificial reproduction of the ancient Tyrian purple, he dyed some skeins of silk, as an illustration to his article detailing his discovery.</p>
+<p>Now, if there were any truth in the theory of the superlative value and beauty of these ancient dyestuffs, it is evident that this rediscovery of the true and genuine Tyrian purple would have been a matter of great practical importance. On the assumption that one pound of dyestuff would colour at least twenty pounds of wool, this would put the price of the dye itself, in Diocletian’s day, at a pretty high figure.</p>
+<p>It can now be manufactured, at a profit, for not over one one-thousandth of what it cost in those days, not allowing, either, for the difference in value of money between then and now. And yet this famous dye, which was so highly esteemed and of which so much has been written. is so inferior in colour and tone to several of the modern dyestufis that it has never been worth while to put it on the market. Dr. Friedlaender’s samples were, indeed, fast to both light and washing, but their colour showed dull and, to modern eyes, distinctly uninteresting shades of violet. And there were already on the market several violet, red and blue dyes of the same general class—the indigo or vat dyes—which are quite as fast to light and washing, and far superior in beauty and brilliancy of shade. It is only proper, however, to state that Dr. Friedlaender's investigation did not completely clear up the subject, though there is no question but that he really discovered the true Tyrian purple; and the colour of the specimens dyed and exhibited by him corresponded very closely to some still surviving from antiquity.</p>
+<p>Among the fine collections of textiles from the Egyptian tombs that are in the Metropolitan Museum of Art in New York City, are some excellent examples of Tyrian purple. These are what the Greeks used to call “di-bapha,” or double dyed—i.e., dyed very deep, full shades of dark purple. While a wonderful example of the lighter, violet, shades of the same dye can be seen in a famous manuscript, known as “The Golden Gospels,” now in Mr. J. Pierpont Morgan's collection in the same city, but which was given, about 1520, by Pope Leo X to King Henry VIII. This was written, in golden characters, upon vellum dyed with Tyrian purple, and the shades of the latter correspond quite closely with the violet of the artificial brom-indigo compound.</p>
+<p>On the other hand, there is evidence to show that the ancients were also able to obtain, with the same Tyrian purple dye, perhaps from the shellfish purpura lapillus, fast and brilliant shades of scarlet, as well as these rather dull tones of violet and purple. In the days of the Roman Empire, as above mentioned, the use of “purple” garments was denied to all but the imperial family; but later, after the rise of the Christian Church, the ecclesiastics gained sufficient power to obtain this privilege for themselves. And to this day the cardinals of the Roman Catholic Church are called “porporati” on account of the “purple” or, as we would say, scarlet, colour of their characteristic robes. So, whenever we see the red robes of a high dignitary of the church we are probably looking at one of the tints of the real old Tyrian purple, although the art of actually producing it has long since been lost; and, if rediscovered, would probably be of as little practical value as Dr. Friedlaender’s remarkable investigation.</p>
+<p>THE DYES OF OUR ANCESTORS</p>
+<p>Between the days of the ancient Greeks and Romans, and the discovery of the first aniline dye in 1856, many and important additions were made to the list of available dyestuffs, some of which have continued in use, for special purposes, up to the present day. Indian Dyes</p>
+<p>The opening of trade to the Far East, due to the discovery of the sea route round the Cape of Good Hope, brought to Europe the free use of some of the Indian dyestuffs. Indigo, for instance, was introduced for the first time in considerable quantities, and, after much opposition, completely took the place of the much inferior native dyestuff, woad. For yellow, the old saffron dye was superseded by the more powerful, but still rather fugitive, turmeric, or Indian saffron. This came from the root of the curcuma tinctoria, a plant freely grown to this day in both India and China. The safflower was also imported from India; this is a kind of thistle, carthamus tinctorum, the dried heads of flowers of which were largely used for dyeing pretty shades of pink upon cotton, directly—that is, without any mordanting process. This colour, too, is comparatively fugitive to light, and has almost disappeared from sight.</p>
+<p>Of more importance were the so-called red woods, which came partly from India and partly from the east and west coasts of Africa; and of which the most important are the sandal wood, bar wood, and cam wood. The wood of each of these trees probably contains the same colouring matter. The colour is not very easy to extract, but when used with mordants of chromium, aluminium, or tin salts, it dyes wool various shades of red and reddish brown. These colours are very fast to milling—in other words to the action of alkalies when the wool is finished in the manufacture of broadcloth; but they are not particularly fast to light, and for this reason, as well as because of their greater expense, they have been for the most part abandoned.</p>
+<p>From India, too, were introduced the well-known brown dyes known as cutch (catechu) and gambier. These come to the market in the form of dark coloured pastes, formed by evaporating infusions of leaves, seed pods, nuts, and sometimes the wood of various species of acacia and areca trees. They contain large amounts of a peculiar variety of the substance known as tannin or tannic acid, which is widely distributed among many plants, and which is very useful in dyeing, as will be described later. The brown colouring matter has been isolated, and is called catechin. Both cutch and gambier will dye cotton and wool rich shades of brown, which are quite fast to light when after-treated with copper or chromium salts. Dyes from the New World</p>
+<p>The discovery of America and the colonising and opening to trade of South America and the West Indies, in the sixteenth and seventeenth centuries, still further enlarged the field for dyers.</p>
+<p>Cochineal</p>
+<p>One of the first dyes introduced from there was cochineal, a “grain colour,” similar to kermes, already described, consisting of the dried bodies of an insect known as coccus cacti, because it lives upon certain kinds of cactus which are native to Mexico and Central America. This dyestuff was largely used for dyeing wool and silk goods, and produced fairly fast shades of crimson or of scarlet, according to the mordant employed. But it has been replaced almost entirely now by the various acid dyes, to be described later, which are cheaper, are much easier to apply, and are equally fast, and, indeed, as a rule much faster, to light. For instance, up to a few years ago the red coats of the hunting field used to be dyed with cochineal, but this has now been superseded by modern dyestuffs. It is still used occasionally for dyeing some of the dress uniforms for certain units of the British Army. The wool for this purpose is dyed a brilliant and comparatively fast shade of scarlet, by being first mordanted with tin salts, a process discovered in Holland in the 17th century, and used for British army uniforms ever since. In this case it is probable that only the difficulty of exactly matching the specifications and standard patterns, prepared on the old lines, keeps the old process from being discarded. Were it not for this and, perhaps, one or two similar cases, this famous old dyestuff would be hardly more than a chemical curiosity.</p>
+<p>Lac Dye</p>
+<p>The similar dyestuff called lac dye, which had been known and used in India for hundreds of years, was introduced into Europe towards the end of the eighteenth century. It also is the body of a small insect, the coccus laccae, which lives on the twigs of the banyan tree, and other varieties of fig trees. When these twigs are broken off and dried to kill the insect, there is found present on them, along with the colouring matter, a large amount of a peculiar resinous or gummy substance, which, when extracted and purified, is known and widely used, as “shellac.”</p>
+<p>Lac dye was used in practically the same way as cochineal, and produced, upon wool, scarlet, orange, and crimson shades, which were faster and more solid, but not as brilliant, as the cochineal. It is now used but rarely, even in the East, having been largely superseded, there, by brilliant but, unfortunately, in many cases, cheap and worthless modern dyestuffs.</p>
+<p>Fustic</p>
+<p>From America, also, came the well-known yellow dyestuff, ‘“‘fustic,” yielded by the tree commonly called yellow wood, Cuba wood, etc. Its true botanical name, however, is chlorophora tinctoria, and it was largely used for dyeing, either directly in the form of chips, or as a solid or liquid extract made from the wood.</p>
+<p>It was principally used with mordants of aluminium or tin salts, for dyeing wool bright, clear shades of yellow, or, with the aid of bichromate of potash as a mordant, for obtaining mixed shades, in conjunction with indigo, cutch, madder, and logwood. It has been almost entirely replaced by faster modern dyestuffs.</p>
+<p>Logwood</p>
+<p>The most important of all these dyestuffs, and the only one still used on a large scale, is logwood, a dye extracted from the wood of quite a large tree, the hacmatoxylon Campechianum (the “blood-red wood from Campeachy”), which grows freely in the West Indies and Central American states.</p>
+<p>It was discovered and used by the Spaniards early in the sixteenth century, and in Queen Elizabeth's reign was introduced into England, much against the wishes of the older school of dyers who furiously denounced it as producing fugitive colours, and had its use prohibited by Act of Parliament. It was over a hundred years before the real value of the dyestuff was appreciated, and this law was repealed.</p>
+<p>The operation of extracting the colouring matter from the wood itself, of which it forms only some three per cent. by weight, is a troublesome and delicate one. The logs are chipped or rasped into fine pieces, then moistened and piled in heaps and the colour developed by a process of fermentation. Accordingly, extracts of logwood have been put on the market by various large firms, especially of late years, and, while the use of the wood itself by dyers has for the most part been abandoned, these extracts are widely used for dyeing blacks upon silk, in spite of there now being many excellent acid blacks.</p>
+<p>The dyeing process, too, is rather complicated, for the goods must be carefully mordanted before dyeing, with salts of iron, chromium, or tin. For this reason wool is rarely dyed with logwood. It is, however, still used for silk dyeing, partly because it gives very full, deep, permanent shades of black, but principally because, by using one mordant after another before dyeing, it is possible to increase enormously the weight of the dyed silk, at very moderate expense.</p>
+<p>Turkey Red</p>
+<p>The use of madder which, as before mentioned, was probably known to the ancients, was greatly developed during the seventeenth and eighteenth centuries, owing to the introduction from the near East of the so-called Turkey-red process for obtaining, upon cotton and wool, very fast and very brilliant shades of scarlet. The process took some three months, and consisted of an elaborate series of mordanting operations, before the dyeing proper began. The goods were first soaked in a bath of some fatty material, such as milk or, later, rancid olive oil, and then dried carefully. After this they were soaked in a bath of alum and then in limewater, or a chalk bath—and these operations were repeated over and over, with various manipulations in between.</p>
+<p>Finally, the mordanted material was dyed by boiling it in a bath containing the finely ground madder root, and then “brightened” by washing out, in a boiling soap bath, all the loose colour and the unfixed mordant. This process was repeated until the proper shade was reached.</p>
+<p>During the early part of the nineteenth century, various extracts of madder were made, by treating the ground root with strong sulphuric acid and other agents, which destroyed the woody tissues and other inert matter, without injuring the colouring matter. The dyeing process also was greatly simplified and shortened. Later the real active principles of the madder root were investigated, and found to be two crystalline bodies named alisarine and purpurine, respectively. And finally, several years after aniline dyestuffs had been discovered and manufactured, two German chemists, Graebe and Liebermann, discovered a method for making these very identical substances out of coal tar. Since that time the cultivation and use of madder has disappeared almost entirely. But real Turkey red is manufactured to-day, and in very large quantitiesand, though freely imitated by inferior products, the modern Turkey red is just as fast to light and to washing as it ever was in the past, and possesses a brilliance and a lustre which never could have been obtained formerly. The process, however, is completed now in hours, not days, and instead of yielding a few shades or red and purple, the alizarine colours have been added to until they cover a large range of blues, purples, reds, oranges, yellows, and browns, all of them as fast as the original Eastern products, and all of them made from coal tar.</p>
+<p>The dyes already mentioned were the ones which, after hundreds of years of experiment, proved to be of distinct value. Many of them were expensive in themselves and, in almost every case, the process of dyeing with them was a quite complicated one, worked out by generations of practical dyers, and passed down from father to son as a precious trade secret.</p>
+<p>Besides these there were, in almost every community, certain special formule and recipes for obtaining, by comparatively simple methods, dyes of varying degrees of value from more or less common vegetable materials. Some of these are occasionally met with to this day. Thus, in the province of Quebec, well down on the St. Lawrence, the French Canadian women still dye their homespun worsteds an orange shade of yellow, of very moderate fastness to light, by boiling them with the skins of the yellow or brown onions. And they get a pretty, but fugitive, shade of golden yellow by using the dried flowers of the goldenrod. Some recipes from the mountain districts of North Carolina, where the sheep are raised and sheared, and the wool carded, spun, dyed, and woven into homespun, are unique, and wool dyed with them shows extremely good colour. Thus, for green, we are told to “Git blackjack or black oak bark, and bile it right good, and put in a li’l piece of alum. This makes the pur’tiest green, mighty nigh, that ever was.” And for purple and black the instructions are to “git maple bark and bile it. Throw in a grain of copperas and put in your wool. Bile it just so long if you want purple, and longer if you want black. The longer you bile it the darker it gits.”</p>
+<p>Recipes like these can be picked up in country districts all over the land to this day, and where no other colouring agents can be obtained they may still be of some use. They are to be compared, however, to the somewhat similar recipes of the herb or “‘yarb” doctor, now almost extinct, who concocted various brews and teas and messes from roots and leaves, and administered them as valuable remedies.</p>
+<p>Useful these brews undoubtedly were in their day, when it was impossible to get better medicines at any price, and the available drugs, even in large cities, were few and costly and but little understood. But who of us would now prefer to treat a serious illness with herb tea when within reach of even a third-class drug store? And so to-day, when modern dyestuffs, even if not of the very best varieties, can be bought in packages at the nearest grocery or druggist, who has time to waste upon the laborious processes and messy, uncertain formule of former and unscientific ages?</p>
+<p>MINERAL DYES</p>
+<p>Tribes and nations in different parts of the world seem, at a comparatively early date, to have found out the art of colouring and staining textiles with mineral compounds. Iron springs, containing iron salts in solution, are found in many countries; and such springs are always noteworthy from the taste of the waters, and the colour of the sediments left when the water stands exposed to the air.</p>
+<p>Therefore discovery of the fact that those waters would impart a permanent and quite pleasing orange or reddish-brown colour to textiles was perfectly natural. Iron Buff (Iron Rust)</p>
+<p>Accordingly, in different parts of the world, people learned to dip cloths in these springs and then expose them to the air, thus dyeing them this iron rust colour, commonly called by dyers “iron buff.”” When iron became a common metal, it was found that any soluble salt of iron would act as a dyeing solution, just as well as a natural iron spring; and hence we find use made, in widely separated countries, of iron salts for dyeing. This iron buff is used to this day, though of course it has lost the importance it had in the past. The red sails of the fishermen in the Mediterranean show this PENEE Tb UNEP NNESE POWEE TENG. SEROIW INE</p>
+<p>IMR RSSTON cop TP RESEHE PEON ERS colour; and it is a useful and interesting dye for weavers of hand-made rugs, curtains, and the like, because of its pleasing tone and great permanence. On the other hand, it is very likely to rub; and it fills the fibre of the cloth with mineral matter, thereby making the material stiff and hard to sew or cut.</p>
+<p>Preparation Our colonial ancestors made this colour cheaply enough. They carefully saved all the scraps of iron and steel that they could find—old horseshoes, broken knife blades, etc., etc-——-and placed them in a barrel half filled with vinegar and water. Little by little the iron dissolved in the acid and, when it was strong enough, the housewife would soak her homespun cloth, or other material, in the solution, warming and stirring it, and making it absorb as much of the liquor as possible. Then she would take it out, wring it thoroughly, rinse it slightly, and dip it for a minute or two in another barrel half filled with a water extract of wood ashes.</p>
+<p>After removing from the solution and wringing again, the goods were shaken out and exposed to the air for some minutes, during which time the colour would develop—in other words, would make its final change to yellow or orange, or even to brownish-red, according to the amount of iron absorbed by the fibre.</p>
+<p>The process, nowadays, is much the same, excepting that, for the first or iron bath, it is cheaper and easier to use a solution of the green crystalline iron salt, known as copperas, or as ferrous (iron) sulphate. This can be obtained at, or through, any drug store at a very low price, as it is not necessary to buy a chemically pure product. The ordinary commercial salt is as pure as the work requires; this dissolves quite readily in warm water.</p>
+<p>The amount of copperas to be used, to dye a particular lot of material a particular shade, can only be determined by experience and experiment. It is always easy to build up a colour, i.e., to deepen its shade if it is too light, by dipping the fabric over again in the same dye-bath. Indeed there is a general rule to be observed in dyeing all colours like this iron buff or the manganese brown—as well as the sulphur and indigo colours, which will be described later—that are developed, or fixed, by exposure to the air. Whenever dark shades of these colours are desired, they should be produced by successive dippings in weak baths, rather than by one or two dippings in strong baths. This avoids rubbing, as far as possible, and lessens the injury to the cloth fibre. In general, it is best to start with a dye-bath containing some three or four tablespoonfuls of copperas to one gallon of hot water.</p>
+<p>For the second, or fixing, bath—that is, the alkali bath—it is now customary to use a solution of soda instead of the extract made from wood ashes. Either cooking soda (bicarbonate of soda) or the stronger washing soda or soda crystals, known to the chemist as carbonate of soda, will be satisfactory, and instead of soda the corresponding potash salts may be used, though these are usually more expensive. It is possible, too, to use a bath of the so-called caustic soda, or caustic potash, known to the chemist as hydroxide of soda and hydroxide of potash. But these, as the name implies, must be handled with care because, when strong, they are likely to burn the hands and clothes. Careful analyses of dyed mummy cloths show that the ancient Egyptians were accustomed to use for their second or fixing bath, a solution of slaked lime, or lime water.</p>
+<p>Khaki</p>
+<p>By mixing in the first bath of copperas or other iron salt an equal quantity of chrome alum, and then fixing and developing as above, a certain amount of greenish chromium oxide is deposited in the fibre along with the oxide of iron. This gives rise to the shade known as “khaki.” Sometimes shaded a little with manganese brown, this was the regular dye for the army uniforms, until the recent introduction of the extremely fast and very satisfactory vat dyes. Uses Iron buff is chiefly used for cotton, linen, and other vegetable fabrics; on them it gives pleasant, warm shades of orange and reddish-brown. But on wool, and especially on silk, it is not so satisfactory, owing to its tendency to roughen and injure the fibre. Indeed, in the case of silk, it is likely to greatly diminish, or even to destroy, the lustre. On cotton and linen it is valued for its great fastness to light and to washing. Indeed, every one who has tried to get rust stains out of a garment or a piece of table linen knows how hard a matter it is to get rid of the colour.</p>
+<p>Another important reason for using this dye is that the colouring agents are very cheap, and are easily obtained in any quantities. It has, however, some serious disadvantages, one of which is that the colour, especially in dark shades, is very liable to rub. This can best be obviated by building up the shades with successive dippings; and by thoroughly washing the finished goods in a hot soap bath. The dyed goods are pretty certain to be a little stiff, and therefore hard to sew or cut, owing to the fact that the final colour is composed of iron rust. When vegetable fibres are filled with a hard mineral matter they are naturally not so soft as they were originally.</p>
+<p>Then there is the final objection on the part of unpractised dyers to this colour, as well as to all the other developed colours, i.e., those colours fixed by exposure to the air. It is not easy to get a smooth, even colour with them, and it is very difficult to dye to shade. For handicraft work, where these two points are of minor importance as compared with the beauty of the colour, this objection is not so serious, but where it is necessary to dye large amounts of yarn or cloth to a definite shade with this, or similar, dyes, it is, as a rule, far easier to use a dyestuff which does not materially change its shade after the goods leave the dye-bath. Iron Grey Soon after the discovery, in different localities, of the iron buff colour, it was discovered that by the action of various vegetable extracts upon the iron salts, dark grey stains could be produced which, under certain conditions, would be fairly fast to light and washing.</p>
+<p>This colour was, later, found to be due to the combination with iron of the peculiar vegetable acid called tannic acid or tannin. This is found in small quantities in the juices of twigs and leaves of many varieties of plants, and, until the introduction of the modern dyestuffs, this process offered the chief method of obtaining grey or black shades upon cotton. At present it is rarely, if ever, used for that purpose, but the compound is still the basis of most of the writing inks on the market.</p>
+<p>To make this colour, the cloth is soaked for some time in a solution of an iron salt—nitrate of iron, formed by boiling a solution of copperas for a minute or two with a few drops of nitric acid, is preferable to the untreated copperas—and then, after being wrung and slightly rinsed, it is plunged into a bath containing tannic acid. This can be made by dissolving a few tablespoonfuls of the dry tannic acid in some water, or by making a hot infusion of the leaves, twigs, or bark of any plant or tree containing it. Tea leaves contain much tannin, and so do unripe English walnuts and butternuts. Acorns, oak leaves with nut galls on them, the green twigs of alders, and hazelnut bushes, have all been used to form this colour. The grey colour quickly develops and, after rinsing, the material can be dried and pressed, or dipped again to obtain a deeper shade, first into the iron and then into the tannin bath. The colour is a pleasant, soft shade of grey or, if dyed deeply, of grey-black. It is not fast to washing, and is apt to turn rust-coloured, especially if boiled with laundry soap or alkalies.</p>
+<p>Some interesting examples of the dyeing of cotton cloth with iron buff and iron grey are shown in Plate I. They came from the mineral springs at Arima, near Kobe in Japan, where the waters are so saturated with iron salts, that comparatively short immersion, and exposure to air, will bring out a deep orange shade. The Japanese, not content with dyeing their goods plain colours, have for many generations utilised these springs in the production of figures and designs on the cloth. Plate V is an example of stencil work, where the white patterns are made by covering parts of the cloth with a “resist paste” which protects whatever it is in contact with from the action of the colouring agent. Plate II shows a piece of soft calico on which impressions of leaves have been made by placing fresh juicy leaves between two pieces of cloth, and beating them with wooden mallets. Plate III shows the same piece of cloth as in Plate II, after immersion in the iron spring, and exposure to air. The tannin from the leaf juice converts some of the iron oxide into iron grey: while the white figures are made by tying the cloth with string or tape (Tied and Dyed work) before dyeing it. So far as we can tell, these two were the only mineral colours known to the ancients. Several other mineral colours, however, were in common use by the cotton dyers in the days preceding the introduction of modern dyestuffs, but it is hardly worth while to dwell here on many of them. Yellow and orange shades were obtained by impregnating cloth with lead salts, and then developing with a bath of chromate or bichromate of potash, with more or less caustic alkali added for the darker shades.</p>
+<p>Prussian blue, too, was used as a substitute for the more valuable indigo. This can be easily produced on textiles previously dyed with iron buff, by dipping or wetting them with a warm solution of yellow prussiate of potash containing a little acetic acid. The colours are soft and beautiful, ranging from olivegreen to deep blue. They are fast to light, but will turn rusty on washing with alkalies. Deep shades rub badly. They give delightful effects in tied work and batik, on cotton goods, but it is hard to match shades, which depend upon the depth of the iron buff, the Strength of the acid in the bath, and other factors. Manganese Brown (Manganese Bronze, Bistre)</p>
+<p>This, too, is a mineral colour, long given up by professionals, but occasionally of value to craftsmen. It is used to be dyed just like iron buff, but with manganese chloride in the place of copperas, and with caustic soda or potash, instead of one of the milder alkalies, A much better way is to use the well-known chemical, permanganate of potush, to be obtained from any pharmacist (the commercial quality is quite good enough). The purple-black crystals dissolve but slowly, and may cause trouble if left undissolved, in the dye-bath. So they should be well stirred with hot water in a saucepan and, after settling, the clear liquor poured into the dye-pot, this being repeated till it has a strength of two or three tablespoonfuls to the gallon. It should then be cooled till it is lukewarm.</p>
+<p>When any light-coloured organic material, cloth, fingers, bone, wood, etc., is well soaked in this liquid and then taken out, drained or wrung out, and opened up so as to be exposed to the air, in a few minutes the purple-red colour will change to some soft shade of brown, ranging from light tan to full seal brown, according to the strength of the dye-bath or, better, to the number of successive dippings. This change, however, takes place at the expense of the material that is being coloured; and, if the solution is strong, or the shades deep, the textile is apt to be tendered, and even ruined and destroyed.</p>
+<p>To avoid this danger a second, or developing, bath should be made, by dissolving a few spoonfuls of molasses, treacle or syrup (Karo or Corn-syrup is excellent for this purpose) to each gallon of hot water. If the cloth, directly after wringing out the excess of permanganate, is opened up, and plunged into this second bath, the brown colour will be at once developed at the expense, not of the cloth, but of the syrup. This process was worked out, by the author, for dyeing several dozen white stockings, ranging from heavy cotton to the lightest silk, for an out-of-doors pageant. The resulting tan colours gave capital flesh tints; and, by using plenty of syrup and water, and working rapidly in the permanganate, not a single stocking was injured.</p>
+<p>This colour, like the other mineral colours, is rarely used on silk or wool, because it affects both the “feel” and the lustre of the material. As a stain for the skin it has served as a disguise, and, on at least one occasion, it has been successfully used, on a large scale, on animals.</p>
+<p>During the Boer War it became necessary for England to throw as many as possible of her mounted troops into the field. Amongst others the famous old fighting regiment, the Scots Greys, were ordered to the front with all possible speed. There is a tradition, dating back over two hundred years, that the horses of this regiment must all be either white or grey in colour. Some heaven-sent genius at the Horse Guards —the English War Department—hinted quite forcibly to the authorities that to send out a cavalry regiment on white horses to face the Boer sharpshooters, was rather a dangerous experiment. The authorities, therefore, consulted a well-known dyeing chemist. He advised them to send down, on the troopship, some kegs of permanganate; and to instruct the officers and men to sponge each horse with a weak solution of the salt, every day at “Stables.” This was done, and, in consequence, long before reaching Cape Town, the skin and hair of every horse was thoroughly coloured a soft, quiet shade of brown. The colour produced by permanganate varies, according to the strength of the solution, or rather with the number of dips in comparatively weak solutions, from a light brownish tan to a full, rich, soft, seal brown. Pleasant shades, too, can be obtained by dyeing first with the iron-rust dye and then covering with the permanganate. The colour is discharged, not only from textiles but from the hands, by dipping in a solution of sodium hydrosulphite (commonly used in dyeing indigo) and then washing.</p>
+<p>PRACTICAL DYEING</p>
+<p>Before proceeding to the practical dyeing instruction it is well to say a few words about the equipment needed for the work.</p>
+<p>Fortunately no elaborate or expensive outfit is necessary, even for the beginner. And after one has had a little experience, it is astonishing what an amount of interesting, and even important work can be turned out with a few of the very simplest utensils. The essentials may be set down as follows:</p>
+<p>Dye-pots.</p>
+<p>Heating devices.</p>
+<p>Stirring rods, or dye-sticks.</p>
+<p>Wringers.</p>
+<p>Drying arrangements. Dye-pots For this purpose, common agateware vessels are best and most convenient. There should be varying sizes to accommodate different amounts of material to be dyed. The so-called “miner’s cups,” which are agateware cups holding a pint or more, are large enough for practical work, when single skeins are being dyed. For large pieces use the wash boilers which vary in capacity from one to five gallons. It is always best, especially for amateurs, to dye in one batch enough material to complete the work on hand, whether rug, portiére, or piece of tapestry. This avoids the necessity of exactly matching the shade afterward.</p>
+<p>For three and a half to four pounds of cotton rags, such as are used in making rag carpets, three and one-half gallon pots are about the right size. This amount of material will be about enough for the filling for one rug about 6 x 4 feet, woven on a hand loom.</p>
+<p>Heating Devices</p>
+<p>Work may be done over any flat-topped stove that burns wood or coal; gas is, of course, an advantage and so is an oil stove, as with these the heat may be regulated very exactly and much time saved. For regular work, a stove with space for four or five pots is the most convenient type to use.</p>
+<p>There should always be one large pot set aside for heating water, another for boiling out the raw goods, and still a third for boiling out and brightening the finished materials with soap, when very fast colours are used on cotton or linen; and each of these pots should be reserved for its special purpose and not used for dyeing. This will avoid the danger of staining the goods. The top of a kitchen range will do for heating, but whenever possible, it is best to have a separate stove, so placed that the top of it will not be more than about twenty-four inches from the ground or floor. This enables the operator to look down into the dye-pot and so avoid strain, and the consequent excessive fatigue while stirring the goods.</p>
+<p>Stirring Rods</p>
+<p>While the material is being dyed, it should be kept in constant motion. When working with small amounts of material, or with goods such as straw, raffia, muslin, or silk in skeins, which are delicate and easily spoiled, it is far more satisfactory in every way to use heavy glass rods for stirring.</p>
+<p>These can be easily and cheaply obtained from the “ten-cent stores,” under the name of “glass towel racks.” They are about fifteen inches long, well rounded at the ends, and, if carefully handled and washed at once after they are used, they are always clean and smooth. They are, however, liable to break when used to lift, or even to freely work, wet goods weighing more than two or three pounds at a time. For heavy work like this wooden dye-sticks are needed. They are best made by cutting one-inch dowel-sticks, to be bought at a carpenter’s, into two-foot lengths, and carefully rounding the ends with a sharp knife. For careful work it is well to keep at least three sets, one for each primary colour, and to take much pains to scrub them well, each time they are used, or they may make stains on lightly shaded goods. They are bound, after steady use, to become rough and soft, and rotten, but they can be easily replaced at trifling expense.</p>
+<p>Good rubber gloves are extremely useful while dyeing, to protect the hands not only from being stained and discoloured by the dyes, but also from the action of the chemicals—especially while dyeing with indigo and other dyes wherein the caustic alkalies are employed.</p>
+<p>After some experience in the use of dye-sticks, however, it will be found comparatively easy to handle the materials, in and out of the dye-baths, with the sticks, without at any time taking hold of them with the hand. Nothing demonstrates more clearly the skill of the dyer than the ability to carry, immerse in the dye-bath, stir, take out, wring, and rinse the materials without getting stains on either clothes or fingers. On the other hand, the amount of slopping that can be accomplished by a careless, but enthusiastic, amateur must be lived with to be thoroughly appreciated. Wringers</p>
+<p>Both before and after dyeing it is very important to have at hand a good clothes wringer, preferably with metal frame. In fact, for very careful work there should be two wringers; one to wring out the raw materials after boiling them in soap and water, or, if clean, in plain water, to insure that they are thoroughly and evenly wet; and the other to wring out the excess of dye-liquor from the goods before rinsing, or, as in some cases, before hanging up to oxidise. The rubber rolls of these wringers should be kept clean by scouring with soap and sapolio immediately after finishing the day’s work, and by carefully rinsing free from dye-liquor directly after using.</p>
+<p>It is always well to keep on hand near the wringer a supply of clean blotting paper, or cheap filter paper, or even soft, dry cheesecloth or muslin. For by wrapping the materials that have just been dyed, in any of these, and then running them backwards and forwards through the wringer, it is possible to dry them with a minimum of time and exposure. This is particularly important in the case of natural and artificial silks, either in skeins or scarfs, of ostrich feathers, and of other light and fragile materials.</p>
+<p>Drying Arrangements</p>
+<p>Sufficient room should be provided for hanging up the cloth to dry. &lt;n ordinary clothes-line, conveniently fastened, is the best means of support. For special purposes, where the material handled is very delicate or where the work is done in a classroom, a simple clothes-horse made of thick glass tubing, one inch or so in diameter and supported on a wooden frame, will occupy the least possible space and give the best support. Chapter II</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="794">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0033.jpg" alt="Page 33 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="794">
+<figcaption><strong>Scan page 33.</strong> Page 33 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="522" height="795">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="794">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="794">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0055.jpg" alt="Page 55 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="794">
+<figcaption><strong>Scan page 55.</strong> Page 55 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 26–65 of the <a href="https://www.indianculture.gov.in/rare-books/title=Dyes_and_Dyeing/nid=2556169">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. CHAPTER I">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

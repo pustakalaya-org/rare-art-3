@@ -1,0 +1,877 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-ic-2556116-text/designing.html">
+<link rel="prev" href="beating-up-of-the-weft.html">
+<link rel="next" href="double-cloth.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. DESIGNING - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-designing" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. DESIGNING
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Practical Treatise on Weaving and Designing of Textile Fabrics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving-and-designing.html" class="md-nav__link">
+<span class="md-ellipsis">
+WEAVING AND DESIGNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving-and-designing-of-textile-fabrics.html" class="md-nav__link">
+<span class="md-ellipsis">
+WEAVING AND DESIGNING OF TEXTILE FABRICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weaving.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WEAVING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beating-up-of-the-weft.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BEATING UP OF THE WEFT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. DESIGNING
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="designing.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. DESIGNING
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-designing" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 DESIGNING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="double-cloth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DOUBLE CLOTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jacquard-figures.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. JACQUARD FIGURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pile-or-plush.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PILE OR PLUSH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-arrangement-of-patterns.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GENERAL ARRANGEMENT OF PATTERNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slaying-or-setting-fabrics.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SLAYING OR SETTING FABRICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculations-of-materials-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CALCULATIONS OF MATERIALS, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="colour.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. COLOUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summary-and-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SUMMARY AND CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-designing" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 DESIGNING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-designing">Chapter 3: DESIGNING<a class="headerlink" href="#chapter-3-designing" title="Permanent link">&para;</a></h1>
+<h2 id="31-designing">3.1 DESIGNING<a class="headerlink" href="#31-designing" title="Permanent link">&para;</a></h2>
+<p>fabrics, consists of the arrangement and combination of threads so as to form a pattern on the fabric, whether this fabric be of a plain texture, and the pattern produced by combination of colours, or otherwise. It is not in the mere mechanical act of placing these threads together, but in the arrangement of them so as to produce patterns, whether it be by forming figures with the threads themselves, or in making patterns with threads of various colours, that the skill of the artisan is called forth, and the necessity for technical training made apparent. Any one may be taught to perform the mechanical operation of weaving in a short time, but it is only by careful training and constant attention that the art of weaving ‘can be thoroughly acquired. The arrangement of patterns for weaving is generally performed by one man for a large manufactory, and is dignified by the title of designing, whether or not the class of goods manufactured require any of the skill of the designer, or whether there is anything in the nature of the pattern which can give it any claim to the dignity of a design.</p>
+<p>Designing is a part of ‘manufacturing which seems to be generally misunderstood. Given some knowledge of the principles of art and the theory of colour, the one thing necessary to study is the principle of the construction of cloth.</p>
+<p>The principle of the construction of cloth may be based upon three distinct classes, viz., plain cloth, figuring, and gauze or cross weaving. (In these three classes lace and knitted cloths are not included). In taking these three principles as the foundation of all weaving, I am quite aware that I am departing from what has been laid down by previous writers, but I will endeavour to justify this departure. Murphy, in his treatise on the “Art of Weaving,” lays down six principles, viz., “plain textures, ‘twilling, double cloth, spotting, flushing, and crossed warps or gauze.” A recent American writer lays down only four. principles, viz., ‘plain cloth, twilling, spotting, and plain figured double cloth.” It will be noticed that this writer ignores entirely the gauze, which is certainly an important branch of textile manufacture, and the construction of gauze cloth is founded on a principle quite separate and distinct from all others.</p>
+<p>One of the difficulties of the student in the art of weaving has been the want of classification and</p>
+<p>Fig. 39. arrangement of the principles of construction of cloth, and a consequent want of knowledge and system in the combinations to produce the different patterns and effects desired. The student of music had his notes reduced to a system; the art student had his leading forms and his system of colour,—in these three a -similar system is involved; the musician has: his,primary and secondary notes; the artist his primary forms with combined secondaries, and his primary and secondary colours, out of which all others are manufactured. In like manner the weaver may have his primary cloths, out of which he may form secondaries, and from them a multiplicity of combinations and effects,</p>
+<p>Having laid down the three principles, plain, figured, and gauze, I will endeavour by going through them seriatim to show that they underlie and are the foundation. of every description of cloth.</p>
+<p>Plain cloth is formed by the warp and weft threads crossing each other at right angles, and passing under and over each other alternately, thus presenting on the surface something like the appearance shown at Fig. 39, and if taken in section it presents the appearance shown at Fig 40. This is undoubtedly the very first principle in the</p>
+<p>Fig. 40. construction of cloth, and was probably practised by the ancients for ages before any attempt was made at ornamentation by forming patterns with the threads. Although this is the plainest and simplest make of cloth, it does not necessarily follow that the cloth must be absolutely plain if made on this principle, but it may be infinitely varied by combinations of colours and materials, and some of the most beautiful effects produced in the simplest manner. Plain cloth is for the strength and quantity of material that may be put in it the firmest and strongest of all makes.</p>
+<p>Figured cloth covers a very wide range, although the principle is quite as simple in itself as plain. Fig. 41 is</p>
+<p>Hig. 43. a very simple form of figured cloth. If a section be taken at the first pick of the pattern, which is represented by the first horizontal line, numbered 1, it will present the appearance shown at Fig. 42. If a section be taken at the second pick, shown by number 2, it will present the same appearance, but the weft not passing uhder the same end as the previous pick, and so on throughout the pattern. It will thus be observed that the pattern is formed by warp and weft threads each passing over and under such a number of threads at a time as is necessary to form the pattern. The number of threads over or under which the warp and weft pass need not be of a limited or a regular character, it may be one or any number. Although this is undoubtedly a figure, it is commonly known as a twill pattern, which is nothing more or less than a figure of a regular description.</p>
+<p>It now devolves upon me to prove that every make of cloth which is not a plain cloth, which of course</p>
+<p>SOoUUessUlUee</p>
+<p>Fig. 43. admits of no variation in its construction, or a gauze cloth, which is constructed upon a totally different principle, must be either a figured cloth or a combination of two or more of the three principles. This I will endeavour to do in as clear a manner as possible.</p>
+<p>In Fig. 42 it has been shown that the figure or pattern is formed by the warp and weft threads passing over and under one or more threads at a time, consequently in every pattern where this occurs the samé principle is involved. We will take the case of a regular twill, as is shown at Fig. 43. On examination it will be found that the warp and weft threads each pass alternately over and under three threads; but by the afrangement of the pattern they do not pass over and under the same three threads every time, but move one thread to the right at every pick, thus forming a regular and continuous twill, but this twill is nothing more or less than a regular and continuous figure. We will take the case of another twill, Fig. 44. This twill is also regular</p>
+<p>Osgcoo a ice and continuous, but on examination it will be found that alongside the twill there are four ends that are working plain, that is, the warp and weft threads pass under and over each other alternately ; consequently this twill is a combination of the figure and plain principle. Another illustration, Fig. 45, will demonstrate this even more fully. In this pattern will be found the continuous twill, a decided figure running alongside it, two ends plain running up the twill and three ends plain running alongside the figure, yet only two distinct principles are found to be contained in it, And no matter how extensive or how elaborate a twill—or, as large patterns of this description are called, diagonals or diagonal twills—may be, only the two principles of plain cloth and figuring are involved, the name of twill or diagonal only signifying that the pattern runs in a regular and particular direction.</p>
+<p>Spotting is of two kinds ; either the spot is formed by raising the warp or weft, which forms the ground of the cloth, or both, or the’ spot is formed by a separate. colour of warp or weft, or both, which is thfown in for this</p>
+<p>Oo ee_eeele</p>
+<p>OQ cae aaeeleled a OsO008U)</p>
+<p>If se0080s</p>
+<p>OOU8088! tt fm ee</p>
+<p>ODM! jain</p>
+<p>808!</p>
+<p>[fim aie tal JL)</p>
+<p>OSSELEEOLCEOR coo</p>
+<p>Pt fat te af O80</p>
+<p>Fig. 45. purpose ; but whichever of the two methods is employed the spot must be formed upon the. principle shown at Fig. 45, and the ground may be either plain or figured as the case may be, but as in the case of Fig. 45 only the two principles are involved. This will be fully demonstrated in another chapter.</p>
+<p>Double cloth may be divided into three kinds. First, double-faced cloth, both faces being formed by warp, all the weft being thrown in the centre between them. In this case the two faces may be of different colours by having the warps different. Fig. 46 shows a section of this kind of cloth, the small dots representing one colour -of warp, the large dots another colour, and the waved line the weft—which may be of an indifferent colour-— passing between them. It may appear from the section that the weft would appear on both sides of the cloth, and so it would if the cloth were of a thin and meagre description, but if the warp threads are very fine and close</p>
+<p>Fig. 46. together, the weft may be entirely hid, because it only passes to the surface of the cloth over one thread, and the threads on each side would close over and cover it. «second, double-faced cloths, both faces being formed by the weft, the warp being in the centre. A section of this is shown at Fig. 47. In this case as in the previous one</p>
+<p>Fig. 47. the two faces may be of different colours by using two kinds of weft as indicated in the figure, one for the top side of the cloth and the other for the under side, the warp being of an indifferent colour, the cloth being constructed on the same principle as the previous one, only the weft taking the place of the warp on the surface, and the warp passing to the middle. Third the two cloths may be separate and apart from each other. A_ section is shown at Fig. 48 of a double plain cloth. In this it will be</p>
+<p>Fig. 48. observed that the two cloths are quite apart from each other, and the question will naturally occur to the student that if a double cloth be made in this manner the two: “cloths will separate, but to obviate this a very simple precaution is taken. In the process of weaving a thread of one cloth is taken into the other at regular intervals, to bind them together, care being taken to do it in such a manner that it shall not be visible or cause any unsightliness on the face of the cloth. With this I shall have to deal more fully in a future chapter.,</p>
+<p>Upon this principle of making double cloths there is unlimited scope for making patterns. The two cloths being apart from each other, may be totally different in colour and pattern, or patterns may be formed by having the cloths of different colours, and bringing one cloth through the other so as to form a figure on the face of it.</p>
+<p>- In the case of double cloths no new principle is involved; it is again a figured effect, a plain cloth, or a combination of the two. In the case of the double warp face the effect is produced by the two warps working on the figuring principle, more or less according to the pattern. In the case of the double weft face the effect is produced by the two wefts working on the figuring principle, and in the case of the two separate cloths it is two plain cloths, or two figured cloths, produced by keeping each separate weft to its own warp, no matter whether the two cloths remain separate, or whether one cloth is made to form a figure on the other.</p>
+<p>Pile or plush weaving is of two kinds, loop pile and cut pile. The way in which this is produced is by having in addition to the usual warp and weft threads, a third thread which is introduced as warp, and woven into the ground, and formed into loops on the surface of the cloth, by being woven over wires of a length equal to the breadth of the cloth. In the case of a loop pile the wires are simply drawn out, but in the case of a cut pile the wires are cut out by passing a sharp knife along a groove in their upper surface, or by having a sharp knife affixed to the end of the wire, which cuts its way as the wires are drawn out. Fig. 49 shows a section of the wire used for making the loop; the groove on</p>
+<p>Fig. 49. Fig. 50. ' the upper surface guides the knife, which is fixed in what is known as a trevet, and drawn sharply along it to cut the. pile.;</p>
+<p>Fig. 50 is a section showing the structure of a plain or what is known as Utrecht velvet, one portion of it being left _uncut for the purpose of showing the loop.</p>
+<p>Another method of making a cut pile is by making it with the weft. In this method the ground of the cloth is woven plain or twilled and the weft which is to form the plush is allowed to pass over the face of the cloth a sufficient distance to form the length of plush required. A sharp knife is then taken, having, in front of and fixed on it by means of a groove, a guide; the size of the guide being regulated by the length of the plush. The point of the guide is inserted under the loose weft on the surface of the cloth, and pressed forward, and as it slopes up it raises the weft up to the edge of the knife, which severs it. Fig. 51</p>
+<p>AER AER ACTON</p>
+<p>Fy. 51. shows the section of this kind of plush before and after being cut, though the length of pile is much less than usual, and Fig. 52 shows the cutting knife, a being the guide.</p>
+<p>Fig. 52.</p>
+<p>If the reader has followed carefully the foregoing he will have observed that the ground cloth is perfectly plain in both the warp pile and the weft pile cloth, and that the pile or plush is worked on the figuring” principle. And to whatever extent it may be carried, whether the plush be bound down by a single end, or, as often happens the plush is woven into the ground cloth for a considerable distance, sometimes for the purpose of producing patterns and sometimes for the purpose of more securely binding the plush into the cloth, yet the same principle remains viz., a combination of plain and figure.”</p>
+<p>Numberless combinations of these two fundamental principles may be effected, but I have selected the principal and most characteristic ones for the: purpose of illustrating</p>
+<p>Pig. 53. the theory I have laid down. It now remains for me to show the nature of the third of these fundamental principles, and the combinations that may be effected with one or both of the other two.</p>
+<p>The essential feature of gauze-weaving is, that the warp ends and the weft do not necessarily cross each other at right angles, but in plain gauze, for instance, between every pick of weft the warp threads are made to cross each other, or, as it were, to twist half round each other, so that the weft threads are held separate, as shown at Fig. 53 and the section Fig. 54, and a light transparent texture</p>
+<p>Fig. 54. is. produced. In fancy gauzes the threads are crossed so as to make a pattern, The means of producing this effect will be fully described in a future chapter, the object at present being to show the nature of the fabric and the principle of construction. By combining this kind of weaving with one or both of those previously described some beautiful effects are produced. These combinations may be in such an immense variety of forms that. it would be. impossible to go through them in detail within the limits of this work, indeed much of it must be left to the taste and ingenuity of the designer. I shall content myself by giving in the chapter devoted to the practical _ consideration of this branch of the subject the details of a few leading effects which form the basis of gauze cloths.</p>
+<p>COMBINATIONS AND ARRANGEMENT OF DESIGNS.</p>
+<p>Having in the last chapter indicated the principle upon which cloths are constructed, we will now proceed to deal with the practical part of the question, and examine in detail the various combinations spoken of and the simplest and easiest methods of arriving at them, and by going carefully step by step through the various stages endeavour to place the subject before the reader in such a manner as to make it perfectly intelligible.</p>
+<p>In designing for textile fabrics,.as in designing for anything else, the first thing requisite is some system of arranging upon paper the pattern which is intended to be woven upon the fabric. This is done by having paper ruled in small squares as shown at Figs. 43 to 45. The first thing which it is necessary to impress upon the student with reference to this paper is, that the spaces between the lines are intended to represent the warp and weft, and not the lines themselves, the vertical spaces representing the warp and the horizontal spaces the weft, the pattern being arranged by filling up the desired spaces,</p>
+<p>In the texture of plain cloth, as shown in the previous chapter, the threads cross each other, over and under,</p>
+<p>Osos0sos sooner Pe Fig. 55: alternately. This is shown upon the design paper at Fig, 53. the squares which are filled in black showing the weft thread passing over, and in the squares left open passing under the warp thread. That -baing the case, every alternate thread of warp or weft works exactly alike, that is, passes under and over the same threads, consequently two ends and two picks represent the whole pattern as in Fig. 56. It would seem at first sight that plain cloth cannot be ornamented except by an arrangement of coloured threads. Strictly speaking this is so, but plain working may be made the basis of a system of figuring exceedingly simple in itself, but very effective in certain classes of goods. If we take the example shown at Fig. 57 we have a plain cloth, but so arranged that two warp</p>
+<p>Fig. 56. Fig. 57. Fig. 58. threads work together as one throughout the piece, which will give the piece a corded appearance, the cords running lengthwise with the piece. These cords will be made more distinct as the weft is made to preponderate in the number of threads per inch over the warp. Again, in Fig. 58 we have a similar arrangement, but in this case the warp threads work separately as a plain cloth and the weft goes in two picks as one; this would produce a cord running across the piece; or in the direction of the weft. In like manner, in Figs. 59 and 60 we have a warp and a weft cord formed by</p>
+<p>Fig. 60. three warp or three weft threads working together. Again, we may have cords of varying sizes, large and small as shown in Fig. 61, where the cords consist of one and three ends respectively; or we may combine the two cords and produce a decided figure as shown in</p>
+<p>Fig. 61. Figs. 62 and 63. In combining two workings of this kind some care and skill is requisite in joining them so as to prevent an imperfection at the junction, and it will be well to call attention to it now, so that the same principle may be observed in future combinations. If we turn, for example, to Fig. 62, it will be seen that at the junction of the two cords the weft or warp passes under or over three threads. In some goods this might produce a little unsightliness, trivial as it may appear, but it can easily be obviated by so arranging’the pattern that the first and last end or pick of each pattern becomes as much a portion of the pattern to which it is joined as of the pattern to which it actually belongs. This may be illustrated by Fig. 64, which is the same arrangement on a larger scale, and in which the ends and. picks which form. the junction of the pattern—the eighth and ninth, for instance—each form part of both patterns. In this manner, and with the exercise of care and ingenuity, a great diversity of patterns may be produced upon the basis of plain cloth.</p>
+<p>Next to plain cloth in its simplicity and extent of application comes twilling, which may be considered the first step in figuring. In twilling two objects are aimed at, viz., to give strength and weight to the cloth, and to ornament the surface in a pleasing manner. It must not be understood by giving strength to the cloth, that, with a given number of threads of given strength per inch twilling would produce a cloth as strong as a plain cloth, because from the very nature of a plain cloth, the threads crossing each other alternately, nothing could possibly be stronger; but by twilling a greater number of threads per inch, both in the warp and weft, can be put in than can possibly be put in plain cloth, the character of the working allowing the threads to lie closer together, and consequently produce a stouter fabric.</p>
+<p>The number of twills which may be woven is very extensive, but they may be conveniently divided into three kinds, and treated under the following heads: regular twills, broken or satin twills, and fancy twills. The’ first to claim our attention, as being the first removed eee</p>
+<p>1281383</p>
+<p>Fig. 65, from plain -cloth are the regular twills, In this kind of twill the smiall stripes formed by the intervals at which the warp and weft threads cross each other run obliquely across , ‘the cloth which is produced by the warp threads being raised in consecutive order, commencing ‘at one side and following the direction the twill is intended to take. We will commence with the first variation or change from plain cloth, viz., the three end twill shown on Fig. 65, in which every third end is raised or depressed in succession, the weft passing over or under the other two. This is done by having three healds, the warp being drawn through them, and the healds raised to allow the weft to pass through in regular succession from front to back. A simple method employed for indicating the draught or order in which the ends are drawn through the healds, is shown at Fig. 66, the horizontal lines representing the healds and the numbers the warp threads; the position of the numbers on the horizontal fines showing the healds through which the thread is drawn; or vertical lines may be substituted.</p>
+<p>3 6 eee ae fo</p>
+<p>Fig: 67. for the figures, and will be found to work even better in practice than the use of numbers. The four-end twill, Fig. 67, is similar to the three-end twill; in this case the weft passing over or under three threads and interwoven at the fourth, For this four healds are required, the warp threads being drawn through, and the healds raised in</p>
+<p>Eperecee Sea</p>
+<p>Fig. 68. regular succession as before. Twills of five, six, or any number of ends may be worked in a similar manner, the number of threads in the twill being drawn on a corresponding number of healds, and raised in consecutive order, as. shown, Figs. 68 and 69.</p>
+<p>It is not necessary that regular twills should be confined to one thread rising or sinking at once, but any number into which the pattern may be divided may be raised or depressed together. Take the case of a cashmere twill, Fig. 70. In this there are four ends, the weft passing over and under two. The draught of this is the same as Fig. 67, but instead of one heald being raised at a time</p>
+<p>Fad aia</p>
+<p>Fig. +70. two are raised, each heald remaining up for two picks, but so arranged in their order of succession that one is depressed and another raised to take its place at every pick. Fig. 71 is a five-end twill with the weft ere over two warp</p>
+<p>. Fig. 72. threads and under three, the order of working being precisely the same as in Fig. 70. Fig. 72 is another of the ¢ame description, the weft passing over three and under three warp threads, and so on ad infinitum.</p>
+<p>Before proceeding further with twills, it will be advisable to examine the reason why a twill should be made to run in a particular direction. In nearly all twills one great object aimed at is clearness or closeness of the twill, so that the cloth may look as fine and compact in its structure as’ possible. To attain this result the direction of the twill must be determined by the twist of the weft and warp, and should run in a direction contrary to both, and to do that the warp and weft should be contrary to each other in twist before being put together. This may be illustrated by Figs. 73 and 74. In Fig. 73 the warp and weft are placed at right angles to each other as they</p>
+<p>ANAAANARAAANRARRRAS 6) ANDY . AAS</p>
+<p>AMARA</p>
+<p>AUAAAAAAAAAAAAARY © ON SAAN</p>
+<p>CLLLLLLLLLLLLLLLLLLLL Ls</p>
+<p>Fig. 74.</p>
+<p>Fig. 73.- would be in the cloth, and it will be obse®ved that in this position the twist of both runs in @he same direction, but in Fig. 74, where they are laid parallel, the twists run in opposite directions ; then the twill, which is represented by the dark line in Fig. 73, runs in a direction contrary to both. The result of this arrangement is that each thread of warp or weft in forming the twill becomes partly embedded over or under its immediate neighbour, and so produces a closeness and fineness which could not be obtained by any other means. If a twill cloth be examined it will be found that on one side, which corresponds with this arrangement, the appearance is all that could be desired, but. on the other side of the cloth, where the reverse is the case, every thread stands out separate and distinct, and gives the cloth a very unpleasant appearance.</p>
+<p>- In some cases where the warp or the weft predominates very largely, it may not be of much importance what is the twist of the other, because being so much hid it could not have a very material effect on the appearance, but except in such cases this rule should be very carefully observed,. number of threads in the twill being drawn on a corresponding number of healds, and raised in consecutive order, as shown, Figs. 68 and 69.</p>
+<p>It is not necessary that regular twills should be confined to one thread rising or sinking at once, but any number into which the pattern may be divided may be raised or depressed together. Take the case ‘of a cashmere twill, Fig. 7o. In this there are four ends, the weft passing over and under two. The draught of this is the same as Fig. 67, but instead of one heald being raised at a time ig. 170. two are raised, each heald remaining up for two picks, but so arranged in their order of succession that one is depressed and another raised to take its place at every pick. Fig. 71 is a five-end twill with the weft passing over two warp</p>
+<p>BSS aa</p>
+<p>Fig. 71. Fig. 72. threads and under three, the order of working being precisely the same as in Fig. 70. Fig. 72 is another of the same description, the weft passing over three and under three warp threads, and so on ad infinitum., - Before proceeding further with twills, it will be advisable to examine the reason why a twill should be made to run in a particular direction. In nearly all twills one great object aimed at is ‘clearness or closeness of the twill, so that the cloth may look as fine and compact in its structure as:possible. To attain this result the direction of the twill must be determined by the twist of the weft and warp, and should run in a direction contrary to both, and to do that the warp and weft should be contrary to each other in twist before being put together. This may be illustrated by Figs. 73 and 74. In Fig. 73 the warp and weft are placed at right angles to each other as they</p>
+<p>AAA</p>
+<p>ANAAANAAAANANARARAS OS UND» 7 AAS</p>
+<p>CAALAALARRARRARAN © RYE</p>
+<p>LLALMMAMLMALAAA ALLL AL</p>
+<p>Fig. 74.</p>
+<p>Fig. 73. would be in the cloth, and it will be obsetved that in this position the twist of both runs in ®he same direction, but in Fig. 74, where they are laid parallel, the twists run in opposite directions ; then the twill, which is represented by the dark line in Fig. 73, runs in a direction contrary to both. The result of this arrangement is that each thread of warp or weft in forming the twill becomes partly embedded over or under its immediate neighbour, and so produces a closeness and fineness which could not be obtained by any other means. If a twill cloth be examined it will be found that on one side, which corresponds with this arrangement, the appearance is all that could be desired, but. on the other side of the cloth, where the reverse is the case, every thread stands out separate and distinct, and gives the cloth a very unpleasant appearance.</p>
+<p>In some cases where the warp or the weft predominates very largely, it may not be of much importance what is the twist of the other, because being so much hid it could not have a very material effect on the appearance, but except in such cases this rule should be very carefully observed.,</p>
+<p>We may now begin to combine plain with twill, and produce a pattern which will give a firmer téxture to the ‘cloth, having somewhat of the character of the plain cloth with a twill pattern upon it. Fig. 75 is a twill of this description, and in point of texture is nearest to a plain cloth, threé* of the five -threads working plain, the weft passing over or Wnder the other two to form the twill. Fig. 76 is another ; this pattern is composed of six threads,” three plain and three forming a twill. Fig. 77 is a still</p>
+<p>- Cooma ‘siete fa</p>
+<p>Seer coe valeaat: = seis is cee a a lalee</p>
+<p>Fig. 77. more extensive one, five threads working plain and five forming the twill.</p>
+<p>In the three patterns, Figs. 70, 71, and 72, the twill is formed by the weft passing under and over a regular number of threads in regular succession ; in the patterns Nos. 75, 76, and 77, the twill is formed by a number of plain ends and intervals of warp, over or under which the weft passes. We may now combine the two, and by this means produce beautiful and elaborate patterns, to the extent and variety of which there is scarcely any limit. Begin. with Fig. 78, which is.a.cashmere twill with two ends ‘plain. run along it, so making it into a six end twill; Fig. 79, which is three weft and three warp twill, with twe ends plain;</p>
+<p>aati</p>
+<p>Fig. 78. Fig. 79. Fig. 80, with two ends plain running up between each weft and warp twill; and Fig. 81, with four ends plain running up one side of the weft twill.</p>
+<p>oemeoeccoNc@mmceer</p>
+<p>Cet ies ie tat ae fl siete sOeloOm</p>
+<p>Ets ew _ sents mala lease seh aes fea Tiel oy</p>
+<p>EaSeeeSergeceeser</p>
+<p>Fig. 80.</p>
+<p>Before entering upon fancy twills it will be necessary to point out an important feature in the arrangement of the design, which is not only applicable to twills, but to every design for textile fabrics of every description. The design must be so arranged that the pattern will be continuous and unbroken all over the surface of the fabric. To do this, care must be taken that at each repetition of the pattern the joining must be complete and perfect. Take the case of the pattern Fig. 65. The complete</p>
+<p>Fig. 81. pattern is produced upon three warp threads and three. oweft threads, No, 1 being a repetition of No. 1, No. 2 of No. 2, and No. 3, of No. 3, both in warp and weft; thus three threadssconstitute what is termed the round of the pattern, and ‘however often repeated no break will occur in it. On examination this will be found to be the case with all the patterns, the point at which the pattern begins to repeat determining the number of healds that will be required to weave it. Each of the patterns given here as illustrations will be found to be repeated for the purpose of showing this clearly.</p>
+<p>As I explained in the previous chapter, all twills are figures of a regular kind, that regularity being determined by the twill or figure running in a particular direction ; the few examples just giyen will have served to some extent to illustrate it, but fancy twills, or, as they are more frequently termed, fancy diagonals, will more fully prove this. Fig. 82 is a pattern which is composed of plain, * regular twill, and figure, the result being a decidedly fancy pattern. Fig. 83 is another of similar combinations, But the figuring of fancy diagonals need not be confined to this character of figure. Fig. 84 is an example of an altogether different type. Others of a more extensive and varied character may very easily be produced.</p>
+<p>One important rule must be borne in mind in the arrangement of patterns of this description, viz., that the</p>
+<p>Fig. 82. number of ends occupied by the figure must be such a number as will divide in the number occupied by the diagonal, without leaving any remainder, or the pattern must be repeated over and over again, until a. number of ends or picks is reached in which each will divide without leaving any remainder, or in other words, a number of which each is a measure. In determining this the figure must be counted in a diagonal direction, because as it runs continuously in a diagonal direction, the number of ends or picks which it occupies could not be determined in [a horizontal or vertical direction, and even if the ends and picks could be determined in the horizontal and vertical directions it would be of no avail, because it is only in the diagonal direction that it bears any relation to the other portions of the pattern.</p>
+<p>If we examine Figs. 82 and 83, we shall see that the figure occupies a number, counted diagonally, which divides in the number occupied by the twill; consequently they are perfect at one repetition. Supposing in Fig. 83 the number a aT aoe of ends occupied by the figure counted four diagonally, the twill portion occupies eighteen ends and eighteen picks; then to make the pattern complete, four not being a measure of eighteen, the pattern would have to &gt; be repeated to thirty-six ends or picks, because eighteen is a measure of thirty-six, and so is four. By adopting this method of calculating, the number of ends and picks which will be required to complete any pattern which is a combination may be determined at once.</p>
+<p>In all the examples given here the twill moves only one thread at.a time, that is, on each successive pick the pattern moves one thread to the right, so that supposing there are the same number of threads per inch in the weft _as there are in the warp, the twill will run at an angle of forty-five degrees across the piece; but very excellent effects are often produced by making the twill to run at an angle of more or less than forty-five degrees. Fig. 85 is an example of a twill in which the pattern, instead of oso Soacem ac aat</p>
+<p>[tal tata a</p>
+<p>” Fig. 88,</p>
+<p>Fig. 87. moving one thread every pick, only moves one thread _ every two picks, consequently the twills run across the piece at a very much higher angle. Fig. 86 is another example of twill of a similar arrangement, Fig. 85 being a single twill and Fig. 86 a double twill. To obtain variety of pattern the twills may be placed further apart, twilling running in the opposite direction, as Fig. 87, or figures of various kinds introduced between them.</p>
+<p>The angles of the twill may easily be altered by moving more’ or less frequently.</p>
+<p>Fig. 87, for instance, only moves one thread every three picks, while Figs. 88 and 89 move two threads at each pick,</p>
+<p>A comparison of the designs will show how easily an immense variety of patterns may be produced.</p>
+<p>Similar effects may be produced, as will be shown by combination of two twills, or by elongation.</p>
+<p>The class of twills which next claim our attention are totally different from those with which we have just been dealing, and are known in the trade as broken or satin</p>
+<p>In the twills we have just had under consideration twills. the pattern follows in regular order, but in satin twills this is not the case; instead of the threads being interwoven isis el oie ela La</p>
+<p>S000S0S00nSEERO0 tla aH am</p>
+<p>TT Hata!</p>
+<p>coaaee Soe</p>
+<p>YT t</p>
+<p>Pct "aia eH acco oa tat</p>
+<p>Fig. 8 in regular succession, they are interwoven at intervals of one, two, or more.</p>
+<p>It may be observed of satin twills that some are perfect in respect to the intervals at which the threads are inter-</p>
+<p>The lowest satin twill woven, and some are imperfect. that can be introduced is the four-thread satin, which is ‘sometimes sailed ‘the satinet twill.</p>
+<p>This is shown at Fig. 90, and is one of the imperfect ones, inasmuch as on two successive picks the interwoven threads are next to each other, The. five-end satin, Fig, 91, is a perfect one; it will be found that every thread is interwoven at regular intervals. Before proceeding further it will perhaps be advisable to explain tH® system upon which satin twills are arranged. Take Fig. 91 as an Y example ; ; the pattern is twice repeated, so as to show more clearly how it runs; on the first pick the first thread is taken, on the second pick the third thread, on the third pick the fifth thread, on the fourth pick the second thread, and on the fifth pick the fourth thread, so that all through the pattern there is always one thread passed over between those that are interwoven. Perhaps the following method will simplify the arrangement somewhat. Make five dots to represent the number of threads, Fig. 92; under the first dot place number one, then pass one and place number two, pass one again and place number three, pass one again (this</p>
+<p>1425 3</p>
+<p>Fig. 92. time it will be the first end you pass) and place number four, pass one again and place number five; passing one again brings you back to number one, thus proving that -the satin is perfect, the intervals being regular throughout, or in other words, the five dots are treated as if they were a continuous series, and are passed over repeatedly until every end has a number placed under it. The dots are then treated as representing the warp threads, and the numbers as representing the weft threads which pass over them, thus on comparing Figs. 91 and g2, it will be seen that they exactly correspond.</p>
+<p>A six-thread satin is an imperfect one, and may be arranged in two ways; in one case two threads come</p>
+<p>142 5 3 6 14 2 6 3 §</p>
+<p>Fig. 93. Fig. 94. together, i in the other case they do not, The two arrange. ments are annexed, Figs. 93 and 94, and Figs. 95 and 96 being the corresponding designs,.</p>
+<p>A seven-thread satin, Fig. 97fis a perfect satin, passing one thread at a timé or having what is termed a basis of two, as is also an eight-thread satin, Fig. 98, passing two at a time, having a basis of three.</p>
+<p>From the foregoing it will be seen to be an easy matter to arrange a satin upon any given number of ends, but in some cases care must be taken as to the direction of the twill to suit the twist of the material used or the character of effect intended to be produced on the surface of the fabric. It has been pointed out in page 175 that to produce certain effects on twills the direction of the</p>
+<p>Fig 95. Fig. 96. twill will be governed by the twist of the warp, or weft, or both. The same thing holds good of satins. If we take for example the five-end satin, Fig. 91, it will be seen on careful examination that a decided twill runs across the piece in the direction of the weft from left to right, or in the direction of the warp from right to left. This twill will be more decided in one direction or the other as the weft or warp predominates, In all satin cloths fe amie</p>
+<p>Fig. 98. one material or the other is made to predominate very largely; then if in this cage the weft has that predominance, the twill will run from left to right in a nearly horizontal line, the warp being quite invisible, or, if the warp predominates, the twill will run from right to left in a nearly vertical line, and the weft will be invisible, In the first. case the twill may be made more distinct by running it to suit. the weft; or less distinct by anning against it; in the latter case it will be more distinct by. run to suit the warp, or Jess by running against it. In all cases the first consideration should be, whether it is to be warp or weft face; secondly, whether the twill is to be visible or not, and then adapt the twill to the twist of the material.</p>
+<p>It must not be supposed from the foregoing that upon any number of ends there can be but one satin arrangement, for any number which is not a measure of the total number of ends employed may be used as a basis of satin arrangement, and in many cases will produce very different effects. For example, upon seven threads there are two arrangements possible, viz., one having a base of two, and one having a base of three. _ The first is shown at Fig. 97, the second at Fig, 99. In one sense they are of course similar, that is, the character of the twill is similar in both cases, but one (Fig. 97) shows a somewhat decided twill running horizontally from left to right, and the other a similar twill running vertically from*right to left.</p>
+<p>From what has been suggested, that a satin may be arranged. upon any base which is not a measure of the total ‘number employed, it would seem that upon seven threads poss ia] aces secees poceoag</p>
+<p>Fig, 99. Fig. 100. there are seven possible satin arrangements; that is, there are four numbers which could be taken as bases, viz., two, three, four, and five. Of course.gge could never be taken asa base, because the points of intersection would. follow consecutively, and would therefore form a regular twill. ‘Phat being’ so, ‘six being one less than seven, a regular twill would be formed in the opposite direction. Again, five being two less than seven, an arrangement exactly similar to that having a basis of two would be grtoduced, thus, Fig. 100, is exactly the reverse im effect to that shown at Fig. 97, and four being three less than seven, the same effect would be produced as if a basis of three were employed, so that Fig. 101, with a basis of four is exactly the reverse of Fig. gg.</p>
+<p>It must not be supposed from this that upon all numbers of ends there can be only two arrangements possible, and that those would virtually produce the same pattern, but running vertically and horizontally respectively. Upon some numbers, such as eight and twelve for example, there is but one possible, viz., a basis of three, for although five appears to be available, it is simply three less than eight, and consequently must produce the same result. In onoooo0—eoo0 aes aiauieiaies ooocoosooceS OOBOCoSe0C</p>
+<p>UoosoO00g0 IOOOSOEvogg</p>
+<p>OEqQooooeso OC lal laa</p>
+<p>—_ ar IJOCRoOCoEd apooocsoqog0 ECS cece</p>
+<p>OoOcosoo DoOoooonog00</p>
+<p>OOSO000R1 DOOOsSDOO000</p>
+<p>SgsO000000cr gsoooocoongo</p>
+<p>Fig. 102. Fig. 103# the same way with twelve, only a basis of five is available, Again, nine threads correspond with the conditions which govern seven, and ten with those which govern eight, but upon some other numbers, such as eleven and thirteen, there is more scope, and the result of this difference may be to produce what might be called a decided twill, with one base, and very even distribution with another. Take for example the two patterns, Figs. 102 and 103, the first of which shows a decided twill, and the second a tolerably even distribution. The effect upon the cloth would be that one would show a much more decided pat(grn than the other.</p>
+<p>Upon other numbers of threads similar results may be obtained, the one thing to bear in mind being that whenever the number upon which the satin is based is more than half the total number of threads employed the result will be the same as another which has less than half the total number for its base.</p>
+<p>Before we proceed further with the production of new patterns or new combinations, we may venture to return to those we have already gone over, and examine what extent and variety of patterns may be produced upon a given number of ends, and what variety of combinations _may be produced with a given pattern as the basis, In the yan cloth it has already been shown that, strictly speaking, there can only be one working for plain, but that a variety of patterns may be produced with plain as the basis. The same may be said of a three-end twill, which is the first removed from plain cloth. Confining ourselves to three ends, nothing but twill could be produced, but, based upon this twill, different patterns</p>
+<p>Fae poss</p>
+<p>Fig.104. Fig. 105. Fig. 106. Fig. 107. may be produged. This will be dealt with later, for the present confining ourselves to what can be done upon a given number of ends. Confining ourselves then to three, little more than the twill given at Fig. 65, page 172, can be formed, but one or two effects might be produced, such as Fig.'104, which is nothing more or less than alternate picks of the same twill, the one with weft and the other with warp preponderating. Then taking four ends, we find that we have considerably more scope. Three patterns have already been given, Figs. 67, 70, and go, which are worked upon four ends, Figs. 67 and 7o being regular twills, and go a broken twill or satin. Then let us examine the nature of these arrangements and see of what they consist and how they may be varied, and for that purpose. we will ‘féproduce them here, Figs. 105, 106, 107. Then assuming that the black dots represent the weft on the face, and the vacant spaces the warp on the face, each pick in Fig. 105 passes. over one warp thread and under three, each succeeding pick moving one thread to the right. This may be varied by running the twill to the left, in that case the figure or pattern moving one ‘thread to t ane Osss S508 ‘DOM fa HF He i</p>
+<p>Omsa saa Ones</p>
+<p>Fig. 108. Fig. 109. Fig. 110, Fig. 111. = Fig. 112. ne left at each pick, Fig. 108, but in both cases there wi e the same preponderance of warp on the face of tk loth. Then Figs, 109 and 110 represent the same twil ut with weft preponderating, so that we have apparent</p>
+<p>Ooos ooom i { [of sit {</p>
+<p>Ohsea id #008</p>
+<p>DOs0 OOO aCe Bueo</p>
+<p>Camo Ofea Oona tam]</p>
+<p>Os 00 Osea ea</p>
+<p>Ha iaisia amas aca aco Hise tate 8008</p>
+<p>Fig. 113. Fig. 114. Fig. 125. Fig. 116. four patterns, but really only one. Then if we examine Fig. 107 we shall find it is really the same working as Fig. 105, but the third and fourth ends have exchanged places, In this, as in Fig. 105, we may substitute weft for warp on the face, Fig. 111, the pattern again remaining the same, so that Figs. 107 and 111 are based upon the principle of Fig. 105. And so in like manner with Fig. 106; if we exchange the position of the third and fourth threads, or in fact of any two out of the four, we produce a different pattern, Fig. 112, Then we may go a little further, and combine two of the workings as in Fig. 113, which consists of alternate picks of 105 and 106, the combination being more clearly shown at Fig. 114, where one of the patterns is represented by the solid and the other by the shaded squares, In the same manner we may combine any two, as in Fig. 115, which consists of Figs. 106 and 10g. Again, we may carry the principle further by combining any one of them with another kind of working, as with plain, which is shown in Fig. 116, thus producing a pattern totally different in appearance from any of the others,</p>
+<p>If we take five threads and deal with them in the same manner, we may produce considerable diversity of patterns. If we examine Figs. 117 and 118, which are mat sooo aoe a 5000 eooso</p>
+<p>Fig. 117. Fig. 118. Fig.t19, _ Fig. 120, the same as Figs. 68 and 91, we shall find the difference to consist solely of a re-arrangement of the position of the threads; or take 119 and 120, the same remark applies, although the appearance of the two twills is iw 1] st ia eth er ett fatal eeoeo</p>
+<p>Fig, 121. Fig. 122. totally different. Then in Figs. 121 and 122 we have precisely the same arrangement as in Figs. 119 and 120, but with weft substituted for warp on the face, and vice versa.</p>
+<p>It would be utterly impossible within the scope of this -work, to show to what extent this principle of re-arrangement ‘could be carried, and in this treatise it isnot necessary. Since the publication of the first two editions of this work I have written two works, viz., ‘“‘ The Album of Textile Designs,” and ‘ Design in Textile Fabrics,” the latter work published by Messrs. Cassell &amp; Co., Limited, in which the questions of re-arrangement and combinations are fully dealt with.</p>
+<p>It may not be amiss however to say a few words here as to the various methods of re-arrangement. Already at page 182 the method of re-arranging patterns in what is called satin order has been pointed out, but there are many other orders besides satin. which may well be employed. For instance, in the latter of the works just mentioned, the arrangement of patterns by transposition of the threads is shown, and in the “ Album of Designs” a large number of patterns are given, which are the result of such transposition,</p>
+<p>NO00s |)m)</p>
+<p>ees</p>
+<p>1 WUOs C) OO ce c coe a3 - a Boeooe ieee</p>
+<p>Fig, 123. Fig. 124. Fig. 125. but we may not only transpose them in regular order, but we may arrange the transpositions in satin order. Take for example, the three patterns, Figs, 123, 124, and 125, the first of the three is a simple straight twill upon ten ends, the second is the same twill with the threads re-arranged in the</p>
+<p>21 4 3 6 5 8 7 10 g eee ee eee” —</p>
+<p>I 4 2 5 3</p>
+<p>Fig. 126. order 2.1.4.3.6.5.8.7.10.9., and the third is the second pattern re-arranged in five-thread satin order. Fig. 126 will show conclusively how this has been obtained.</p>
+<p>The dots represent the consecutive order of the original twill, Fig. 123, the numbers above the dots the re-arrangement, by transposing the threads in pairs as shown in eee CRC bee ey</p>
+<p>E Ee id eT oie aa eee</p>
+<p>Fig. 127. Fig. 128. the 129. Fig. 124, and the numbers below the dots, the re-arrangement of those transposed pairs as shown in Fig. 125.</p>
+<p>So far as those three patterns are concerned of course only the principle of the system is shown, because a single line twill of this kind cannot show any decided characteristics, but when this principle is applied to patterns of a more elaborate character, then the value of it at once becomes apparent. Take for example the patterns shown at Figs. 127, 128, and 129. In each of those patterns the basis of the arrangement is shown by the shaded square. Thus it will be seen that the shaded squares in each of the three patterns correspond with the solid ones in Figs. 123, 124, and 125 respectively.</p>
+<p>But we may not only divide a re-arranged or transposed pattern up in the manner shown in Figs. 125 and 129, but in like manner any original pattern may be dealt with thus, Fig. 130 is the same with 123 but re-arranged in five pairs, and Fig. 131 is the same as 127 re-arranged in the same manner, yet the resulting pattern is very different</p>
+<p>{ ae lal ia et iat ss: ree ena</p>
+<p>Fig. 130. + Fig. 131. in each case, not only from the original, but from those shown at Figs. 125 and 129. _ This method of re-arrangement of threads, and of combination of two or more patterns, places in the hands of the designer an immense power for the production of designs. ‘® The combination or re-arrangement of twills, each occupying the same number of threads, will produce new effects, but these are much better, and the effects more varied, when the two patterns combined occupy different nutnbers of ends. If we were to commence first. of all with three-end twill and four-end twill, combined end and end, and fn all their, varieties, we should obtain a number of different patterns. Again, take four-end twills with five-</p>
+<p>“twills, and we get another variety, take five-end twill with six-end twill and we obtain a still greater variety. It would be almost impossible to conceive the number of new patterns which might be produced in this way. In the. combination of three and fourrend twills we could obtain six patterns as regular twills, and six more by combination of three-end twills, with the four-end twills, transposed as in Figs. 107,111, and 112, In the combination of four and five-end twills, we should obtain eighteen regular twills, with the four-end twills transposed and the five-end twills straight forward we should obtain eighteen more, and with the five-end twills transposed and the four-end twills straight forward eighteen more; thus from the combination of four and five-end patterns, no less than fifty-four patterns would result.,</p>
+<p>In the arrangement of these patterns a similar rule would have to be observed as in the combination of figures and diagonals, of carrying the pattern forward to a number of ends or picks, where each will join properly at the same time. Thus, in the combination of three-end and four-end patterns, twelve is the first number of which each is a -measure,‘so that if they.are arranged end and end, twenty-four ends would be occupied, and as the picks of each ‘pattern would be concurrent with each other only twelve picks would be required. In the combination of four and five-end patterns, end and end, twenty ends of each and twenty picks would be required to complete the pattern. But although in the latter case forty ends would be required to complete the pattern, the whole could be woven upon nine healds, simply because it consists of two small patterns, each of which can be woven upon four and five healds respectively. More will be said upon this matter when the question of drafting is dealt with.</p>
+<p>In the same manner any number of threads may be dealt with, and an immense variety of patterns produced; the greater the number of ends used and the greater the number of changes which may be effected. I have simply taken here some of the very simplest, for the purpose of showing as plainly as possible the principle. At a later period I shall take some more elaborate combinations. The one thing to which I wish to direct the especial attention of the student is, that every pattern, however intricate and complicated it may appear at first sight, may be reduced by careful analysis to its simplest elements, and then reproduced in an infinite variety of forms; and it is in the ability of the designer to make these combinations suitable to the nature of the fabric upon which he is working so as to produce the best appearance, that his whole success depends.</p>
+<p>Oso0ce8oOo Oescosso</p>
+<p>{a COssCOss</p>
+<p>QOOsD008 at iat mocomcod geoceec</p>
+<p>Oss00Bs0</p>
+<p>Fig. 132. Fig. 133..</p>
+<p>We may now proceed to the manufacture of more intricate patterns out of the simple material we have - obtained. Instead of twills running regularly across the piece, by simply reversing the twill after weaving a certain distance, so as to run alternately in opposite directions, a pattern of a totally different character is produced. Fig. 132:is an ordinary four-end twill worked in this manner and forming a zig-zag pattern. Fig. 133 is a cashmere, or two weft and two warp twill altered in the same manner, and Fig. 134 is a larger twill. In each case the twill runs in one direction all across the piece for a certain number of picks, and then ‘reverses.</p>
+<p>Before proceeding further in the manufacture of patterns, it ‘will be necessary to point out to the student another important matter connected with this branch of the subject. All the examples given are woven upon what is termed the straight draught, that is, the warp threads are drawn through the healds‘in regular order ‘as shown at page 173, but by varying the order of drawing’ the</p>
+<p>8 to 2 2 s 2 sl</p>
+<p>_ 1 jl</p>
+<p>Fig. 135. Fig. 136. threads, an immense variety of patterns may be made upon a very small number of healds. Before entering upon any new patterns which will require a variation in the draught, I must call attention to a rule, the observance of which is absolutely necessary for the guidance of the student, viz.: In arranging the order in which the healds must be raised and depressed, the order in which the warp threads are drawn through the healds must receive the first attention; for instance, in weaving a plain cloth, every alternate end must be raised or depressed, consequently, if they are drawn straight over in regular order as in Fig. 135, every alternate heald must be raised or depressed, as indicated by the numbers. If on the other hand they are drawn on alternate healds, then the first and second would rise together, af 34 s 54</p>
+<p>8 23 a</p>
+<p>Fig. 137. Fig. 138. and the third and fourth, Fig. 136, the small numbers representing the* crder in which the ends are drawn through the healds, and the large numbers representing the order in which they are raised. It will be seen that every alternate thread rises together in both cases. Take again the cashmere twill. Fig. 137 shows the order in which the healds rise when drawn straight over, being precisely the same as shown on the design; then draw it on alterndte healds, Fig. 138, and the order in which they require to be raised is shown also.</p>
+<p>We will now begin to alter the draught so as to alter the pattern. Fig. 132 is a pattern which would have the</p>
+<p>Fig. 140.</p>
+<p>Fig. 139. Fig. (41. appearance of a stripe running acnoss the piece, the pattern being produced by weaving a number of picks with the twill running in one direction, and then a number with the twill running in another direction. Fig. 139 is a zig-zag of the same kind, but instead of the stripes running across, they run lengthwise of the piece. This is done by drawing the required number of warp threads straight forward from front to back of the healds, and, then reversing and drawing from back to front, Fig. 140, ppecgaapaacrs</p>
+<p>Fig. 142. and weaving straight forward as if weaving an ordinary twill. Fig. 141 is a cashmere worked in the same manner and Fig. 142 is the same twill as Fig, 134. - In draughting in this manner it is not necessary’ that the same number of threads should be drawn each way, but the number may be varied at the discretion of the designer, so-as to make large and small stripes, &amp;c,</p>
+<p>To produce still greater variety, combine the principle of Fig. 132 with Fig. 139, that is, draw the warp as shown at ie fa pe sae</p>
+<p>Peart {_{ ts vas</p>
+<p>L) sa [| jal saat fas was Caer</p>
+<p>Fig. 143. Fig. 144. Fig. 145. Fig. 140, and reverse the weaving to correspond ; the result will be to form diamond patterns, as Fig. 143. Gradually extend the patterns, each: time introducing a little more detail ; for example, Figs. 144 and 145, each of these being</p>
+<p>CaOSOECCES woven on the principle of the draught given at Fig. 140. An extension of this system of draughting is given in Figs. 146, 147, and 148. Instead of four healds, six and eight are employed respec: the order of drawing being precisely seee Cn Ose fat aoa rest ial</p>
+<p>Bo 3 147. Fig. iin the same, viz., from one to eight, and back from eight to. one.’ In these last examples, the first and last healds being the turning points of the draught,it will be noticed that less threads are drawn upon them than the rest, consequently they would require to be coarser than the rest in sett, that is, would require less heald cords upon them. This may be obviated, and in some instances the patterns considerably improved, by altering the draught so as to commence reversing upon a different heald to the one upon which the last thread is drawn. Fig. 149 is a stripe pattern</p>
+<p>008800</p>
+<p>OCead which are placed under the spaces representing the warp threads (these numbers representing the healds upon which the threads are drawn), it will be found that where the twill reverses, the first end, instead of being drawn upon No. 1 heald, as it would be if reversed in the same manner as the previous example, is drawn upon No. 4, the next upon No. 3, and so on. If it is intended to weave a diamond pattern, the same rule must be observed with regard to the picks, see Fig. 150, where the first pick of the reversed portion, instead of being the same as</p>
+<p>Peete jay iat tay [| ton fatness</p>
+<p>Fig. 150. No. 1, is like No. 4. By the careful observance of the rule. mentioned in pages 194 and 195, the student may now begin-to make patterns of a more elaborate kind, by the simple variation of the draughts, and when necessary, reversing the twill in weaving. Fig@151 is an example of what may be done in this direction, and by reversing the twill in weaving, a large check effect will be produced. I might + give endless examples to illustrate what might a be done, but I should only be unnecessarily Teg adding to the size and cost of the work by = I doing so. I have selected what seems to me EICORE the simplest patterns I~could possibly find, to ae tT convey to the reader as clear and accurate an idea as possible of the principle of weaving.</p>
+<p>Hitherto I have supposed that the draught has been arranged beforehand, and that the</p>
+<p>4, patterns have been made to suit the draught. _____ ™ I will now reverse the order of things, and, ae = supposing the design to be made, arrange the sata draught to suit it. The easiest way of doing this Sacone is to follow the plan shown in Fig. 152, each ia horizontal space representing a heald instead of eae the horizontal line, as in the previous arrangeai ment, the dots over the design representing the sine healds upon which the respective threads are pesaod drawn, and the numbers up the side indicating sence the order or position of the healds, It will thus Disme ~—sbe seen that the first dot, which is upon the first thread, is also upon the first heald, the rest following consecutively up to eight; the ninth thread is drawn up on the fourth heald. To ascertain the reason for this examine the ninth thread, and it will be found to work in precisely the same order as the fourth thread, consequently, it must be drawn upon the same heald; the tenth thread works the same as the third, and so on. By careful attention to this rule it will be found that very frequently patterns, which on the face of them appear to require a great number of healds, may be very easily worked upon a very small number, by arranging the draught and treading to suit it. I will now geke another example to illustrate another feature of this arrangement. The example already given requires eight healds, and of course the first eight threads of the design are representative of the rest, consequently, in putting this into, work, the weaver will raise</p>
+<p>NOOSA {or</p>
+<p>HDLURAAIR</p>
+<p>INIWIIOL</p>
+<p>JOO</p>
+<p>Cell at fe) s| iat Be i pects eee</p>
+<p>SaeecO0UssaEsoud</p>
+<p>Fig. 152. and depress his healds according to this portion of the design ; but it may very frequently happen that what we may term the representative threads are not altogether in such a compact form as in this case, but scattered at various intervals over the design ; in that case the draught must first be ascertained by the method described above, and</p>
+<p>JOBO00O0st INOOONOC</p>
+<p>INUCOEOO! JOQOVae mim osc baud</p>
+<p>CD) Osc eal W8OC C aeeiaie 7e00300073000 oom i opisisisielal oi wes Om@ooocIooEooS oooeeen</p>
+<p>OUO0OC—OOOFIo0Eo0000 eet a 00 OOOOODOECIoo00g pom</p>
+<p>S888 088 8 JU0eeeee a fel je a alee) ae Ba eae ae st Halwa! tate eee eee ee OOM</p>
+<p>Om fail ttt alee st 4 Cascaa a pace gnSeser Aone aacaeeccae ewan eee imme wt.</p>
+<p>B ca. [lal] folly lalla Pig. 153 a.</p>
+<p>Piseiee ti ee</p>
+<p>+ fatattet itt et se0eCcUoosss</p>
+<p>Fig. 153. the representative threads of the design copied on a separate piece of paper, to make what is called a working design, for the weaver to peg or arrange for whatever of machine it is tg. be woven upon. Fig. 153 is a design which will fully illustrate this, the full design being given here as it will be in the cloth, and Fig. 153 is the working design or pegging plan from which the weaver must work, and the draft is placed just over the design.</p>
+<p>We may now proceed a little further with our examination of the arrangement of designs, so as to show as fully as possible that some of the most intricate designs are merely combinations of very simple effects, many of which may be woven upon a very small number of healds. With two healds, as has already been pointed frees omisicioiaie| a Ooms</p>
+<p>SOSOs00ss009o oOma set acd aa0.</p>
+<p>oa A “B tated gO acl som ateeccers</p>
+<p>Fig. 154. Fig. 155. out, we have not much scope for patterns, except such as are produced by combination of colours, but as we increase the number of healds we increase immensely the number of patterns which may be produced, but even with two only, the variety is much greater than would appear at first sight. We have already a few samples in Figs. 59, 60, and 61. Again, we may carry this much further by aos OS SOSOIOOsSOGEE0REOoe os0809</p>
+<p>See eee ee ee ee ee ana ety {ms leew</p>
+<p>BQoOssO0sa0Us aCSCece</p>
+<p>Fig. 156. working after the manner shown at Fig. 154, combining what is shown at Fig. 155 a and B, so as to produce a stripe pattern. Again, this stripe may be varied to an infinite extent, as is shown in Fig. 156 where varying sizes of stripe are shown, consisting of the two patterns shown at Fig. 155 a and Bs, Then we come to another question, how to arrange the draught and order of raising the healds to produce those patterns. The simplest and readiest way of doing this is shown at Figs. 154 and 156, as already shown. Instead of djawing horizontal lines to. represent the healds, and numbering the order of the draught upon them, suppose the horizontal spaces immediately over the design, Nos. 1, 2, to represent them; then the dots in those places show through which heald the thread is drawn. For instance, in Fig. 154 the first thread ‘on the left is marked upon the first horizontal space, thus indicating that that thread is drawn through the first heald; the second is marked upon the second space, it would therefore be drawn through the second heald ; then, as each alternate thread of the first eight are working exactly alike, they are drawn through the same heald. Coming to the ninth and tenth threads, they are found to be working together and in exactly the same order as the first, therefore they would be both drawn through the first ictal acta</p>
+<p>Som sisiciciaia aie ssiecioigima gag oooogg 00</p>
+<p>O08 SHCO00 Dog pied ens ea oOOocoOmsms O0@ ood</p>
+<p>#00 gaeoocoo0 aia gcommance ae) OOss00 Og QOOOSE EO!</p>
+<p>Sig. 157 Fig. 158 gia Fig. 160.</p>
+<p>Jala gO0</p>
+<p>Fig. 159. heald, the eleventh and twelfth through the second, and so on. The first and second threads are representative of the whole pattern, and therefore indicate the order of working of the two healds as shown at a 155 so each heald ‘would remain up and down alternately for two picks.</p>
+<p>If we deal with three healds in the same manner, we shall find that we have more scope, and can produce greater variety of pattern. Figs. 157 and 158 are practically both the same thing, one showing the twill running with the warp and the other with the weft; in one case three ends and six picks are occupied, and in the other six ends and three picks, but in both cases three healds would be sufficient, as shown by the draughts. Figs. 159 and 160 are also the same thing, and worked on the same principle as 157 and 158, but with three picks and three ends respectively, instead of two. In Fig. 161 we have a pattern of a different character, but equally applicable to three healds. Again, each of those patterns may be varied, as shown at Figs. 162, 163, and 164, and still only three healds be used. These. variations may be carried considerably further without the use of more than three healds, Using four healds the number of patterns which may be oOnoo088</p>
+<p>Bi ojala]</p>
+<p>OOO</p>
+<p>JOOam</p>
+<p>Seed gg000 gEOoc - Fig. 161. produced increases immensely; in fact, we may say there is no limit to the number of patterns, although there is a limit to the number of combinations, or rather to the’ number of distinct styles of working which may be combined in the same pattern. I have already shown what patterns may be produced upon four ends. Any patterns worked upon four healds must, of necessity, be</p>
+<p>So ee fs fain COUsEOCOOme fe He</p>
+<p>Fig. 162. Fig. 163. Fig. 164. a combination of such as can be produced upon four ends, as, for example, the patterns 165, 166, and 167. In the first of these it will be seen there are two kinds’ of workings combined, in the second three, and in the third two; that is, a plain and a twill pick alternately; in each case the pattern may be worked upon four healds, as shown by the draught, and in each case the first four ends of the pattern to the left represent the order of working for the healds, or what is known as the pegging plan. One thing must here be remarked. In arranging patterns of this description, care should be taken to have as far as possible the same number of ends upon each heald. If Figs. 165 and 166 be examined, it will be found that each</p>
+<p>H ie eaass errs ee</p>
+<p>Fig. 165. heald would have the same number of ends drawn upon it. In Fig. 167 this is not the case, as the first heald would have four ends, the second three, the third two, and the fourth three. Consequently, the first heald would have to be twice ss ath ie oS oa sal al ot ee tee ie</p>
+<p>Fig. 166. as fine as the third, and one-third finer than the second and fourth. This would entail considerable trouble in arranging the healds, and in many cases would cause considerable expense in having to provide special healds for a pattern, which would probably be of no use for any other pattern.</p>
+<p>ee Mea pane</p>
+<p>Fig. 167. -This can easily be obviated by arranging the number of ends in each stripe, so as to cause the same number to fall upon each heald. For instance, if we apply the draught, Fig. 168, to the same working as 167, it will only increase the size of each stripe two ends, and each heald would carry the same number. The stripes may be made either equal or unequal in size, but the above rule should always be observed as far as ever possible.</p>
+<p>We may now proceed to examine the subject from another point of view, which will perhaps tend to confirm what has been already said, and at the same time pave the way more fully for what is to follow. In almost every pattern, however intricate it may appear, the styles of</p>
+<p>Racensseces acces ceeecebeceecace</p>
+<p>Fig 168. working of which it is composed may with a little care be very easily discovered, and it ought to be the first object of the designer when any combination comes before him which at first sight appears new to him, to analyse it, and find out its elements; he can then easily reproduce it, either in the same or in any altered form which his fancy might suggest. By analysing, I wish it to be distinctly understood that I do not mean the common oma cea Fiala a a}</p>
+<p>=O imal soe becstaat soe Ome ial]</p>
+<p>ia ial fatat Aqm0m femoD</p>
+<p>S080 6SCoe</p>
+<p>Fig. 169. practice of picking the cloth to pieces, thread by thread, which is probably the slowest and most uncertain method which can be adopted for getting the pattern of a cloth. Except for beginners, or in extreme cases, such as in milled woollen cloths, where the pattern cannot he easily discerned, not more than very few threads ever need to be picked out of a cloth, and those only to ,find the basis of the pattern, after which it can be more easily and accurately followed on the face,</p>
+<p>- If we take, for example the pattern Fig. 169, which at first sight would appear a most difficult pattern to copy or reproduce, especially af a large area had to be covered with it, yet no easier pattern to reproduce could be devised, if proper means be taken to analyse it. If we divide the pattern into four equal parts, as shown at A, B, c, and p, ice ae saz ae S satel : ree</p>
+<p>Fig. 170. it will’ be found that each part is based upon plain cloth, a and c having two picks in one shed, and B and p having two ends working together, so that by bearing this simple fact in mind, the designer may reproduce the pattern with the greatest ease, and combine it with any other working at any moment. Again, the pattern Fig. 170 would be oo Os0s0aas0</p>
+<p>Bere FS cea a tate ta _ ett fee ae</p>
+<p>Pirie, SEGA</p>
+<p>Fig. 171. Fig. 172. a rather difficult pattern to reproduce from memory, unless some order of arrangement were observed, but by following the plan shown at 4, where the leading feature of the ‘design is shown in black, and consists of a simple zig-zag figure, and the filling up in shaded squares, which consists of an irregular arrangement of a four-end satin to suit the figure, the figure may not only be reproduced but varied at will with the greatest ease. Again, in Figs. 171, 172, and 173, we have designs which appear distinct in themselves, but each one may easily be reduced to a system. If we take Fig. 171, we shall find one portion of it to consist of a plain cloth, but having two picks in each shed, and the other portion is also based upon plain working, but each pick passing over three and under four ends. Coming to pattern 172, we shall find that the basis of the design</p>
+<p>Sr Sie leer as</p>
+<p>[of Jim as</p>
+<p>Miata Ocoee eee aan isin {le</p>
+<p>Helatat fetta</p>
+<p>Isla taal on DRL IDS SaOs jel</p>
+<p>SEcococec</p>
+<p>[ral</p>
+<p>OCDOCsOm</p>
+<p>SO000U0aD'</p>
+<p>[eal</p>
+<p>HHH is that shown at a, each pick being three times repeated; .then to fill up the large space which is produced by this elongation, an ordinary four-thread twill is introduced, as shown by the shaded squares; then, as the basis of this design is a twill composed of plain, and weft or warp floating, the whole design is a combination of twill, or simple regular figure, and plain. Again, ig Fig. 173 we have a similar combination, but producing a bolder effect, the basis of the patterns being shown at a. Practically, there is no limit to the variety of patterns which may be produced upon this principle, they are simply elongation of the original twill, We need not necessarily confine ourselves to regular twills for either the base or the filling up of the pattern, but may combine them in any style as fancy may suggest.</p>
+<p>In design Fig. 174, we have a combination. of a similar</p>
+<p>JOOODOSoODooHL Eat fala Ad ea ia isaimiatat a</p>
+<p>C) IC Co</p>
+<p>PODOMOOSDUSHDDSOODODoO</p>
+<p>OBDOCBOUECDOUSBDVOOODODRO aia alata aC eC ace</p>
+<p>OOSSOUSS008S008S0E0s - ata tat tat ore tag [|</p>
+<p>DOSEODSSO0SSD08Es0e.</p>
+<p>SE0OUSS00RSLUSElUee</p>
+<p>USS00SSClSs0Leelee a atin mf intl [jal i.</p>
+<p>OOREOD0RS0OBSOLEseOe</p>
+<p>S808800880088DUSD ae ee tetera treater I</p>
+<p>OpslOss0s00m a_eLe t</p>
+<p>BE0US8_0880 088s eet [iol feet fey fet</p>
+<p>ODSS00880085_00 8808 =</p>
+<p>OSS D0S808L0E80080Em _</p>
+<p>Se00ss0088L tte elie</p>
+<p>SOOsSs0LlEles fat tat el ta fat tate ttt tet Os0s0a t fey] ole foley fe lof 1]</p>
+<p>ODas OSes (aa</p>
+<p>{foie {tote Tlie tle feet [miei</p>
+<p>OssC008808C0e8800s080S0808 aaa ae ee eee alee</p>
+<p>SUUSS0080880088-C 8080808)</p>
+<p>Se0COss0Ose00esoosoe ca</p>
+<p>Fig. 174. character to that in Fig. 166, but in this case the effect would be to produce a check pattern on the face of the piece instead of a stripe; but it is simply a combination of twill and plain working, and is another example of what may be produced upon a small number of healds,</p>
+<p>Oooos { tomt_{omt fon] _]</p>
+<p>See meen</p>
+<p>ACEC S BOcehsee ae iat ta} Oasa0ee</p>
+<p>Fig. 175. Fig. 176. the draught which is immediately over it showing that only six healds would be required to weave it, and with a ‘slight modification in the design it might be made upon four healds. _,. In the same manner the three styles of working, as in Fig. 165, may be combined, or Figs. 169 or 170 combined with twill, or any two or three styles worked together so as to produce the desired effect. One other style of working now calls for attention. Fig. 175 shows a design which will produce a perfectly plain face on the cloth, but at the same time a line ee will be visible running the entire length of</p>
+<p>Bacab eset ecbLesetehesahe Ses patie scehnta 1 niereacaall</p>
+<p>Beck nan SASHES MRSC</p>
+<p>Fig. 177. the piece. The cause of this will be apparent on examining the design ; the first six ends of the pattern are only interwoven with one-half the weft, that is, two picks are woven in quite plain, and the next two pass to the back of the cloth, whereas the seventh and eighth ends are interwoven with every pick, consequently those two ends</p>
+<p>Poe a eee ee ee se wet</p>
+<p>Be fftt ttt ealeem!</p>
+<p>Huet att ett seeeses is mee</p>
+<p>OO0OsoI isiele 2</p>
+<p>8 GC cs canes te tae eat tt et 3 Set {mt</p>
+<p>[fos Oett Re Patenee as ia alee it ia alee {my [my</p>
+<p>OSDS080m! fo] [ml jul fo fm ft ly fl ir ata ttt 4 me im im) jm]</p>
+<p>ORSSUS2S08ta0eee000 mL)</p>
+<p>Fat tat tet faa tae {ot (mt ae OSSe eee eeeleOsUelslsce ce eeele at eee et a atta st tat tt et tra Oooo</p>
+<p>SOS080808 808080808 eee</p>
+<p>OSOS0808_8 je eet</p>
+<p>B {aa al OOUSsa0es rl im) So ala ee ee ley</p>
+<p>{mt [wy [wl eee = ee Bes Be eal eas a t Sasi ft fm. fa</p>
+<p>= etd al Tench se ct fat tt [Tal ce [ a pee tT eee te aoe Haat jm) im \: Fig 178. having double the quantity of weft interwoven with them, show a clear line throughout the entire length of the piece, and yet the surface of the fabric appears as a perfectly plain cloth. Fig. 176 isa similar arrangement, but in this the warp instead of the weft is thrown to the back for six picks, and the seventh and eighth «picks are interwoven with all the warp, consequently the line stripe would run across the piece instead of lengthwise. By a combination of the two an immense variety of patterns may be produced in a very simple manner. Fig. 177 would produce a stripe effect, the first sixteen ends of the pattern being divided by the plain threads longitudinally, and the second half laterally. Again, in Fig. 178 the whole surface of the piece would be divided into squares, each alternate square being again subdivided in opposite directions, the “warp and weft predominating alternately ; or, we may combine the two with some other style of working, as shown in Fig. 179, where they are combined with twill. It may be advisable again at this point to remind the beginner of what was pointed out in a previous page, viz., that whenever two styles of working are combined in one pattern they should be so arranged as fo join without any imperfections being visible at the junction. If Fig. 179 be examined it will be seen that this is done simply by dividing the two plain ends and picks, and placing one on each side of what may be termed the thin portion of the cloth. In any combination it will be easy to find the best means of joining. Following out this principle of working, taking some simple design or designs as a basis, and re-arranging and combining, the designer will find little difficulty in producing an unlimited variety of patterns. All the foregoing are what are commonly known as all-over effects, that is, the design is evenly distribyted over the whole surface of the fabric. This certainly represents the great’ majority of fabrics, but what are known as set or spot figures form no inconsiderable portion, and with them we must now deal.</p>
+<p>SPOT. FIGURES, .. As has been already pointed out, set or spot figures may be produced in &amp; variety of ways; first, by the warp or weft, or both, which are forming the ground cloth; second, by extra spotting weft; third, by extra spotting warp; or fourth, by a combination of the two latter, using extra spotting warp and weft. A simple example of the first of these is given at Fig. 180, where the spot is formed by the weft, the ground being a perfectly plain cloth. On the back of the cloth a similar spot would be formed by the warp, therefore in this class of spots it is merely a question of leaving down the warp if a weft spot is to be formed on the face, or raising it if a warp spot is to be formed. Fig. 181 is a spot figure in which both the warp and weft of the ground cloth are made to form part of the figure, the black representing the weft, and the shaded squares the warp. The figures may be placed at any convenient distance apart, and the ground may be plain, twill, or any other -working suitable to the nature of the fabric. Whatever may be the working of the ground, it has only to be marked upon paper in addition to the spot,*and so reproduced upon the fabric. Then so far as this class of figuring goes little more need be said, because it is merely. an adaptation of the style of working with which we have been dealing, the figures assuming a definite form, and confined within a certain space. But this applies not only to small spots,gbut also to the more general principles of figuring. Very large and elaborate figures may be produced either with weft or warp, or both; in fact, the whole surface of the fabric may. be covered with figuring exactly upon the same iat ial iat ial ie a ee08. 808 eta ean ele aeelececas jm] fol fol fel</p>
+<p>{my {a</p>
+<p>Gececeeee</p>
+<p>[ial fal]</p>
+<p>al al ea a</p>
+<p>Fig. 180. principle. When the weft or warp is not forming figures, they may be interweaving, so as to form plain or ground cloth. Then another question arises now. If there be too much figuring on the cloth, and the figure is formed by the ground weft or warp, or both, the distance over which the figure extends, or the number of threads over or under which the weft or warp passes, may represent</p>
+<p>JOOOOE0ooA eROo0 so much loose material, and so give a looseness to the fabric which would be seriously detrimental to it. In that case it becomes necessary to introduce what are termed binding threads at certain irttervals in the figure. If the design be of a floral character, or simple leaves, this is comparatively easy, for then the binding threads may be made to form the stems or veins of the figure. Where this is not feasible it may be frequently effected by introducing 4 little shading in the form of twill or other working, or, where it is absolutely necessary to preserve the flat unbroken appearance of the figure, then the satin working may be resorted to. In all cases the designer must be guided by the nature of his cloth, and the purpose to which it is to be applied, and make his design subservient to these considerations.</p>
+<p>Another system is frequently adopted, which is suitable for either spots or more elaborate figuring, that is, allowing the warp and weft to exchange places with each other, and preserving the same working, whether it be twill, satin, or otherwise, both in figure and ground. An example of this .is shown at Fig. 182, where the ground is represented as five-thread satin, with the warp predominating, and a portion of the spot also as five-thread satin, but with weft predominating on the face ; the other portion of the spot being a five-end twill, for the purpose of producing a kind of shaded effect. The two examples here given, Figs. 181 and 182, would require to be placed at suitable distances apart upon the fabric, to give effect to them. This distance may be varied at will, or to suit the nature of the cloth. The order of arrangement may also be considerably varied, that is, the figures made to assume various positions or placed at varying distances from each other, or we may go away out of the region of mere spot figuring and deal with more elaborate effects; in fact we may figure to as great an extent as we please. It might be as well at this point to call the student’s attention to damask weaving, which is merely an extension of the principle of figuring shown in Fig. 182. If he will examine a piece of damask cloth he will find that to whatever extent the figure may be carried, or however large the figures may be on the fabrics, there is no looseness, the fabrics is equally firm throughout. This arises from the simple fact that when the figuring takes place, the warp and weft merely change places, If the groung of the fabric is a satin showing a predominance of warp on the face, the figuring is also a satin, but showing a predominance of weft on the face. This class of figuring, or rather this style of working, is a most useful one, more especially when applied to fabrics where firmness</p>
+<p>A OOS OODOsO0DosCOOosoooosoconEsooo ae ane tmtate att aaron [ia] Seen! ise. ses</p>
+<p>Piaaaiel COCR soo 0OsOc! ee ee later ‘aiaetal fal</p>
+<p>(ela asta SCCECeooe ae eee isaiatet imal {a at?</p>
+<p>OOO IEC ae OUE OOOO a eet aaa!</p>
+<p>ta OmgOOU0e0) {am mOCOO</p>
+<p>Bes ssae Sees eee ls coo mel ist oOoCoso000</p>
+<p>COC os CODCEO</p>
+<p>Doc</p>
+<p>COODOSCH!</p>
+<p>OBC jaja _[ejnjal</p>
+<p>E@Co00 aceooeD nae</p>
+<p>[el le</p>
+<p>OoosCCoom a al</p>
+<p>Lat bane com tag tices a ete eee bas Pacecr tatata penccre a it ie te coer oc aeons fee ote moo ieee ney SECcecoaoo</p>
+<p>Fig. 182. of texture must be preserved, because no matter what amount of figure may be introduced the cloth is in no way deteriorated, but preserves its firmness, and, consequently its useful wearing qualities to the fullest extent. This style of working, although as has been shown a. most ‘serviceable one, is not of course adapted for every class of fabric, but only in fact for fabrics of a very fine or heavy character. The ground, being worked generally as a satin, necessitates the introduction of a considerable quantity pf material to give the cloth sufficient firmness; it could, therefore, only be used to advantage where a large quantity of fine material is used in the formation of the fabric, or where a very heavy fabric is desired. It would, therefore, remain for the designer to select the style of working which will be most suitable to the nature of the material which he is using. - The style and arrangement of his designs must’ also be governed by similar considerations, But this subject will be more fully dealt with under the head of designing for Jacquards, to which it more properly belongs, the object at present being to point out the various systems of arrangement and combination.</p>
+<p>Then these three figures represent the principle of</p>
+<p>Osage)</p>
+<p>gases</p>
+<p>Oseso</p>
+<p>Fig. 183. spotting or figuring with.the same warp and weft as form the ground cloth. Spotting with extra warp or weft, or both, will require a totally different arrangement upon paper to those. We will suppose that it is desired to produce the small spot, Fig. 183, with extra coloured weft upon a perfectly plain fabric; then the arrangement of the design will be as shown at Fig. 184, the picks marked a being the spotting picks, and the rest the ground picks, .which will be seen to form a plain fabric, the spotting picks passing over sufficient threads to form the desired pattern, as shown by the shaded squares, and then passing to the back of the cloth for a certain distance, and again coming to the face to form the next spot.</p>
+<p>Another question now arises in connection with these spots. Very frequently they are woven with healds, and with a small number of healds a great variety Of patterns may be produced, by a careful arrangement of the draughts. For this design eight healds would be required, the draught being shown over the design, the first and second healds. being required for the ground cloth, the next three for the first spot, and the last three for the second spot. The working design, or that which shows the order of raising the healds, is given at Fig. 185. But with a similar number of healds, much more extensive and elaborate designs might be produced quite easily. Then in spotting with extra weft, only one thing is required to be observed, that the spotting weft passes over only as</p>
+<p>IOC JoOoOeocL</p>
+<p>DOEIC jsieialslalsis Omsoeoso</p>
+<p>OO 308) IOOORot SCORUSOS aol MOOR 00 eele0leo ele OOOO) a aUQOUJI08B at eee OoO8) SO0sCaOs</p>
+<p>S008 8080e0s0s0e ancooosss</p>
+<p>S08080808.s0s08080 CagOglad raat tet aQOoDocjoss</p>
+<p>OE eed SCOsSCaO</p>
+<p>S0a080s080808080s OssO0aUa aQQQOU0OO0 IDES SSa2e000 @aDoosR2o00 im Salata etalestertttmtutete TT for (of a0DQOROR0000088#0000 OOosss00)</p>
+<p>S0S08080508 0808080 BOUBDEC</p>
+<p>OSOS080S80808080/808 anes</p>
+<p>@Q0@ SS 000000 DEDUO Fig. 18 ra fet fet steer ee ug. 5.</p>
+<p>tata tat re fala] eine [ms]</p>
+<p>S0a080808 88 fatty a0O0@@e@nooouooooood</p>
+<p>Fig. 184. many threads as are required to form the pattern, and then goes to the back of the cloth, where it may be dealt with in such manner as may be desirable, either by binding to the cloth or cutting off; the method of dealing with this will be shown at a later period.</p>
+<p>In spotting with extra warp, a similar arrangement is required as in spotting with weft. Fig. 186 is the design for a warp spot, the figure being the same as that in Fig. 184. In this case the ground weaves on as in an ordinary plain piece, the spotting warp being drawn through separatg healds and raised or depressed as desired, to form the figure* The draught is shown over the design, and the working plan at Fig. 187. In this case it will be noticed that although the same kind of spot is produced as in Fig. 184, yet only six healds are required to produce the pattern. If the two designs be examined, it will be found.that the healds which are used to produce the spot in Fig. 184 have also to assist in forming the ground, whereas in Fig. 186 the spotting healds work only the spotting threads, nNonooo Siecisisieiisieeisls seeacetes cia sasisisiis as iQ</p>
+<p>Besa 1)</p>
+<p>Sisicieieicis Inia oe OsQ tale ialostaieta fasta ae</p>
+<p>{len DOsS000s800I ae ee lim fate (mtu ele fate BOO008 e000) eens eae OOS) O80</p>
+<p>ODS000S0D0S0DSs200 BOC</p>
+<p>O08 eee Tel tel Ol</p>
+<p>BOULEU0UEUDUSE 28kO BO</p>
+<p>OOsoO00atO fa ee eta Og0OD000 fatal retmteie sOOOsO00s000 SO0BRO</p>
+<p>DOSODOBDOOSLUDOEDOUEO Om88OD)</p>
+<p>eee ee ee BO08</p>
+<p>OOSOUCEOODBEODOSO0O! OBO</p>
+<p>BOURSs0SsS000E800UE000 Booo</p>
+<p>CESS 0#es0ee000sc00oso</p>
+<p>Beeeceecerecececee |||: 187 gQ00so000so0008000E8000</p>
+<p>Fig. 186. and take no part in forming the ground, consequently there is more scope for producing a variety of figures upon a small number of healds when the spot is worked in the warp than when it is produced by the weft.</p>
+<p>We have now only to deal with figures produced by extra warp and weft, or a combination of the two foregoing. Fig. 188 is a design which is intended to be so produced, the shaded squares representing the warp, and - the dots the weft. The arrangement of the design for this upon a plain ground is shown at Fig. 189, whgre the warp and weft spotting are represented as in*Fig. 188, _ the draught for working. upon healds being given immediately over the design, and the working plan at Fig. 190. It will be observed that in this case I have marked clearly the healds which are intended for the ground, those which form the ground under the spot, and those which work the spotting threads only, both in the draught and the working plan, so that the student may be able to follow them more readily.</p>
+<p>It will be observed of the arrangement of this draught, that being a combination of the two principles of spotting already dealt with, two sets of extra healds are required, _viz., that which works the ground under the spot, and that which works the spotting warp, two healds working the ordinary plain ground as in the previous cases, An examination of the design will make the necessity for this arrangement quite clear. The spotting warp must of necessity have special healds to work it, and the ground threads which come under the weft portion of the spot, although in the actual interweaving working exactly like the rest of the ground, must be so arranged that they can be depressed in the order desired for the spotting weft to pass over; consequently the warp must be drawn through special healds to enable this to be done. In fact, this spot being a combination of the two principles shown at Figs. 184 and 186, the arrangement of working is in every respect a combination of the two. Then with respect to the figure itself. If Fig. 188 be examined, it will be seen that where the weft and warp cross each other, they are made to interweave as plain cloth; and in Fig. 189, it will be seen that the same arrangement is preserved. This is produced by the simple raising or depressing of the spotting warp when the spotting weft is being thrown in. In fact, the extra warp and weft, at the pojgt where they interweave with each other, form a cloth quite apart from the ground cloth, but this will be more apparent to the student after reading the next chapter, on double cloth. °</p>
+<p>There is one apparent discrepancy between the spot as shown at Fig. 188 and Fig. 189. In the former it is represented as occupying nine ends and nine picks; in the latter as occupying eleven each way. In Fig. 188 it will be found that the weft portion extends for three ends on each side beyond the warp portion, and in the’ same manner the warp extends three picks above and</p>
+<p>3 1oooooK jooOB8odK</p>
+<p>8, InGowot IFIQOGEIL a JOO SOSC INOoOaL</p>
+<p>“ SOIOOEH OoOoooasoao</p>
+<p>28 oo EIOOOe0oeo0o</p>
+<p>85 “f al MOOVOOOSOO00 ae OOgc aici OSS és cteiaiala ra i OOo</p>
+<p>8 DOUOSOOEODOOROOOL I IC</p>
+<p>Bea eee se ceaaaces He</p>
+<p>L eieeseeseeeslsmcscie OOOO lalcolm</p>
+<p>2 Os808US000E8UUEU aa hatte T fa]</p>
+<p>3 tte tlt Latta ia ealjOnluas a0 pee OsOs08C Ta estat tet at</p>
+<p>NOOO DOOD OUDRDIOSE ESHA</p>
+<p>BOS0800800) fatten fatoven ref ete teatcs tent</p>
+<p>QUQDOODROODOODOUOLODE ESS rIE BOBO da ta ea anf iteat fenton</p>
+<p>OOOOO000R One OU BUM MOL</p>
+<p>SUSOS0U0S0OOS0S080 Sli SLSeleeeleoe mow Se LimL) ea a haat OOS aCiLi alate la Ly sls Pe eit</p>
+<p>[fia fa ala {oy lm OO0sOOI</p>
+<p>Ceo smaeL! aa fetta [| lotta ies reste aarp ref Omoao fe) fe) fe) Ce) Le) ed fe) 0 BS eeOueeO Fata tesa toe at fata fpjolfofolol:;|o} HOOU00 eee</p>
+<p>Sleselwe sm tetitretea tote ep [| eee te WO fed ell ated al</p>
+<p>20M ew Oss 0s00s00UsUs el ey fat tat a DO i)</p>
+<p>[ {mje fle mos OS0O0s000e</p>
+<p>Osooom eUausoso0oOEoO [a]</p>
+<p>Fig. 189 below the weft. The same thing occurs in Fig. 189, and it will be observed that between each spotting warp thread one ground thread is introduced, and between each spotting pick one ground pick; and as these are introduced for the purpose of making the ground cl8th continuous and perfect, they have no effect upon the size of the figure, consequently the figure must pass over them as though they were extra threads and picksg</p>
+<p>' There is but one other matter to which the student's attention need be called in connection with spotting, viz., binding the loose material at the back.</p>
+<p>It frequently happens that the spots are so far apart that the loose warp or weft at the back requires to be bound to the cloth or cut off. Under the head of double cloth this binding will be dealt with fully, so that nothing need be said upon the subject here, more than to call the student’s attention to it. Very frequently spot figures are woven by what are known as swivel looms, that is, looms where there are a series of small shuttles for the purpose of weaving in the spots, quite separate and apart</p>
+<p>OmmosoEso00os</p>
+<p>DeEcCs000s0s0s0s8000800 eCelU0BOUBOSDSOlECUCEo aOR OU3sO0S0sDEOosolosO</p>
+<p>Os02 800 S0s0sUSOCOZOOe</p>
+<p>S200 oOsCU0EC!</p>
+<p>Oa00B00m:</p>
+<p>BOLL!</p>
+<p>See laSRe</p>
+<p>Os00CEU!</p>
+<p>OS0@8GI01 e0800 fal ia</p>
+<p>_—_— oO ee</p>
+<p>Ground. Ground Spotting.</p>
+<p>under spot</p>
+<p>Fig. 190. from the ground shuttle, and by this means the loose material at the back is entirely obviated, except the single thread, which having completed one figure passes to the next; but in this case the arrangement of the design will be precisely the same as for ordinary spots, the whole difference being simply the mechanical arrangement of the shuttles. e The few examples given here embrace all the principles of spot weaving, but they are capable of an infinite extension and variety of arrangement; each of the four syste may be used separately or combined, and the “most beautiful and elaborate effects produced,</p>
+<p>DOUBLE CLOTH, Double cloth is a branch of fancy weaving which is</p>
+<p><em>Scan pages 162–223 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Practical_Treatise_on_Weaving_and_Designing_o.../nid=2556116">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="beating-up-of-the-weft.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. BEATING UP OF THE WEFT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. BEATING UP OF THE WEFT
+</div>
+</div>
+</a>
+<a href="double-cloth.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. DOUBLE CLOTH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. DOUBLE CLOTH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
