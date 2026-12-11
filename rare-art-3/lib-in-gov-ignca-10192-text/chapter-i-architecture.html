@@ -1,0 +1,573 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-in-gov-ignca-10192-text/chapter-i-architecture.html">
+<link rel="prev" href="book-two.html">
+<link rel="next" href="chapter-ii-sculpture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. CHAPTER I. ARCHITECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-chapter-i-architecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. CHAPTER I. ARCHITECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hellenism in ancient India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK TWO
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. CHAPTER I. ARCHITECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-i-architecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. CHAPTER I. ARCHITECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-chapter-i-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CHAPTER I. ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II. SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-painting.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III. PAINTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-coinage.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV. COINAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK THREE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER V. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-mathematics.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VI. MATHEMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VII. MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-art-of-writing.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VIII. ART OF WRITING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER IX. LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER X. DRAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XI. RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XII. PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIII. MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-fables-and-folk-lore.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XIV. FABLES AND FOLK-LORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-chapter-i-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CHAPTER I. ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-chapter-i-architecture">Chapter 2: CHAPTER I. ARCHITECTURE<a class="headerlink" href="#chapter-2-chapter-i-architecture" title="Permanent link">&para;</a></h1>
+<h2 id="21-chapter-i-architecture">2.1 CHAPTER I. ARCHITECTURE<a class="headerlink" href="#21-chapter-i-architecture" title="Permanent link">&para;</a></h2>
+<p>From the Himalaya, the highest mountain range, covering with its vast glaciers an extent of territory equal to the length _ of Scandinavia, there slopes down in grand terraces a land » which projecting southwards in a compact mass, stretched its if _ tapering point far into the Indian Ocean. The great peninsula, ae which from its northern boundary to its most southern A: headland, Cape Comorin, occupies an extent as great as that ///from the shores of the Baltic to the most southern Cape of » Greece, was predestined by its natural position for an exclusive civilisation, separated from the northern countries it by the rocky walls of the Himalaya and enclosed towards</p>
+<p>West and East by the mighty streams of the Indus and the</p>
+<p>Brahmaputra. This immense territory of Hither India is compressed in a continental mass, only divided by a rich net-work of rivers. Among these is the most important stream of the Ganges, which with its tributary, the Jamuna, rushes down from the ice-fields of the Himalaya and flowing in one united stream from the Prayaga (Allahabad), empties its waters by hundred mouths into the Bay of Bengal. As everywhere else in the earliest history of mankind, so also in India a higher development of civilisation followed the course of mighty streams. The ancient glory of the Hindu Empire first flourished in the land enclosed by the two sacred rivers, the Ganges and the Jamuna. Here stood the magnificent capitals of the Hindu rulers, Hastinapur, Indraprastha and Mathura and further down the Ganges, Palibothra—preat cities, whose size, wealth and magnificence were extolled in the old Indian epics. Nor ought this to excite our wonder ; since the earliest ages, the nature of the Jand produced a civilisation of rare abundance and splendour. No country in the world displays such luxuriant productivensss, combining in the north, in Hindusthan proper, the natural phenomena of all the zones from the eternal ice and scanty vegetation of the glacier world, to the exuberant undergrowth and majestic palms of the tropics. Under the glaring tropical sun, the moist soil becomes fertile beyond imagination, producing for man, in. lavish abundance, all that he needs for life. But it also subdues the mind with the overwhelming force of its fecundity, It could not have been otherwise than that the exuberance of tropical nature should have captivated the mind of man, stirring up his imagination, filling it with brilliant pictures and fostering in him-a love of contemplation and luxurious ease. With this were blended in the Indian character, a deep delight in the contemplation of the secrets of nature and enthusiastic devotion to the native soil and a leaning towards subtle speculation, The old poems of the people with their poetic charm exhibit the first of these traits; indeed the tender enthusiasm for nature exhibited in) Kalidasa's Sakuntala betrays a deep sympathy rarely known to the other nations of antiquity... The Hindus however afford another illustration of the general truth. that the original character of a people acquires: fixed traits in consequence of the peculiarities: of climate and the unceasing correlation between nature and the mind, Instead of an impulse to a practical activity, there early appears a powerful bent towards the investigation of the spiritual life, in thought as well as in action. It is owing to this reason, that the ancient Indians did not turn their attention to the development of merely material things, in the earlier stages of their history,</p>
+<p>“ With the victorious advancement of Buddhism", writes Professor Libke in his “Geschichte der Plastik”, “monumental art-creations seem to have begun in India." So far as enquiry has yet ascertained, there is nothing to confirm the belief that so long prevailed, as to the extreme antiquity of the existing Indian monuments. The splendid descriptions of palaces and temples in the old epics, the Ramayana and the Mahabharata, which are cited in proof of the great antiquity of Indian Architecture, may be considered as interpolations at a much later period of culture; but when they are considered as real they point to slight and temporary structures, gorgeous with colour and polished metal and adorned with stuffs (ef.the description of the palace of King Asoka at Pataliputra by the Greek writers). Indian architectural art seems, therefore, to have really begun with the rise of Buddhism, and from the very first to have displayed a type of its own, in its magnificent monuments, This style was subsequently adopted by Brahminism and aided by more luxurious wealth and brilliant imagination, produced wonderful results. Even when India owing to its political weakness, submitted to the powerful inroads of the Muhammedans, when the old Brahminical cities vanished to make room for the new capitals of the conquerors, the Hindu people retained with their ancient religion, their native style of architecture, and later, in modern times, this architecture underwent a revival, which was in no wise behind that of the earlier ages.</p>
+<p>It is true that the Hindus were in possession of numerous treatises on Architecture, Sculpture etc., which were collectively called Silpa-Sastra, but unfortunately few traces of them now remain. ‘There appear to have been according to some, 32 and according to others, 64 standard treatises on the above mentioned arts; but of these, except some scattered fragments, which are occasionally to be met with among the artists themselves, nothing but the titles of the works are now penerally known to the learned. Some fragmentary remains of the treatises, entitled Manasfira, Maydmata, Casyapa, Vayeghanasa, Sacaladhikara, Sanatkumdra, Pancharatram and others are still occasionally, though rarely to be met with in Southern India. Mutilated as they invariably are in many important portions, almost every line of them is not only disfigured by gross errors but the technical terms antl memorial verses are little understood either by the artists or the scholars of the present day.</p>
+<p>Now, the monuments of India may be divided into two classes, excavated and constructed ; the former being that wherein a building has been hollowed, or as it were, quarried out of the rock; the latter, that built of different and separate sorts of materials, wpon a regular plan, as may be seen in the buildings improperly called pagodas, which ornament the enclosures of sacred edifices of which they are component parts, Of the first sort are the caves of Elephanta and Ellora, which are hollowed out of hard and compact granite. Again, as Daniell observes : Painting and Sculpture are not only intimately connected with Architecture on account of the embellishments they are capable of affording it, but are. handmaids at her service in that it depends upon them for taste, the principles of beauty, the laws of proportion, the preservation of character and various other respects. Nature in one sense ig the model upon which architecture is founded ; not as subject of imitation but as presenting for imitation, principles of harmony, proportion, effect and beauty, for which the arts are generally indebted to nature. We think it was Madame du Stel who said that Architecture was frozen music, Now in Architecture, as in other arts, there is a sensible imitation of nature, and by a study of her mode of operating, it may be tempered and modified, so as to give it the power of language and the sublimity of poetry. In respect of the connection of this art with Sculpture little need be said; in a material light, an Architecture is but a sculptured production, and its beauty in every country is in exact ratio with the skill which is exhibited in the use of the chisel. Facts also prove that as is the state of Architecture in a country, so is that of the other Arts.</p>
+<p>Man is naturally prone to imitate and is mainly stimulated to exertion by his capacities for this purpose. The desire of imitation is the exciting cause which directly contributed to the invention of each of the arts, Nature, in some shape or other, forms the object of imitation. Imitation, however, is merely the source of art; it is not to be regarded as the end, much less the only end of art. In the invention of each art, two things are required: an accident or necessity to produce or call forth the invention of the art or the practical pursuit on which it is grafted, and a capacity of mind to take advantage of the circumstances. But utility ordinarily precedes ornament in all inventions; it is the parent, and Nature, the refiner and perfecter of the discovery. Thus in the case of Architecture in India, the different arders are said to have been invented from the imitation of natural structures. The Hindu orders consisted mainly, of four principal parts viz. the upapitha or pedestal, the alisthdna or base, the sfambhe or pillar and the prasfara or entablature. These several members of the order have also been subdivided into various inferior parts which are curiously compared to the several parts of the human body, and in all of which, a striking similarity may be perceived between the Indian and Greek systems. Let us consider only the several mouldings which enter into the composition of pedestal bases, They are: (a) Updna (6) Campa (c) Gald, cantha. griva or candhara (d) Uttara (e) Vajina (f) Prativajina (g) Pattica (h) Alinga (i) Antarita (7) Cumuda (&amp;) Padma (4) Capota etc. The moulding called Padma (lit. lotus) is supposed to resemble a petal of that flower. [This moulding forms the principal ornament of Indian Architecture], In some specimens, this moulding is placed at the bottom or base of the column and looks very much like apophyge or ogre of the Ionic or Corinthian orders. Sometimes it is made exactly like an ovolo of the Western architects. A capote is a section of the moulding made in the form of a pigeon's head from which it takes its name. The beak of the bird is so placed as to serve the purpose of a spout to throw off the water (vide Manasd4ra, Chapters xiii and xiv). In this respect it resembles in some measure, the Corona of the Grecian order, In the same way, Vetruvius supposed that the Greeks invented the various orders of architecture to typify the different sexes and ages of mankind ; that the lonic volutes were in imitation of female curls and that the bases of pillars represented the modes of shoeing, peculiar to those times. Ina corresponding manner, on some of the Egyptian columns may be seen represented the whole plant of lotus, palm or papyrus, whose calyx flower or tuft of leaves bound together at the pinnacle, form the capital. Nearly all the flowers and leaves, peculiar to Egypt, will be found copied here, frequently exhibiting all the most delicate and minute parts, such as petals, capsules, pistils and seeds ; not only the shape but the colour of these leaves and flowers has been faithfully portrayed (vide Perrot and Chipiez, “History of Ancient</p>
+<p>\: : Eeyptian Art"), Belzoni moreover conjectures that the shape of the rocks in the plains near the Pyramids, which resemble so many Pyramids of various sizes, first suggested to the Egyptians, the form of Pyramids themselves, The state of fame, spiral and pointing upwards, is also supposed by some Egyptologists to have constituted the model of the Pyramids.</p>
+<p>Again, in the remains of Indian temples and stupas, we at once see the original invention of the art from an imitation of natural caves and the trees of the forest; these temples not only resemble but are mainly constructed out of the former, and closely imitate the latter in their carvings and pillars. According to Hesiod, Greek temples were also first carved out of the hollow trunks of large trees in which rude images were placed. Works of art should therefore follow Nature in combining in the same object both the useful and the ornamental; in the case of trees and animals, they please us as much with their beauty as they are valued for their utility, and their strict adaptation to their appointed ends.</p>
+<p>Thus in India, the plastic arts most probably have been invented by the Indians themselves, without any foreign suggestion. The style of architecture, which had been invented and adopted, seems to bear to a certain degree resemblance to the foliage and structure of the trees which are grown there, as also to the style of the mountains and rocks, which give a peculiar character to the country, and which must have had a powerful influence in directing the taste of the people, even supposing they did not supply the original patterns for their artistic designs.</p>
+<p>But when it was discovered that there existed in the old architecture and sculpture of the Indus valley, details which must have been derived from a classical source, it was natural to suppose that the Greeks, who had followed Alexander, had been the agents of their introduction. The theory presented itself, that the Greek architects and sculptors had come to Bactria during the period when the Satraps, after Alexander, ruled at Balkh, It has been suggested that these architects worked in that region until the Greek form was more or less established ; that it had afterwards crossed the Hindukush and filtered slowly down to the Indus. In doing this, it became mixed up with native features of construction and thus produced that peculiar jumble of forms, with which we are now familiar. Sir Alexander Cunningham at first called it “Arian,” but at a later date he classed it as [ndo-Grecian; and as a form of the Corinthian capital is principally found in the remains, he called it “Indo-Corinthian", It had also received the name of “Indo-Bactrian”. In 1864, General Cunningham found at MAaliarka-Hora, near Shah-Dehri, the ancient Taxila, the base of a column formed of sandstone. This is now preserved in the Lahore Museum. No one with the slightest knowledge of the “Three Orders", could after secing this fragment doubt the existence of a classic influence of some kind, in that part of the world. Cunningham said respecting it, that “it is of very great interest as it is the first specimen of pure Greek architecture that has yet been discovered in the Punjab" (vide Arch. Sur. of India, Vol. it. p. 129). It may have been about 1870, that Dr. Leitner made excavations in the Peshawar valley, which resulted in the discovery of a considerable number of sculptures. They are now kept in the Museum of the Oriental Institute at Woking. As almost all the remains, in which the classical influence is found, are Buddhistic, Dr. Leitner gave it the title of Greco-Buddhist,—the title by which the style is now generally known among the Orientalists. Greco-Buddhist art is so called because it adopted classical forms to express Buddhist motives. It treated only Buddhist subjects, which sometimes demanded modifications even of form if they were to be in accord with the rules of the religion. Linlike what is to be seen in ancient Indian art, the Grarco- Buddhist art introduces the representation of Buddha in human shape, his prototype being Apollo and the sole addition, being a nimbus, As for the state of Bodhisattwa, it is represented by the figure of an Indian prince in all the splendour of his ornaments. It is also in the bas-reliefs of Gandhara that the figures of Buddha and the saints appear seated on a reversed lotus-bloom, the base of whose bell-shaped calyx serves for a throne, The favourite subjects, unlike those of the older Indian art, are rarely scenes from the Jatakas, but principally from the life of Buddha, and are of an edifying character.</p>
+<p>The best specimens of the Greco-Buddhist art are preserved in the Museums of Calcutta, Lahore and Peshawar, and also in the British Museum, and the Museum fir Volkerkunde at Berlin.</p>
+<p>Section Il. The Geographical distribution of the Greco-Buddhist Art. The Gandhara region. Sir M. Stein's Discaveries in Chinese Turkestan.</p>
+<p>The geographical tract, containing the remains which bear evidence of the classical influence, ought to be defined, A very few are in the Punjab and they are situated between the Indus and the Jhelum (the Hydaspes of the Greeks). Taxila, the city which Alexander first reached after crossing the Indus and which was probably visited by Apollonius of Tyana, is within this area, being represented by extensive mounds. The Manikyala Tope is About 40 miles to the south-east of Shah-Dehri ; the Balar-Tope, which is similar in architecture, is only about four miles in the north. There are also some remains in the Salt Range. The Temples in Kashmir are almost all Brahminical, but in these, Greek influences can be traced in many of the details. But the locality, which has produced most of the Graeco-Buddhist sculptures is the Peshawar valley, the ancient Gandhara—now called the Yusufzai country. The finding of the remains here has been due to the excavations, which have been carried out systematically, since 1864. But the Buddhist remains have in most cases become shapeless mounds and the spade only can reveal what isin them. From this it will be understood that there may be much yet concealed and new data may in future be discovered. The influence also exists in the Buddhist remains of Afghanistan. A form of the Corinthian order is found in almost all the Buddhist remains of the Indus valley and Afghanistan. In saying that it is Corinthian, however, it must not be supposed that it is an exact imitation of that order. The remains only show a rude copy, which has been recognised as Corinthian, and it is now accepted that they were derived from Greek models of some kind. In combining it with other forms, fragments of the order only have been introduced. Pilasters are found at times in which the mouldings of the base are classic ; in some cases the capital is added, but over this there is often placed a dwarf-pillar with the Persepolitan bell-capital. In some the friezes may be recognised as classic, while in others there is no frieze. Moreover, the Indo- Corinthian capitals used here are generally short and stumpy. (For illustrations, see V. A. Smith, “A History of Fine Art in India and Ceylon.”)</p>
+<p>One building, supposed to be a monastery, has been found at Shah-Dehri in the Peshawar valley with pillars, the capitals of which appear to have been derived from the Ionic In all the topes, where any fragments of the capitals remained, they were quasi-Corinthian. In the Kashmir and the Salt Range in the Punjab, there still remain a few temples, with columns, which have been described as Doric. The column and capital of this order are the only features which have yet been found in the very few examples that are known. The absence of the friezes in the architecture peculiar to the Dorie order, may be accounted for by the fragmentary manner in which the orders have been copied. The most famous building of this order is the Temple of Marttanda in Kashmir.</p>
+<p>At the time when Greek Kings, were ruling in the North-west and when Taxila was the foremost among the cities of that region, the plateau of Central India, north of the Vindhya range was dominated by the powerful city of Vidica, now a mere waste of desolated mounds, near the modern Bhilsa. The sole monument now standing in the ruins of Vidica isa stone Garuda Pillar, set up in honour of Vasudeva by a Greek named Heliodorus, son of Dion, who came from Taxila as an Ambassador of King Antialkidas to the Court of Bhagabhadra, King of Vidica. The inscription on the Pillar, which relates these facts was first copied by Sir John Marshall in 1909 and published during the same year in the pages of the Royal Asiatic Society's Journal. It is the first record found in India in which mention is made of a Greek King of the Punjab, In view of its unique interest and historical value, its site has been scientifically explored by Prof. D. R. Bhandarkar at the instance of His Highness the Maharaja of Gwalior. This column of Heliodorus which plainly shows traces of Greek influence is locally called Kham Baba.</p>
+<p>Excavations have also been carefully carried out in recent years under the guidance of Sir John Marshall in the Gandhara region, where the Graeco-Buddhist School flourished most,</p>
+<p>Taxila—The remains of Taxila are situated about 20 miles north-west of Rawalpindi, in a particularly pleasant and well-watered valley, with the snow ranges of Kashmir to the north and east, and the lower hills including the Margala range, completing the circle on the south and west. This position on the great trade-route, which used to connect Hindusthan with central and western India, coupled with the strength of its natural defences and constant supply of water sufficiently explains the growth of the city in early times. The foundation of Taxila indeed goes hack toa very remote age, but of the epoch before Alexander the Great we know practically nothing, beyond the fact that it was probably included in the Achemenian Empire of Persia and that it enjoyed a great reputation as a University town, famous for the Arts and Sciences of the day. The site, according to Sir John Marshall, embraces three separate cities namely, the Bir Mound to the south, which was in occupation from the earliest times say 1,500 B.C., until the close of the Maurya dominion about 180 B.C.; secondly, the city known as Sir Kap, further north, which is believed to have been founded by the Greek invaders in the first half of the second century B.C., and to have been occupied by the Greeks and their successors, the Scythians, Parthians and Kushanas, until about 7o A, D.; and thirdly, the city of Sir Sukh, still further north, to which there is reason to believe that the capital was transferred from Sir Kap by the Kushanas. Thus within four centuries, Taxila became subject to five different empires—the Macedonian, the Mauryan, the Bactrian, the Parthian and the Kushana and from these widely different civilisations, extending from Greece to western China and from the steppes of Russia to the Bay of Bengal, it must have inherited much of the culture and of the arts peculiar to each. With the decline of the Kushana power and the rise of the Imperial Guptas in the ath century A. D., the history of Taxila comes to an end. Its power and importance gradually waned and when the Chinese pilgrim, Hiuen Tsang visited the city in the 7th century, he found the state had become a dependency of Kashmir and the monuments of its former greatness were in ruins. Besides the three cities, there are scattered over the face of the country avast number of other ancient mounds and ruins, One of the most important of these is the Chir Tope on the south side of the Hathial ridge and another is a lofty mound at Jhandial, in which are the remains of a most interesting temple. The Gandhara sculptures carved at the Chir Tope, were executed mainly in the second century, during the reigns of Kanishka and his successors. These sculptures are all of good style, equal to that of any specimens which we possess in Sir Kap; the most prominent building is an apsidal temple—the largest of its kind in India—surrounded by a spacious compound and rows of chambers for the monks. The temple was erected in the early Kushana period, probably during the reign of Kujula Kadphises (in the first century A.D.) There are some small finds of importance made in this temple and its neighbourhood, which deserve to be noticed. One of these is a beautiful bronze statuette of a child, of pure Hellenistic workmanship. An earthen jar closed at the top with a silver disc and containing a large quantity of gold jewellery, a head of the Greek God Dionysius of silver repousse has also been found, Among the jewellery were several finger-rings—one with lapis lazuli entaglio, representing a Greek warrior and engraved with an early Brahmi legend. The bronze statuette is assigned by Sir John Marshall to the middle of the first century B. C., and the lapis lazuli ring, and the head of Dionysius which is the finest example of Greek work ever discovered in India, to a century earlier. Another earthen jar, which is proved to contain a small figure of winged Aphrodite executed in gold repoussé, a gold medallion, bearing the figure of a cupid and a number of jacinths cut e# cadurhon and engraved with figures of Artemis, Cupid etc., has been recovered from the same site (vide plates xvi, b, c,e; xvii, b in the Annual Report of the Archeological Survey of India, 1913-14] At Bir Mound, Sir John has recovered a number of monuments of Parthian and Kushana epochs, and by fixing their relative dates has established a series of much-needed landmarks in the history of architectural development in India. The prevailing spirit of the Parthian architecture has been found to be Hellenistic, the Indian elements being subsidiary and this architecture leaves no room for doubt, that the Parthians played a prominent part in the diffusion of classical ideas in India,</p>
+<p>The complete excavation of the temple of Jhandial in recent years (vide Annual Report of the Archeological Survey of India, 1913-14) has proved quite satisfactorily, that it is unlike any temple yet known in India and its resemblance to a Greek temple is remarkable. The ordinary Greek peripteral temple is surrounded on al! sides by a peristyle of columns, and contains a pronaos or front porch, a naos or sanctuary and at the rear an opisthodomos or back porch, known to the Romans as posticum. In some temples, such as the Parthenon at Athens or the temple of Artemis at Ephesus, there is an extra chamber between the Sanctuary and the back porch, which in the case of the Parthenon Stand was called “Parthenon” or the chamber of Athené. Now the plan of this temple at Taxila is almost practically the same. Sir John Marshall is of opinion that the details of the superstructure, including the architrave, frieze etc. were of the Tonic order and in harmony with the Icnic style of the columns, pilasters and bold mouldings round the base of the walls. Thus the Taxilian temples with lonic pillars were like all the known examples of Indo-Hellenic architecture, dedicated to the service of the Buddhist religion,</p>
+<p>In the interior of India, the most conspicuous remains of the Indo-Hellenic art but mainly sculptural, are those which have been found at Mathura (vide Chapter H.—Sculpture, sect. III.) Again, Monsieur Foucher is right when he discerns in the Sanchi sculptures more subtle indications of Hellenistic influence in certain examples of bold fore-shortening, in the clever presentations of three-quarters of face-fgure and in harmonious balancing of groups. It is indeed inconceivable that the Indian sculptors of Asoka's time should have failed to learn something from the Greek art, which was so readily accessible to them. But whatever they borrowed. they made their own, so that their work as a whole is unmistakably Indian in character and original in substance. It should also be noted that such foreign elements as are distinguishable in Sanchi and Bharut reliefs, are readily accounted for without assuming intentional imitation. @he mature art in every country is bound to assimilate to itself motifs and ideas from the foreign schools, with which directly of indirectly it comes in contact and Indian art is no exception to the rule. The columns of Asoka might have been the works of Asiatic Greeks, because Greek or semi- Greek artists were often employed in Northern India to execute such commissions ; but the sculptured columns of Asoka are widely different in style from the reliefs of Bharut and Sanchi.. Whatever exotic elements there may be in Bharut and Sanchi sculptures, these do not detract from their value as manifestations of true Indian genius, “We are no more justified”, asserts Sir John Marshall, “in calling these compositions as a whole, Hellenistic or Persian or Assyrian than we should be in calling the Palace of Knossos, Egyptian or the Palace of Mandalay, Chinese." No trace of the existence of ‘pure’ Greek architecture however, in either India proper or on the borderland, has ever been discovered; that is to say, no building yet examined, was designed upon a purely Greek plan, or with an elevation exhibiting one or the other of the Greek orders, Doric, Lonic and Corinthian. But the Indo-Hellenic architects freely used certain Greek architectural forms, columns, pilasters and capitals for decorative purposes. The Doric column is found in the late Kashmir style. The [onic column has been found in two temples on the site of Taxila, associated in one case with the coins of Azes I, who is supposed to have reigned between go and 40 B.C. Growse also noted the occurrence of a “niche supported by columns with Ionic capitals” on a fragment of sculpture at Mathura, and Simpson found the plaster fragments of a capital with corner volutes of the Romano-[oniec kind in the Ahinposh Stupa, near Jelalabad, in the valley of the Kabul river (see Proc. J-A.S.B., 1879, Pp. #79). More recently, two quasi-lonic capitals have been discovered, one at Patna and the other at Samath, both of Asokan age and are said to resemble the capitals of the temple of Apollo Didymeus at Miletus. The abundance of modified Corinthian columns, pilasters and capitals in the art of Gandhara, contrasts strongly with the total lack of Doric and the extreme rarity of Tonic forms,</p>
+<p>The classic elements in the art of India have been carefully noted by M. A. Foucher in his celebrated work on “L’Art Gréco-Bouddhique du Gandhara.” “Le terrain,” the learned writer goes on, “se trouve ainsi déblayé d'un prand nombre d'eléments importants et qu'on ne saurait omettre de mentionner, mais dont l'attribution &amp; l'école grécobouddhique serait au moins contestable. Nous n’en apercevons que mieux &amp; présent ceux qui peuvent étre considérés d'emblée comme lui appartenent en propre et constituant l'apport nouveau qu'elle a introduit dans la répertoire artistique de I'Inde, Sa part d’originalité reste encore assez. belle et ne fait que gagner a une aussi stricte délimitation, Bein entendu, il s’agit d'une originalité toute relative et locale; et, quand nous parlons de certains motifs comme etant la propricté exclusive de |'art du Gandhira, c'est toujours au point de vue indigéne que nous nous placons. En réalité ce ne sont que des reproductions plus au moins fidéles d'ceuyres classiques, et nous ne songeons pas Je moins du monde A diminuer importance d'un fait auquel nos sculptures doivent le plus clair de lintérét qu’elles ont excite en Europe : mais le trait qui nous touche le plus pour I'instant est que ces rééditions étaient jusqu’alors inédites dans l'Inde. Aussi bien, dans cet art indien dont les plus anciens monuments ne remontent pas pour nous plus haut que le Te siécle avant notre ére et sont déja si fortement empreints d'influences occidentales, on peut encore soulever des questions de priorité entre les diverses écoles : mais que oserait prononcer 4 leur propos, et en donnant sa pleine valeur a ce terme, le mot “d’originalité” 7... Nous en. étions restés aux piliers indo-persans ; aux autres modéles qui sen recontrent, Cunningham propose encore, et avec non moins de raison, d'appliquer lépithtte “d'indo- Grecs,” Liidée lui etait chére qui les trois ordres helléniques avaient penétré dans le nord-ouest de |'Inde avec les Grees euxmémes, Si l'on entendait par la que des temples doriques, ioniques au corinthiens ont été construits dans le Penjab, la these serait plus que risquce et tout ce que nous avons vu plus haut de l'architecture du pays la réduirait @ néant; mais si l'on veut seulement dire que des. pilastres ou des colonnes plus au moins conformes 4 ces trois styles y ont été employés dans la décoration des edifices, l'assertion n’a plus rien gue des trés vraisemblable. A la veérité nous ne possédons au Gandhara méme de preuyes abondantes que pour lusage de l'acanthe corinthienne; mais a Taksacila Cunningham, 4 Hidda W. Simpson ont trouvé des débris d’ordre vaguement ionique ; et quant aux colonnes pseucodoriques du Kacmir, nous nimaginons pas par quel autre chemin elles lui seraient venues”.</p>
+<p>Thus in Gandhara as far north in Khotan, and in Mathura in the tmterior of India, the art of Greece makes its power felt, We know how immense that power has been as a living influence through centuries of European art, and we may be tempted to ascribe to it a governing influence in Asia. Yet in truth these traces that we have noticed marked the ebb of a receding tide. In 323 B.C., Alexander died in Babylon. He had carried the arts and civilisation of Hellas far into the East. The will of one man, whose magnificent ambition was to conquer the whole world for the mind even more than to possess its riches and dominions, had hurried with him a home-sick army, thousands of miles from its base, over deserts of burning sand, over mountains of perpetual snow into the fertile plains of India and to the beautiful shores of the Indus, But Alexander died not forty years old, and after his death the two continents shrank apart. Even his own exploits relapsed into fable, He became a hero of Romance. Even now in common opinion, he is conceived as a dazzling figure of knighterrantry in the mists of history, too remote to be more than half-believed by the ordinary people. His empire was split up into fragments, one of these fragments was Bactria - and there it has been supposed, a School of Architects and Sculptors maintained some tradition of the art of Greece, as corroborated by the traces of the Greek style still visible in the statues of Gandhara and its vicinity, But the most unexpected influence of Greco-Buddhist art, and one which was only discovered a few years ago, is that which it exercised on Central Asia, and probably through that region, on China and Japan. Excavations carried out in recent years by learned expeditions from France, Germany, England and Sweden have thrown a vivid Jight upon Buddhistic art in Chinese Turkestan and the territories immediately adjacent to the Chinese provinces of Kan-su. In the south of this country also, the art of Gandhara and subsequently that of medieval India, were transported, to be modified only by the exigencies of the plastic medium, namely clay, which the artists were obliged to employ, for quarry-stone does not exist in this region. From Khotan Buddhist art penetrated farther to the northwest towards the oasis of Kashgar and beyond to Tamchuk (to the north-east of Maralbashi), where have been discovered sculptures of the pure Indian type. More to the north, near the town of Kucha, numerous frescoes have been found in underground buildings, the subjects and execution of which are Indian with traces of Iranian and Chinese influences, To the east of Kucha, in the marshy regions of Lake Lob- Nor, other frescoes have been noted by the learned traveller, Sir Aurel Stein—very remarkable and closely akin in style to the works of Hellenistic art. Finally, outside Turkestan, but quite near to its frontier at Tun-huang, the “Grotto of the Thousand Buddhas,” visited by Sir Mare A, Stein and M. Pelliot, has supplied us with several specimens of Buddhist art dating from the sixth to the tenth centuries, which present a very remarkable mixture of Indian, Chinese, Persian and Tibetan styles.</p>
+<p>SECTION ITI. The Age of the Greco-Buddhistic School. [5 the Influence traceable to</p>
+<p>Indian Art, Greek or Roman?</p>
+<p>Reparding the age of the Graco-Buddhistic School, Sir Alexander Cunningham said, “As to those specimens of the Indo-Grecian Architecture and Sculpture, my belief is that the great mass of them belong to the most flourishing period of the Indo-Scythian rule under Kanishka and his immediate successors or about 80 B.C. to 100 A.D.” (vide Archzxological Survey, Vol. V,p vi). In the same volume, he remarked, “As the different styles of Greek Architecture must certainly have been introduced into the Kabul valley and the district lying along the Indus as early as B.C. 200, it is a source of much disappointment to me that no specimen of Indo-Grecian architecture has yet been discovered to which can assign an earlier date than about So B.C." (Thid, p. 189). To this he added that “this style so far as I can judse must belong to the most flourishing centuries of Indo-Scythian rule from B.C. soto A.D. 150.” Sir Alexander was led to these conclusions partly by inscriptions and partly by coins, for he asserted in the case of the sculptures, “That they are not of later date than 150 A.D, 1 infer from the use of Arian letter only as mason's marks, as it would appear from the testimony of both coins and inscriptions that the Arian alphabet fell into disuse shortly after A. D. 100, when it was supplanted by the Indian alphabet.” (Ibid, pp. 187-138). Dr. Fergusson was inclined to believe that the style continued toa much later date. He said, “the erection of the topes in Gandhara was spread pretty evenly over the whole time that elapsed from the Christian era till Buddhism ceased to be the religion of the country in the 7th or 8th century A. D., and that the most flourishing period was about the year A. D. 400, when Fa Hian visited the country” (see Indian and Eastern Architecture, p 181). We need not be astonished if there is a wide divergence of opinion, regarding the extreme limits of the age in which the Gandhara School flourished. Appended is the table, which clearly illustrates the differences of opinion among the various scholars :-—</p>
+<p>Extreme Duration. Flourishing</p>
+<p>Period, M.E. Sénart ats t EC. to 200 A.D, 100 to 150 A.D. Sir. George Birdwood 200 , to7oo , «4. ree Sir. Alexander 80 , to500 ,. 970 fo Ego,</p>
+<p>Cunningham Mr. W. Simpson ... ay rea 100 to 273, Mr, Vincent A. Smith, 1 , toGoo , 200to 350. Dr. James Fergusson 100 , toso0o , jooto 550 M. J. Deniker 100 A. D. to goo A. D. ... eA 2</p>
+<p>The inevitable conclusion, which may be derived from all these opinions, is that in the north-west of India, the local art received the classical influence in the first century B. C. The most ancient coinage, to which the Greek influence may be ascribed, dates also from the reign of King Azes whom we know to have milled in the last decade of the first century B. C, and it is to be observed that the coins of that prince have been found in ruins near Taxila, where there are also vestiges of more ancient Buddhistic architecture.</p>
+<p>The influence of Greek art, as it existed in the Yusufzai country, was very marked from the first and second centuries B. C. to about the second and third centuries A. D. Though various writers have propounded diverse theoretical dates, yet it is undeniable that the classical influence generally manifested itself between the second century B.C. and the third century, A. D. and that the most flourishing</p>
+<p>Hit! fy</p>
+<p>Li 192 period preceded the reigns of the great Kushana rulers, Kanishka and his successors. [Here we wish briefly to note _ the special interest which attaches to the Besnagar pillar. It was set up, as may be remembered, by one Heliodorus who calls himself a Greek ambassador from King “Antialkidas to King Bhagabhadra.” It clearly shows in what manner, about the middle of the second century B. C. Greek influence could penetrate from the Greco-Bactrian kingdom in the north-west to the Hindu states of Central India. lt is the earliest known architectural monument, in the interior of India, of the contact between the two great civilisations of Asia and Europe.)</p>
+<p>But whatever influence, Hellenism had exercised on Indian Art, was practically exhausted by 400 A. D. After that date the traces of Hellenistic ideas are too trifling to be worth mentioning. The medieval Brahminical and Buddhistic Schools have nothing in common with Greek art, and the strange artistic forms introduced by the Muhammedan Conquerors at the beginning of the thirteenth century A. D. were equally alien to Hellenic feeling, From the fifth century, the Art of India, stood or fell on its own merits without reference to Hellenic standards. The medieval Hindu revival and the advance of Islam in a large part synchronise; both involved a revolt against Hellenic ideas and a reversion to ancient Asiatic models—a “renaissance aux depens des influences helleniques.”</p>
+<p>The theory, held up to the present, has been that the influence originated from Bactria, where a Greek government was established on the conquest of Seleucus Nikator, with Balkh as its capital. A large and important city, which was the seat of the government, no doubt would attract artists who would remain permanently in such a place. So far have evidence the Greek artists, or at least artists familiar with Greek art, did exist in Bactria, for the coins of early rulers afford evidence of this. The coins struck by Euthydemus, Demetrius and Eukratides may be taken as examples (vide Gardner, “Catalogue of Coins of Greek and Scythic Kings”), The art upon these is not only after the Greek manner, but they have also Greek inscriptions and Greek deities represented upon them. The theory suggests itself that if the Greeks came to that region capable of producing coins, there might also have been others who were architects or builders as well as sculptors. This Bactrian Dynasty is supposed to have continued for a century and a half, when it was swept away by a Scythian or a Mongol horde, known as the Yue-chi ; but a hundred and fifty years would be quite sufficient for the introduction of new forms, in architecture and sculpture, as well as for establishing them as @ permanent style. Being once established, the supposition is, that the style in course of time found its way into Afghanistan. We have authentic evidence of the celebrity in which Bactrian architecture had been held at an early period from the Chinese pilgrim, Hiouen Tsang, when in the south of India, at a place supposed to be Amaravati, he describes a monastery as follows : “un ancien roi de ce royaume I'avait construit en Phonneur du Buddha et y avait déployé toute la magnificence des palais de Ta-hia (de la Bactriane)" (Vieet Voyages de Hiouen Thsang par Julien Burnouf). Although the passage does not indicate in the slightest, what the style was) yet it is clear that the architecture of Bactria was known as far as South India for its “magnificence.”</p>
+<p>In these views on the subject, the Greek origin is assumed, but later on doubts arose and for sometime past the question hadi been : Is the influence Greek or Roman? Dr. Fergusson said, “Among Indian antiquaries, there are two different views as to the age of sculptures found in or near the valleys of the Indus, regarding either of which a great deal may be urged with a considerable degree of plausibility. The first is, that the Bactrian Greeks carried with them into Asia, the principles of Grecian’sculpture and the forms of Grecian architecture and either during their supremacy or after their expulsion from Bactria, established a school of classical culture in the Peshawar valley. It further assumes that when Buddhism was established there under Kanishka and his successors, it bloomed: into that rich and varied development we find exhibited in the Gandhara Sculptures and Monasteries.” This is also the view adopted by Dr. Granwedel in his “Buddhistische Kunst in Indien” and by General Conningham ; the latter however admits that, as all the sculptures are Buddhist, the earliest must be limited to the age of Kanishka, which he assumes to be between So B. C. and A. D. 100 or thereabouts. The other theory equally admits the Presence of classical element, derived from the Previous existence of the Bactrian Greeks, but spreads the development of the: classical feeling through the Buddhist art over the whole period, during which it existed in the valley, or from the first to the seventh or eighth century of the Christian era and ascribes its peculiar forms as much, if not more, to a constant communication with the West from the age of Augustus to the age of Justinian, rather than to the original seed planted by the Bactrians (vide “Indian and Eastern Architecture,” p-177). But this question has been set at rest by the weighty opinions of Dr. James Burgess, sometime Director-General of Archeology in India. He says, “whether the influence traceable in the remains in the north-west of India, is strictly to be called Greek or Roman, is a matter chiefly dependant upon the source to which we directly trace the influence and the period at which it was felt. Roman, it must be remembered, is only a later form of Greek art.” It is a noteworthy fact that Hellenism had towards the middle of the Ist century B. C., founded for itself in the West, a province of Hellenic manners and customs and had completely enslaved it. This was the Roman Empire, now coming to the fore, which offered the Greek intellect a new home with a new angle of vision. The renaissance of the 2nd century A. D. roused a widespread enthusiasm for the old culture of Greece. The imperial throne of Rome was occupied by no more a splendid representative of this movement than Hadrian, He tangibly showed his love and reverence for Hellas by completing ancient edifices and by erecting new temples. And after Caracalla had conferred the citizenship upon every subject of the Roman Empire, Hellenism again became supreme in the East. But old Greece was dead, vices and superstitions had slowly filtered into Greek life. A nation of lazzaroni physically effete, self-indulgent, without loyalty and religion, having no confidence in themselves or hope for the fature—as the Arcadian historian Polybius sorrowfully describes them—were hardly able to infuse new ideas into the art-creations of the distant oriental world, The age of the widespread realism of the Rhodian school, with its Laocoon group, of the noble products of the Attic school, as for instance, the Hera of the Ludovisi.and the Venus of Milo and of the great creations of Lysippus and Apelles had passed away, never to return. Greece proper now had no Jarge share in the production of masterpieces and the centres of intellectual activity shifted elsewhere.</p>
+<p>But it should be noted also that from “the strange jumble" of architectural forms in the remains of the Gandhara region, it is evident that no conscious effort was made to mould the forms after strict classical patterns. We find Persian, Hindu and classical details all mixed up, as if (assuming the style had not been formed previously) the directing workman had taken his hints from his varied acquaintance, here a capital from Persepolis, there a base from Western India, and from a Yavana artist, a spirited sketch of the acanthus foliage on the Corinthian capital and of decorative dentils and mutules, all of which he had utilised in his own way. To break the plain surface of a pilaster, a small panel was inserted, or often human figures m relievo were carved on it, In one of the Jamalgarhi sculptures (vide Report on Amaravati Stupa etc. p. 180), we have Persepolitan capitals on shafts, with the true Hindu water-pot base, as if copied from Nasik or Karli and supporting two arched passages, the roofs of which are panelled in a way that deserves attention as a feature of classical origin. A frieze of the “Buddhist rail-pattern” type rests on the extended abaci of two of the pillars and above all is the garlanded torus-moulding. The sculptures on this slab are strongly marked by classic freedom and indicate classic influences. In India proper, pillars either have no bases or one _ of the forms of water-jar as at Kanheri, Karli and Nasik, of the second century; and when it was tried to improve on this, as in the striking examples at Junagadh (Rep. Arch. Sur, West. Ind. vol ii, Plate xxiv), we feel that it is only hidden by ornament, akin to the Corinthian capitals of the north, Among other Gandhara sculptures we have distinct imitations of favorite Greek subjects, as forexample, in one from Sangas, which reproduces with but little variation, Leochares’s Rape of Ganymede, and the Pallas Athené in Lahore Museum (vide Grinwedel, “Buddhistische Kunst in Indien”),</p>
+<p>Section IV. The supposed Persepolitan influence : The Indianisation of the Classical motive, Troe extent of the Hellenistic influence.</p>
+<p>Before entering into the subject of the Indianisation of the classical motive, we wish to dispose of the question of the so-called Persepolitan influence upon the evolution of plastic arts in India. “The style of Architecture appropriately named Indo-Persian by Sir Alexander Cunningham” says Mr. Smith, “and obviously derived from that employed in the Achzmenian palaces of Susa and Persepolis was extensively used throughout northern and western India for several centuries before and after the Christian era." Cunningham remarked long ago that “the pillars are characterised by a bell-shaped lower capital, surmounted by an upper member formed of recumbent animals back to back, The series of examples in Northern India of pillars, more or less corresponding to this definition, begins with the monoliths of Asoka and ends with the pillar of Buddha Gupta at Eran in the Sagar District of Central Provinces which bears an inscription dated 485 A. D.” (vide Cunningham, Archzological Reports). The latest adherent to this theory of an Indo-Persian school flourishing in the valley of the Ganges, is Dr. D. B. Spooner of the Archzological Department.</p>
+<p>The great “ Hall of Columns” in the Asokan Palace at the Kumrahar site, which judging from the scanty remains as still survive, appears to Dr. D. B. Spooner, the explorer of Pataliputra, to exhibit a resemblance with the famous Hall of a Hundred Pillars at Persepolis. This outward resemblance, the learned archzologist traces still further in other features and notably in the spacing of the columns, which like the columns of Persepolis are set at a distance of 10 cubits apart. But Dr. Spooner goes still further than this; from the presence of a number of circular shafts and from the discovery too of the head of a statue in one of these shafts, he conjectures that numerous statues once stood in the hall and that the hall itself was in fact nothing more or less than a Persian ‘a/ar divided into three stories, in each of which stood Atlant statues upholding tier upon tier, the royal throne above their heads and thus typifying the subjectpeople of the monarch. Such a éa/ar is portrayed on the sculptured facade of the tomb of Darius at Persepolis and another on the portal of the “Hall of a Hundred Pillars” at Persepolis. Dr. Spooner’s view regarding the design and purpose of the Hall at Pataliputra, finds some confirmation in a clay seal recovered on the site, which depicts just such a three-storied hall as he predicates (vide his article, “The Zoroastrian Period in Indian History,” in J. R. A. S., 1915). Brilliant and attractive as these theories are, it must be borne in mind that the evidences on which they are based, are very slender and more or less untrustworthy. Acting on this vague supposition, he has, by a careful measurement, instituted a comparison between the Kumrahar site and the platform of Persepolis and has sought to prove that the general configuration of the two is surprisingly similar: for not only in its colour does the Kumrahar site resemble the platform of Persepolis but the positions occupied by the House of Xerxes and the Palace of Darius at Persepolis, are at Kumrahar marked out by conspicuous mounds which may be presumed to conceal the ruins of ancient edifices, Indeed Dr. Spooner, carried away. by enthusiasm, “to prove the palace of Chandragupta to be a base imitation of the Hall of a Hundred Pillars,” finds the likeness of the two so striking, that he is inclined to believe that the palace at Pataliputra was a direct replica of that at Persepolis and that the smal] rocky hill with a terrace and cave, which Hiouen Tsang tells us once existed south-west of the old palace, was artificially constructed by the Maurya Emperor Asoka, in imitation of the hill containing the royal tombs at Persepolis. Here again, however, it must not be forgotten that the remains of the Mauryan age are buried some 20 feet below the ground-level and that undue importance must not be attached to superficial indications of the surface, which have resulted from deposits made by floods during the last 2000 years or by débris piled up by the ruins of medieval structures. In short, Dr. Spooner's bold theory of Persepolitan origin of the Asokan palace is quite untenable Now let us see whether the monoliths of Asoka were really imitated from the Persian, as Dr. Spooner and Mr, V. A. Smith suppose them to have been. We are inclined in unison with Mr. Arun Sen of the Calcutta University, to reject their theory for the following reasons</p>
+<p>(z) Material: Asokan columns are invariably made of monolithic grey sand-stones, In Persia, on the other hand, various materials are used—a limestone of good quality, artificial stone, burnt brick, crude brick, also a kind of plaster, white and as hard as stone (vide Perrot and Chipiez, History goof Art in Persia etc. pp. 47-48).</p>
+<p>(@) Base: The Maurya columns have no base; in Persia, they invariably have that appendage, owing to the fact that the Persian structures were built from wooden models—and some stone was necessary to prevent the access of damp to the wooden columns (Perrot and Chipiez, ibid, p. 91).</p>
+<p>() Shaft: In India it is plain, round and highly polished, while in Persia there is no mention of any polish. That would not be necessary because of the coating of paint, plaster, or metal, which would be invariably added. Secondly, it is invariably fluted there. 7</p>
+<p>(d@) Abacus: The lower elements of all abaci in India are lotus, represented with extraordinary realism, Nothing like it is found in Persia, '</p>
+<p>(¢) Entablature: The Asokan entablature is almost always, Zoophorous : in Sarnath, four lions are placed in close juxtaposition. Regarding the capital from the front, we see only two lions with the backs to each other, exactly contrary to the Persian design, If the Persian artist had executed Asokan sculpture he would have carved an essentially Persian thing or at least would have betrayed his nationality by the Tepresentation of some feature characteristically Persian.</p>
+<p>The Persian influence may however be traced only in one particular class of buildings and in one particular locality, namely the Buddhist Vihara Caves of Western India.</p>
+<p>We have already seen that the Greek architectural and sculptural forms are mainly confined to the site of the ancient city of Gandhara. The boundaries of the kingdom of Gandhara, as it existed in ancient times, are known with approximate accuracy. Hiouen Tsang, the great Chinese pilgrim, who had visited India between 629-645 A. D. describes the kingdom, as extending tooo li (about 166 miles) from east to west, and 800 li (about 133 miles) from north to south, with the Indus as its boundary on the east. The great city of Purushapura, now Peshawar, was its capital (vide S. Beal, “Buddhist Records of the Ancient World"), At 4oo A. D, the earlier Chinese traveller, Fa Hian assigns the same position to the kingdom of Gandhara (ste Lepre’s Fa- Hian) The région, referred to by both Chinese pilgrims, corresponds to the tract known to the Greeks as Peukalaotis (Sans, Pushkalavati), the capital of which Occupied the site of modem Hashtnagar, } miles north of Peshawar (vide Cunningham’s Ancient Geography of India). The Gandhara territory, the situation of which has been thus defined, was the principal seat of Hellenic culture in India and from one of other part of it, nearly all the examples of Indo-Hellenic art in its most characteristic forms have radiated. Traces of the Greek teaching may however be detected in the remains at some particular localities in the northern and western India. “At Bharut, Sanchi, Buddha-Gaya, Ajanta and Amaravati,” says Mr. Smith, “proofs may be given that the local style of art was, modified by contact with that of the western world, but the evidence does not lic upon the surface.”</p>
+<p>The Gandhara and Mathura sculpture and architecture exhibit the strongest classical influence. The Greek influence at Sanchi and Bharut is much less evident. It is however true to say that the early schools are compounded of Assyrian, Persian, Hellenistic and Indian elements. Mr. Vincent Smith remarks, “The way in which Indian sculptors of the Kushana period adopted Greco-Roman fashions and mixed them up with the familiar Persian forms may be compared with the modern practice of mingling European and Asiatic designs without much regard to congruity, The fact that the Indo-Corinthian pillars and pilasters were used much in the same way as they are in many modern European buildings for decorative purposes and applied to buildings of Indian design and not as members of an order in the technical sense is clearly proved by the manner in which the Indo- Persian and Indo-Corinthian forms are employed together. In comparing the dimensions of the pillars in the famous choragic monument of I ysicrates at Athens (B. C. 334) with the structural pillar found in the Gandhara buildings, Cunningham had come to the conclusion that the Indian examples differed from the Greek standard “solely in giving an inward slope to the perpendicular narrow fillet which separates the scotia and the torus.” The remains of structural Indo-Corinthian capitals found chiefly at Jamalgarhi and Takhti-Bahi are numerous.” (History of Fine Art in India and Ceylon).</p>
+<p>We shall now see how Greek “motives” were Indianised. The earliest Indian example of “motive” is the Bharut draped figure of the Yakshi Chanda. That may be dated about 300 %. C. (vide Griinwedel, The Stupa of Bharut in Bud. Kunst}, The lady also appears on the Sanchi gateways and in Gandharan art, over and over again, with many variations Slightly modified, she becomes Maya, the mother of Buddha} in the nativity scene. In Greek art, the motive occurs in the fourth century B. C. @ century or two before jts first appearance in India at Bharut, and so the pro-Hellenists ascribe an intentional borrowing of the motive from the West. According to them the Hellenistic artists transported the motive to Egypt where by reason of contact with the native Egyptian sensual notions, its treatment acquired a lascivious tinge, agreeing strangely with the Mathura presentation, the nude figure however, in Egypt being often male instead of female (vide V. A. Smith, Ibid, p. 382). For though it is true, that in the existing treatises on Hindu architecture, ¢. f. Manasara, Casyapa, Panchardtram, Vayghdinasa etc, no mention is made of anything like a substitution of human figures for columns to support the entablature, yet these direct that the shafts should be adorned with the figures of demons and animals, and various examples are to be met with, in which human figures as well as representations of animals are employed in bold relief in the size of pillars, temples and porticoes but by no means like those found in Grecian architecture. The antiquity of its invention in India is not yet determined tin spite of the positive assertions of a Greek origin by Mr. Smith on the contrary ! }, but the Grecian architects refer the origin of their Caryatides to the commemoration of their captivity of Carian women, while others assert that they were derived from the Egyptian source,</p>
+<p>Monsieur Strzygowski of the Imperial University of Vienna gives the name of Copto-Alexandrian to the mixed and mongrel art produced by the intermingling of Coptic and Hellenic ideas. The most striking illustration of the close resemblance between the Mathura representation of the Woman and Tree motive and the Copto-Alexandrian form, is found ina most unexpected place—the Cathedral of Aachen or Aix-la-Chapelle in Rhenish Prussia. Six remarkable ivory panels on the sides of the Cathedral pulpit have been examined in a special disquisition by M. Strzygowski, who has proved that the Aachen ivories are of Egyptian origin and should be considered as examples of the Copto-Alexandrian School. They may have reached their resting-place by way of either Ravenna, or Milan, or Marseilles (vide J, Strzygowski, “Hellenistische und Koptische Kunst in Alexandria”), “The resemblance between Mathura and Aachen figures,” again says M. Strzygowski, “is so close that it cannot be accidental : but must have a common origin, which should be sought in Syria or Asia Minor from which Egyptian Hellenistic art drew its inspiration.” The motive was variously treated in Egypt. “There is no difficulty," points out Mr. Smith, “in believing the transference of Alexandrian ideas to India either before or after the Christian era. In Asoka's time, for several centuries, intercourse between the ports of the Indian and Western world was continuous, The cupids, the birds and the beasts interspersed in the foliage of the Aachen ivory are also often found in India (cp. for instance, the Garhwa Pillar and various other Mathura sculptures)."</p>
+<p>Again, at Amaravati and Gandhara a favourite subject is the departure of Gautama Buddha as Prince Sidhartha from Kapilavastu on horseback, Generally, the horse is shown in profile, but occasionally is represented as emerging from a gateway and facing the spectator fore-shortened. This latter form of design specially seems to be connected with the Redir motive as seen in Barberini ivory dipytch in the Louvre, of the fourth century A. D., and in one of the Aachen panels, the origin of both being traced back by M. Strzygowski to the Egyptian representations of Horus, triumphing over the powers of evil represented by crocodile (vide Breasted’s History of Egypt and Maspero’s The Dawn of Civilisation). The Indian sculptures usually show earth-spirits as Yakshas, male or female, holding up the horses’ hoofs. As Grinwedel and Strzygowski point out, the sculpture indicated the Buddhist legend that the earth goddess displayed half her form, while she spoke to the departing hero and also was a reminiscence or translation of the Greek motive of Ge (Gaia) rising from the ground, familiar to Hellenic art from the fourth century B.C. Similar earth-spirits are seen in the Barberini dipytch. “But later forms of motive” emphatically declares Mr. Smith, “are clearly of foreign origin, being based on the garland carried by amorini, Erotes, or Cupids which were constantly used in later Hellenistic and Graeco-Roman art. In Gandhara, an intricate roll, quite in the Greco-Roman fashion, carried by boys, equivalent to Cupids or Erotes, is substituted for the Indian lotus-stem. ‘The hippocamps, the tritons, centaurs and other weird creatures, which certainly were borrowed from Western Art, occur at Gaya and other places, in the sculptures of the early period. Forms more or less similar occur at Mathura and Amarivati and in Gandhara. The strongly marked muscles of some of the Gandhara figures and the snake-tailed monsters suggest the notion, that the sculptors of the North-west felt the influence of the vigorous Pergamene School, The Atlantes of Jamalgarhi, specially seem to be a reminiscent of Pergamum ; from the Buddhist point of view, they may by regarded as Yakshas." (V. A. Smith, “A History of Fine Art in India and Ceylon”).</p>
+<p>In examining the above statements, we wish to reproduce the following weighty criticism of the most distinguished archwologist of India. The key-note of Mr. Smith's criticism appears to be that the Indian art, throughout the ages draws its inspiration mainly from foreign sources. This note is first sounded in connection with the sculptures of Bharut and Sanchi. Mr. Smith tells us that “the composition and style of the composition are so much remote from the Persian and 50 akin to the Alexandrian that it is impossible to doubt that the Indian artists imitated European rather than Indian models." The key-note of foreign influence is again struck when he comes to deal with the Amaravati School. Perhaps he has recognised the close relationship between the style of Sanchi and that of Amardvati, and having attributed the former to Alexandria, has found himself compelled to seek a somewhat similar explanation for the latter. However this may be, he defines the general style of these reliefs as an “Indianised adaptation of an Antonine development of Alexandrian art.” In challenging this proposition, let us first quote what Mr. Smith and Dr, Burgess have to say respectively about the date of the Amaravati sculptures. Mr. Smith writes, “it is safe to say that the outer railing may be referred to the second half of the second century A. D, and must be contemporary with Huvishka, the Kushana king of Northern India: -. «'s The inner rail might be slightly later in date." Dr. Burgess on the other hand says, “its rail (sc. outer one) at least must have been] reconstructed before our era or shortly after the sculpture representing the veneration of relics etc. but no representation of Buddha; and then about the middle of the second century A. D., a great “restoration” had been effected.” If Dr. Burgess is correct in his chronology, then it follows that, so far as the sculptures on the outer-rail are concerned Mr. Smith's proposition falls to the ground. Apart however from chronological considerations, the question may be asked what is this “Antonine development of Alexandrian art” to which Mr,, Smith alludes, and on what extant works of art, does he base his theory? Until we know something precise about the particular Roman sculptures of which he traces the connection with Alexandria on the one hand and Amaravati on the other, it would be premature to attempt to analyse his proposition in detail, but in the meantime, we venture to point out that none of the characteristic traits of Antonine art, such as distinguish, for instance, the reliefs or the columns of Antoninus Pius or Marcus Aurelius from Trajanic or Hadrianic work are to be found at Amardvati. “The reliefs of Amaravati," says Sir John Marshall, “indeed appear to be as truly Indian in style as those of Bharut and Ellora, They follow as a natural sequence on Mauryan art, when that art was finding expression in more conventionalised forms. They have inherited certain motifs and types which filtered in from the North-west, but these elements have been completely absorbed and assimilated without materially influencing the indigenous character of these sculptures,” ‘</p>
+<p>Again, in support of his contention Mr. V. A. Smith goes on to quote a passage from Prof, Emest Gardner's "Handbook of Greek Sculpture," in which that writer describes very briefly the typical genre series of Alexandrian bas-reliefs. Mr. Smith's theory strikes so deep at the root of » Indian Art, that it is worth while repeating the passage in full</p>
+<p>“There is usually a group of figures in the foreground (and in these figures the analogy in subject to pastoral poetry is striking, Sometimes the scene is mythological, but usually representing such mythical personages as we read of in Alexandrian poems—Satyrs and Nymphs, the Cyclops of Polyphemus, Adonis and Paris and Oenone). Often the scene</p>
+<p>Gti is from actual country life—(a herdsman minding his cattle or milking, a peasant on his way to market, or drawing a thorn from companion's foot, or even a group of animals, a sheep and lamb, a lioness and cub. Sometimes too, we find scenes from comedy, or a poet in meditation over his works). The background which is the most characteristic part of these reliefs, varies so as to be appropriate to the subject. Sometimes it is purely architectural, sometimes it represents nothing but rocks and trees treated with a strange combination of naturalism and conventionality. More often it consists of a mixture of the two—a country-scene with peasants’ huts and rustic shrines scattered over the landscape or a group of buildings with trees and bushes lending variety to their stiffer outlines. (And there is a beauty and refinement of detail throughout, which reminds us of the minute finish given by Theocritus to his pictures of rustic life), The flowers on the rocks, the leaves of the trees, are often carved not only with wtmost care, but with botanical accuracy. The country is seldom left untenanted by man or his imaginings, small shrines or altars, thyrsi or masks or their symbols are scattered freely over the scene. (Similar subjects treated in a similar style are also found in other works of minor arts, such as bronze or silver vessels and even gems) ; and they are interesting (not only from the way in which they illustrate the literary tendencies of the Hellenistic age and the social conditions they reflect, but also) because they show us an undoubted example of influence of painting on sculpture."</p>
+<p>The above description, Mr, Smith tells us, applies mutatis mutandis to our Indian motifs and reliefs of Bharut, Sanchi ete,, and he adduces this as an argument for a close kinship between the latter and Alexandrian work. But a similar argument may be applied to half the genre series of the world’s art. Let the reader, for example, compare Prof. Gardner's description, as quoted by Mr. Smith, with the genre scenes depicted by Chinese or Japanese artists, He will find that sufatis wutand:s, it applies no less to them than to the Indian motifs and reliefs, but he will mot be justified in assuming a near kinship between the art of Pekin or Tokio and that of ancient Alexandria. The fact is that such a description contains nothing that can be made the basis of a critical and trustworthy comparison ; nor is it conceivable that any description in words could be accurate enough for such a purpose. If it could be shown that the Bharut and Sanchi motifs and reliefs possess distinctive features which are common to them and Alexandrian school alone, the evidence would go far to strengthen Mr. Smith's case: but at present no such analogies have been established ; and in any case, it would not follow from them that the Indian motifs and reliefs are mere imitations of European models.</p>
+<p>Let it not be understood however, that we wish to deny the debt which the early school of Indian Architecture and Sculpture owes to Hellenistic Art: That debt is admitted on all hands. What we do venture to maintain is that we are not at present justified in attributing Hellenistic influence in any special degree to Alexandria or in laying stress upon it as Professor Stryzgowski and Mr. Smith do. The internal evidence of the Indian motifs and reliefs seems to us directly opposed to their views. Dr, Fergusson was undoubtedly nearert he truth when he insisted that the art which they display is purely indigenous. We have now more knowledge of Asiatic art than when Dr, Fergusson wrote and some motive may now be traced to Persian, some to Mesopotamian and some to Hellenistic sources’; but it still remains true that the concepiion that gave birth to the architecture and sculpture and the spirit that antmates them are essentially Indian. Mr. Smith tells us that the “composition and style of Indian and Alexandrian reliefs are the same, we must confess, however, that they are radically different. All that is best in the Indian reliefs—the wonderfully skilful and accurate modelling of animals and plants for instance—are admittedly Indian. Yet are we to believe that the artists capable of these efforts had to go to Alexandrian models to learn haw to compose their figures, and that having done so, every artist should have signally failed to grasp the real essential qualities of Alexandrian art? Or are we to believe that while they took their inspiration from Alexandrian proto-types, they transmuted those prototypes so effectively that no unmeaning or insincere features betray themselves in any part of their work ?</p>
+<p>The exotic elements as are noticeable in Indian Architecture have been very lucidly and authoritatively explained away by the eminent archaeologist, Sir John Marshall, and we are in one accord with his learned and authoritative opinions. He says, “so far as the Hellenistic influence is concerned, it is precisely such as the cosmopolitan art of the great Empires of Western Asia might have been expected to exert, but it seems to me impossible, in our present state of knowledge, to refer this influence with certainty to this or that particular centre of Hellenistic culture. The streams that fed the great Western Asiatic art are many and various and though they may be distinguishable near the sources they quickly lose their identity as the flood moves eastward. Alexandria, no doubt like Rhodes, Pergamum, Antioch, Seleucia and many other cities contributed her quota to the development of Hellenistic art in general, and through this medium exerted an indirect influence on India ; but more than this, it is impossible to my mind to concede. Her influence from her ~ geographical position is probably less than that of Seleucia or Antioch, and none of these cities can be proved to have materially inspired the art of India.” ' The truth cannot be more forcibly and plainly expressed and we accept it unreservedly as the key-note of our criticism on [ndo-Hellenistic Art in general— “Tart dans |'Inde sera Indien, ou 11 ne sera pas." 1, Burgess, J. a» Archeological Survey of Western India</p>
+<p>No. 9. a. Fergusson «+ “The Cave-temples of India". 7. = ewe “Tree and Serpent Worship.” 4: J ww» “History of Indian and Easter Architecture”. 5. Cole a. “Preservation cf National Monuments in</p>
+<p>India”. 6G. Fleet, J. Fi aw “Corpus Inscriptionem Indicaram,”</p>
+<p>Vol. 111. 7. Cunningham, A. «=, “Reports of Archxological Survey of</p>
+<p>India.” Vol. TI. &amp; Anderson .. “Catalogue and Handbook of the</p>
+<p>Archeological Collections in the</p>
+<p>Indian Museum”. 9. Griinwedel wo» “Buddhistische Kunst in Indien" yo, Libke, Wilhelm we “Geschichte der Plastik.” 11. Perrot and Chipier ... “History of Art im Persia”. 12. a ... “History of Ancient Egyptian Art", 13. Gwilt a» “Encyclopedia of Architecture”. 14. Schliemann .. “Mycenae : a narrative of researches and discoveries at Mycenae and Tiryns”, 15. Cunningham «. “On the Aryan Order of Architectre as exhibited in the temples of</p>
+<p>Kashmir”. 16, Langles, L. .» “Monuments anciens et moderne de</p>
+<p>FHindustan". 17. Gustave le Bon a» “Les Monuments de finde". 18. Foucher, A. a. “L'Art Gréco-Bouddbique do Gandbara”. 19. Curtius .+ “Die Griechische Kunst in Indien”, zo, Cunningham ws “The Bhilsa Topes” 21, A .. “The Stopa of Bharut’. 22. Minayeff, P. a. “Recherches sur la Bouddhisme”’ (Ann, du Musée. (Musée) Guimet), Paris. 23. Maisey “Sanchi and its remains’. 24. Simpson, W, and Phent</p>
+<p>Spiers .- “The Classical Influence in the Indus region and Afghanistan" in the Journal of the Royal Institute of British</p>
+<p>Architects, 18g.</p>
+<p>Griffin, L. .. “The Famous Monuments of Central</p>
+<p>India".</p>
+<p>Stein, M. A. a “The Sand-buried Ruins of Khotan".</p>
+<p>wa» “The Ruins of Desert Cathay."</p>
+<p>mith, V. A. .. “A History of Fine Art in India and</p>
+<p>Ceylon.”</p>
+<p>Surzygowski, |. .. “Hellenische und Koptische Kunst in</p>
+<p>Alexandria”. Py</p>
+<p>Mosso, Angelo ws "The Palaces of Crete’.</p>
+<p>Coomarswamy, A, K ... “Medieval Singhalese Art”.<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">1</a></sup> Annual Reports of Arch. Sur, of India, 1909-17- Banister Fletcher and</p>
+<p>Banister F. Fletcher ... “A History of Architecture.” G, Jouveau-Dubreuil ... “Archtologie do Sud de T'Inde”,</p>
+<p>(Annales du Musée Guimet). ro1g. The Punjab Historical Society's Journal, 1914 (Archeological Diss gO, coveries at Taxila by Sir John Marshall}. Marshall, Sir John, ... “A Guide to Taxila® (1918), 47s</p>
+<p>- .. “A Guide to Sanchi® (1918). Foucher, A. .. “The Bepinnings of Buddhist Art”. Epigraphia Indica, Vol. viii, pp. 36 et seq. p. 50; Vol. iv, p. 246. Gazetteer of the Bombay Presidency Vol. i, p. 160. ast. Ram Raz +. “Essay on the Architecture of the</p>
+<p>CHAPTER II</p>
+<p>SECTION Post-Buddhist and Pre-Gandhara Sculptures. The Grevco-Buddhist</p>
+<p>Sculptures of Gandhara: the “ Ekacringa”™ Statue, and the Bacchic</p>
+<p>Episodes. ScULPTURE in India followed faithfully the destinies of</p>
+<p><em>Scan pages 50–91 of the <a href="https://archive.org/details/in.gov.ignca.10192">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p90-1">
+<p>wo “Viswakarma”.</p>
+<p>= “The Aims of Indian Art."</p>
+<p>Gayet [Skt.] “L'art Persian’.</p>
+<p>Maindron, Maurice... ‘“L'art Indien”.</p>
+<p>Rosenmiuller ws. “The Biblical Geography of Asin</p>
+<p>. Minor, Phoenicia and Arabia". 36. Lassen, Christian w. “Indische Alterthumskunde”, 37. Archeological Survey of India, 3 Vols. 1871-3 ; 1994-19- 38. Journal of the Royal Asiatic Society, 1898, 189g, 1911, 1912, 39. Indian Antiquary, 1908, Vol. xi, p. 125. 40, Le Grande Encyclopedie, arts. “Inde”, “Art". 41. Choisy .. “Histoire de 'Architectore’. ' fiz. Cole ... “Illustrations of Ancient Buildings in“</p>
+<p>Muttra and Agra”. tic Hindus”. wm MaAnaséra (a treatise on Hindu Architecture). Gardner, E. .. “Handbook of Greek Sculpture”. faqs Harris, Gearge a» “The Theory of Arts”. Okakura,Kakasu ... “The Ideals of the East with special terence to the Art of Japan.” Hamilton, A.D, F. .. “Origins of Indian Architecture” in the’. 57s Dictionary of Architecture and Building. 1 Simpson, F. M. .. “A History of Architectural Development” Havell, E. B. [Skt.] “History of the Aryan Role in India." (1915). Evans and Fyie a+ “The Minoan Palace of Knossos, Crete,"" Deniker, J. «. “The Gods of Northern Buddhism".&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-two.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. BOOK TWO">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. BOOK TWO
+</div>
+</div>
+</a>
+<a href="chapter-ii-sculpture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. CHAPTER II. SCULPTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. CHAPTER II. SCULPTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

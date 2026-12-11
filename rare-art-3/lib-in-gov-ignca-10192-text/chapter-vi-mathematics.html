@@ -1,0 +1,538 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-in-gov-ignca-10192-text/chapter-vi-mathematics.html">
+<link rel="prev" href="chapter-v-astronomy.html">
+<link rel="next" href="chapter-vii-medicine.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. CHAPTER VI. MATHEMATICS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-chapter-vi-mathematics" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. CHAPTER VI. MATHEMATICS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hellenism in ancient India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK TWO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER I. ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II. SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-painting.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III. PAINTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-coinage.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV. COINAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK THREE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER V. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. CHAPTER VI. MATHEMATICS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-vi-mathematics.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. CHAPTER VI. MATHEMATICS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-vi-mathematics" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 CHAPTER VI. MATHEMATICS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VII. MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-art-of-writing.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VIII. ART OF WRITING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER IX. LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER X. DRAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XI. RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XII. PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIII. MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-fables-and-folk-lore.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XIV. FABLES AND FOLK-LORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-vi-mathematics" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 CHAPTER VI. MATHEMATICS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-chapter-vi-mathematics">Chapter 8: CHAPTER VI. MATHEMATICS<a class="headerlink" href="#chapter-8-chapter-vi-mathematics" title="Permanent link">&para;</a></h1>
+<h2 id="81-chapter-vi-mathematics">8.1 CHAPTER VI. MATHEMATICS<a class="headerlink" href="#81-chapter-vi-mathematics" title="Permanent link">&para;</a></h2>
+<p>The Hindo Arabic Numerals: early ideas of their origin. The invention of Arithmetic by the Indians: The independent development of Geometry and Algebra by the Hindus. The Sulva Sutras :-—Dr. Thibaut's opinion. The introduction of Hindu Nomerals into Europe. It has long been recognised that the common numerals used in daily life are of comparatively recent origin. The number of systems of notation employed before the Christian era was about the same as the number of written languages, and in some cases a single language had several systems, ” The Egyptians, for example, had three systems of writing with a numerical notation for each, the Grecks had two well-defined sets of numerals and the Roman symbols for number varying more or less from century to century. It may be said that the Arabic numerals are only one of the many systems in use before the Christian era. In Europe, the inyention of notation was generally assigned to the eastern shores of the Mediterranean, (until a critical period of about a century ago), sometimes to the Hebrews, sometimes to the Egyptians, but more often to the early trading Phoenicians (vide Bede, De Computo Diologus, Opera Omnia, Vol. L p. 650; Ramus, Arithmetice libri dvo, Basel, 1569, p. 112).</p>
+<p>The idea that the common European numerals are Arabic in origin is not an old one. The Medieval and Renaissance writers generally recognised them as Indian, and many of them expressly stated that they were of Hindu origin. Maximus Planudes states in 1330 A. D. that “the nine</p>
+<p>173 symbols come from the Indians" [Waschke’s German translation, p. 3]. Willichius speaks of the “Zyphre Indice” in his Arithmeticz libri tres (1540), and Cataneo of “le nowe figure de gli Inde" in his Le Pratiche delle dve prime Mathematiche (Venice, 1546 fol. 1), Others argued that they were probably invented by the Chaldeans or the Jews, because they increased in value from right to left;—an argument which would apply quite as well to the Roman or Greek systems, as to any other. It was indeed to the general idea of notation that many of these writers referred, as is evident from the words of England's earliest arithmetical text-book maker, Robert Recorde (c_ 1542) : “In that thinge all men do ayree} that the Chaldays, which Fyrste invented thys arte did set these figures as thei set all their letters, for thei wryte backwarde as you tearme it and so doo they reade, And that may appeare in all Hebrewe, Chaldays and Arabike bookes...whereas the Greekes, Latines and all nations of Europe do wryte and reade from the left hande towards the ryghte” (The Ground of Artes, fol. c. 5). Sacrobosco(c, 1225) mentions the same thing. Others and among them such influential writers as Tartaglia in Italy and Dr, Kobel in Germany admitted the Arabic origin of the numerals, while still others e. g. Glareanus Vossius left the matter undecided and simply dismissed them as “ barbaric.’ O€ course, the Arabs themselves never laid claim to invention, always recognising their indebtedness to the Hindus, both for their numeral forms and for their distinguishing feature of place value. Foremost among these writers is the great master of the Golden Age of Baghdad, one of the first Arab writers to collect the mathematical classics of the East and the West, preserving them and finally passing them to awakening Europe. This scholar was Mohammed, the son of Moses from Khowaren or more after the manner of the Arabs, Mohammed ibn Musa al-Kha-</p>
+<p>174 warazmi (c. 840 A. D.), a man of great learning and one to whom the world is much indebted for its present knowledge of Algebra and Arithmetic (see Z. D. M. G. Vol. xxxiii, p. 224). In the Arithmetic which he wrote [and of which Adelhard of Bath (c. 1130 A. D.) made the paraphrase], he stated distinctly that the numerals were due to the Hindus. This is also plainly asserted by later Arab writers eg. Abdal Kadir ibn Alial-Sakhawi (c. 1000). Indeed the phrase i/m Armd? (Indian Science) is used by them for Arithmetic.</p>
+<p>Probably the most striking testimony from Arabic sources is that furnished by the Arabic traveller and scholar, Al-Beruni (973-1048), who spent many years in Hindustan. In his work on India, he gives a detailed information concerning the language and customs of the people of that country, and states explicitly that the Hindus of his time did use the letters of their alphabet for their numerical notation as the Arabs did. Leonard of Pisa wrote his Liber Abbaci in r202 A. D; in this work, he refers frequently to the nine Indian figures (‘nove figurarum yndorum’), thus confirming the general consensus of opinion in the Middle Ages that the numerals were of Hindu origin. We are therefore forced to the conclusion that the Arabs as also the Europeans from the early ninth century onwards, fully recognised the Hindu origin of the numerals.</p>
+<p>While it is generally conceded, that the scientific development of Astronomy (vide Chapter V) among the Hindus towards the beginning of the Christian era rested upon the Greek sources, yet their ancient literature testified to a high state of civilisation and to a considerable advance in sciences, in philosophy and along literary lines, long before the Golden Age of Greece. The importance of the Sutras as showing an independent origin of the Hindu Geometry—contrary to the opinion long held by Cantor in his ‘Ges. der Math.’ of a Greek origin—has been repeatedly emphasised in recent literature</p>
+<p>175 [«.g. Beppo Lévi in Bibliotheca Mathematica Vol. ix (3) pp. 97-109; A. Birk, ibid Vol vii (3) pp. 6-20; Max Simon, ‘Geschichte der Mathematik in Altertum’], specially, since the appearance of the important work of L. von Schroeder. Further fundamental mathematical notions such as the conception of the irrationals and the use of Gnomons—all these having long been attributed to the Greeks—are shown in these works to be native to India. Absolutely absurd is the hypothesis of a Greek origin of the Hindu numerals, based on the supposition that the current symbols were derived from the first nine letters of the Greek alphabet. This difficult feat is accomplished by twisting some of the letters, cutting off, adding and effecting other changes to make the letters fit the theory, This peculiar theory was first set up by Dasypodius (Conrad Rauhfuss), and later on was elaborated by Huet in his ‘Demonstratio Evangelica’ (1769), This bizarre derivation is not even supported by such a pro-Hellenist as Weber. “ The Indian figures from 1-9", said the author of the ‘History of Indian Literature,’ “are abbreviated forms of the initial letters of the numerals themselves...the Zero too has arisen out of the first letter of the word Swaya (empty) (it occurs even in Pingala)", It is the definite place value of these figures which gives the significance. Indeed upon the evidence at hand, we micht properly think that everything points te the numerals as being substantially indigenous to India.</p>
+<p>The decimal system as current among all the Indo- European peoples and among some other races, evidently owes its origin to the habit of counting upon the digits. If we had three or six fingers in each hand, we then would have without doubt, the chance of possessing a sexagesimal or duodecimal system. In this science too, the debt of Europe to India is considerable. There is in the first place the great fact that the Indians invented the numerical figures used</p>
+<p>176 all over the world. The influence which the decimal system of reckoning arising out of those figures, had on Mathematics, as well as on the progress of civilisation in general, can hardly be over-estimated. During the eighth and ninth centuries, the Indians became the teachers of Arithmetic and Algebra to the Arabs and through them to the nations of the West, and though Algebra is the Arabic name of the science, it is a gift which the Europeans received from India. In Algebra, the Hindus displayed a proficiency far exceeding anything ever achieved by the Greeks.</p>
+<p>Colebrooke was the first European writer, who thoroughly investigated into the subject of Hindu Mathematics. He said about the Hindu Algebra: “The Hindus had certainly made distinguished progress in the science, so early as the century immediately following that in which the Grecians taught the rudiments of it. The Hindus had the benefit of a good arithmetic notation : the Greeks, the disadvantage of a bad one. Nearly allied as Algebra is to Arithmetic, the invention of the Algebraic calculus was more easy and natural, where Arithmetic was best handled, No such marked identity of the Hindu and Diophantine systems is observed as to demonstrate communication. They are sufficiently distinct to justify the presumption that both might be invented independently of each other. If however it be insisted that a hint or suggestion, the seed of their knowledge, may have reached the Hindu Mathematics immediately from the Greeks of Alexandria, through those of Bactria, it must at the same time be confessed that a slender germ grew and fructified rapidly and soon attained an approved state of maturity on Indian soil”, But the recent theory, as has already been shown, is quite the contrary, “Pour tout ce que concerne I'arithmetique, l’algebra et la geometrie,” says M. Woepocke in his ‘Memoirs sur la propagation des chiffres Indiens, “il est indeniable que le</p>
+<p>177 Indiens se sont appliques de bonne heure 4 resoudre par des methodes conformes 4 leur genie, plus synthetique qu’analytique, les questions des chiffres et des dimensions soluvées soit par les transactions de la vie usuelle, soit par les exigencies du ceremonial religieux, soit par le calcul des observations astronomiques.” It is thus that with their numeration purely oral, they had learned in the more ancient Sutras, not only to express by a word or rhythmic syllable, the numbers that required from westerners a long periphrasis, but still more to place and resolve the complicated problems relating to the permutations of syllables and to the formations of domestic altars.</p>
+<p>Again M. D'Alviella in writing about the Mathematical Notations of the ancient Indians, states as follows: “Vers le milieu du ITI* sitcle avant notre tre, on voit appariitre, dans les plus anciennes inscriptions de I'Inde, plusieurs mode de notation qui se rattachent respectivement aux deux alphabets; Yalphabet bactrien ou kharosthi et lalphabet indien ou indo-pali.” The signs are sometimes the letters borrowed from the Kharosthi alphabet, sometimes the symbols taken from the Phoenician or the Mesopotamian alphabet or even the Egyptian, all being equally foreign to the Greek alphabet. In the Indian Alphabet properly speaking, these signs were twenty in number, serving respectively to designate, the first nine units, the first nine tenths, the number hundred and the number thousand, “Cette notation”, the learned Count goes on, “qui s'est perpetuce jusqu'au VIII siécle de notre ére dans les inscriptions des rois Valabhis, survit encore aujourd'hui parmi les Tamouls et les Malais de l'Inde meridional. Dans l'intervalle, la table colonnes avait penetré chez I'Inde, II est possible qui les Indiens directement recu des Grecs, Mais il est egalement admissible qui l'importation en remonte aux temps de l’occupation Perse, voire a |'époque des relations</p>
+<p>178 commerciales avec la Chaldée. Quoi qu'el en soit c'est bien a I'Inde et A I'Inde seul qu’on doit les perfectionnements tire de cette elementaire machine 4 compter. En effet, nous savons, par les auteurs arabes, qu'on commencement du VIII* sitcle apres J. C. ou employait encore dans tout l’occident, l'ancien systeme du notation alphabetique on la valeur de position etait en connue.”</p>
+<p>The oldest figures directly derived from the Indian signs up to ten might well have been retained by the writers of the Arabic versions of Ptolemy, and in similar works, to designate and indeed to distinguish the sexagesimal "vero," for which ‘cursive’ writing was comparatively little needed, India claims the invention of the value of position of the zero and the evidence, which may be adduced in support of it, whether direct or circumstantial, is quite convincing. This invention was already an accomplished fact at the commencement of the 8th century A. D. Because Aryabhatta, as pointed out by M. Léon Rodet, applied to the extraction of square and cubic roots, a process analogous to the modern science which presupposed the knowledge of the principles of position, M. Bayley however estimated that the adoption of a symbol representing ‘zero’ and consequently supplanting the necessity of the ‘columns’ is not anterior to the first half of the 8th century A. D. Of course, it is just possible that as regards the value of position, the Indian knowledge though certainly of an early date, may relate back to a still earlier age than it is generally supposed, namely the commencement of the sixth century A. D.</p>
+<p>In Geometry, the points of affinity between the Sulva Sutras and the works of the Greeks are considerable. The western. scholars have been acquainted with the contents of the Sulva Sutras in great detail by Dr. G. Thibaut, Out of these have resulted, comparatively speaking, a very</p>
+<p>179 definite knowledge of geometrical relationships ; although these are not essential to the theoretical scientific parts of the exposition but are entirely suggested by the practical necessity of the measurements of the sacrificial objects, still they are nonetheless important, or any-the-less noteworthy. Of special importance here, is the fact that the so-called theorem of Pythagoras is not only known to the Sulva Sutras, but plays a very important and leading part in them, Pythagoras had to thank the Indians for the Greater part of his knowledge and that in Geometry, the Brahmans must have been his teachers, Hence to the Indians should be ascribed a very considerable influence in the development of Greek Geometry, This. view was first propounded by von Schroeder but it has been neglected by specialists and even has met with definite Opposition. Their contention is that everything depends on the question of the age of the Sulva Sutras, as far as the Geometrical portions contained in them, are concerned. Cantor had already clearly perceived this and declared that “jt is as good as established that the resemblances between Greek Geometry and the Sulva Sutras are so obvious in essential particulars, that a borrowing on one side or the other is in the highest degree probable.” He then said that it was Alexandrian Geometry, which at a time later than 1066 B.C, had reached India, and he is of opinion that the Sulva Sutras have been influenced by Hero of Alexandria about 215 B.C. Weber also has declared that according to his opinion, there is nothing in literary history to prevent the supposition that the Sulva Sutras borrowed from the teaching of the Alexandrian Hero. This opinion is however Opposed to very important considerations, The Sulva Sutras belong to the Vedic or the sacred literature of the Indian priests. It is very hard to believe, that the Greek science had penetrated even into the Vedas, when we take into account the complete isola-</p>
+<p>1580 tion of India in religious matters, the great pride with which the Brahmans look upon these revealed books from time im memorial, and the deep, almost superstitious, veneration which they show for these writings. This opinion must @ priert appear extremely improbable and moreover has not been put forward with regard to any other portion of the Vedas, in fact not even hinted at. What cannot be legitimately spoken of secular literature can hardly be applied to the religious, and the measurements taught in the Sulva Sutras in fact appertain to matters of religion, a part of Brahmanic theology. The Sulva Sutras are far anterior to the 3rd century B. C., for they form an integral portion of the Srouta Sutras and their Geometry is a part of Brahminical theology, having taken its rise in India from practical motives as much as the science of Grammar. The prose-parts of the Yajur-Veda and the Brahmanas frequently refer to the arrangements of the sacrificial grounds and the construction of altars according to very rigid rules, the slightest deviation from which might cause the greatest evil, This being the fact, it is not likely that the exclusive Brahmans would have willingly borrowed anything closely connected with their religion, from the foreigners.</p>
+<p>“We have finally to consider,” says Dr. Thibaut, in his, ‘Astrol. Astron. und Math., “the question whether the whole development of Mathematics in India is to regarded as completely independent, or it is derived from foreign sources, as influenced materially in the course of its evolution by such foreign theories. The resemblance which part of Indian Mathematics bears to part of the Greek, makes the question of obvious importance, and then besides we have already come to the conclusion that the scientific astronomy of the Indians was an offshoot of the Greek Science, and we have already indicated in what close contact the Mathematics and the Astronomy of the Indians stand. Hence it is not unreasonable to admit the possibility of the Greek influence also in the region of Mathematics,</p>
+<p>But here it is considerably more difficult to come to a final decision. For, obyious indications as exist in the case of the</p>
+<p>Indian Astronomy eg. the technical terms of unmistakable</p>
+<p>Greek origin, are absent in the region of Mathematics. Also there is an absence in this case, of a common system of</p>
+<p>‘half-true’ theories found simultaneously on both sides ¢¢, the theory of Epicycle in Astronomy. Of course it is evident, that an agreement of this special kind is a very convincing proof of real historical connection. The absence of such and other similar proofs js naturally to be taken to a certain ©xtent to indicate the originality of the Indians in the domain of Mathematics. To this we might add the other circumstances, viz, that at least in Arithmetic, the Indian cannot be regarded as having originated from the Greek in any particular and that in certain hieher matters, specially regarding indeterminate analysis, their works are considerably in advance of the Greeks,”</p>
+<p>Sntroduction of Arabic Numerals into E “rape.</p>
+<p>If then Arithmetic and Algebra had their origin jn » India when did the Arabs come to know of them? jIt is cus. tomary to say that it was due to the influence of Muhammedanism that learning spread through Arabia and Persia; and it was so, in Part. But learning was already respected jn these countries lone before Muhammed appeared, and commerce flourished al] through this region; in Persia. for exampleythe reign of Khashru Anushirwan, the Breat contem. porary of Justinian, the law-maker, was characterised not only by an improvement in social and economic conditions, but by the cultivation of letters. Khashru fostered learning by inviting to his court scholars from Greece and by e ncouraging</p>
+<p>182 the introduction of culture from the West as well as from the East. At this time, the works of Aristotle and Plato were translated and portions of the Hitopodesa or Fables of Pilpay were rendered from Sanskrit into Persian. &lt;All this means that some three centuries before the great intellectual ascendancy of Baghdad, a similar cultivation of learning took place in Persia under pre-Muhammedan influences. Now the first definite trace that we have of the introduction of the Hindu system into Arabia dates from 773 A. D., when an Indian astronomer visited the Court of Caliph, bringing with him astronomical tables, which at the Caliph’s command were translated into Arabic by Al-Fazari (vide H. Suter, ‘Die Mathematiker, pp. 4-5), It is asserted that at the same time, the King of Kabul offered as a present to the Khalif Al'Mansur a beautifully bound copy of Indian Arithmetic. Al'Mansur's successor, Al'Mamun, had it translated into the language of Canaan. The Arab and even the Byzantine historians attributed the invention of Arithmetic to the Indians, The Arabs again acted as intermediaries in spreading their knowledge of notation to Europe. But at first the followers of Christianity opposed this introduction. It is said that in 1299 A. D. (at such a late date !), the use of the abacus and the Roman figures was prohibited by the magistrates of Florence (vide M. Thirion, ‘Histoire de l'Arithmetique, p 132).</p>
+<p>For over 500 years, Arabic writers and others continued to apply to works on Arithmetic, the name “Indian.” The Greek monk Maximus Planudes, referred to already, writing in the first half of the r4th century followed the Arabic usage in calling his book, “Indian Arithmetic,” There were many opportunities for the transmission of such knowledge to Europe, through Spain and Italy. In the first place, the Moors went to Spain to uphold the cause of a claimant to the throne and</p>
+<p>183 femained as conquerors, The power of the Goths, who had held Spain for three centuries, was shattered at the Battle of Jerez de Frontera in 711 A. D. and almost immediately, the Moors became masters of Spain and so remained in power for 500 years. Furthermore, there was abundant opportunities for the numerals of the East to reach Europe through the travellers and ambassadors. Charlemagne (c, 800) sent emissaries to Baghdad, just at the time of the commencement of mathematical activity there. Then too in Alfred’s time (849-901) emissaries went from England as far as India. A very interesting illustration of this intercourse also appears in the roth century, when the son of Otto I. married a princess from Constantinople. This monarch was in touch with the Moors in Spain and invited to his Court numerous scholars from the West as well as from the East. Then there were the Crusades, which in these times brought the East in direct contact with the West. Hence we find, that there was abundant intercourse between the East and West for some centuries before any reference to Hindu Arithmetic and Algebra appears in the manuscripts of Christian Europe. The Hindy numerals, moreover, must of necessity have been known to many traders in a country like Italy, at least as early as the gth century and probably even earlier ; but there was no reason for preserving them in treatises, Therefore, when a man like Gerbert made them known to the scholarly circles by his work, “Libellus de numerarum divisione,” he was describing merely what had been already more or less familiar to many people in a different walk of life (vide Bubnov, ‘Gerberti hostea Silvestri I’).</p>
+<p>184</p>
+<p>“Astronomie, Astrologie und Mathematik” Thibaut, G. bes in Bihler-Keilhorn’s Grundriss der Indo-</p>
+<p>Arischen Philologie.</p>
+<p>“Geschichte der Mathematil.* Cantor =...</p>
+<p>“Ancient Hindu Astronomy and Chrono- Max Miller logy.”</p>
+<p>“Brihat-Samhiti” in Bibliotheca Indica, Kern, H._ .-« ona</p>
+<p>“Histoire de l'Arithmetique.” Thirion, J...-</p>
+<p>“Origin of the Arabic Nomerals.” Taylor, Isaac</p>
+<p>“Lecons de Calceol d'Aryabhatta” in Rodet, Léon =</p>
+<p>Journal Asiatique, 1879.</p>
+<p>“Algebra with Arithmetic and Mensura- Colebrooke tion, from the Sanskrit of Brahmagupta and Bhiskara."</p>
+<p>“History and Practice of Algebra." Wallis oe</p>
+<p>“Memoire sur la propagation des chiffres Woepocke, J. Pre 740,</p>
+<p>Indiens” in Journal Asiatique, 1863.</p>
+<p>“Ancient Calendars and Constellations.” Plunket, E. M.</p>
+<p>aoe</p>
+<p>“Die Griechen in Indien." Weber - aoe Journal of the Royal Asiatic Society, 1883.</p>
+<p>“Indiens Literatur und Cultuor.” L. yon Schroeder _</p>
+<p>“The Hindu Arabic Numerals." Smith and Karpinsky ...</p>
+<p>“Geschichte der Mathematik im Altertum." Max Simon as</p>
+<p>“Histoire des Sciences Mathematiques et Marie ah.</p>
+<p>Physiques,’"’ Vol IT,</p>
+<p>“Aryyabhatiyam.”</p>
+<p>“Lilivati and Vijaganita,” Sudhikara Dwivedi</p>
+<p>“Mathematical Essays and Recreations.” Schubert, H.</p>
+<p>“Oriental and Linguistic Studies." Whitney ‘ ars</p>
+<p>“Histoire des Mathematiques.” Montocla ... ned</p>
+<p>“Gerberti hostea Silvestri Ef." Bubnovy Beppo Levi, in Bibliotheca Mathematica, Vol. IX (3) pp. 97-105. 7. D. M. G., Band 33, p. 224.</p>
+<p>“Die Mathematiker.” Suter, H. ...</p>
+<p>one</p>
+<p>"Ce que l'Inde doit 4 la Gréce.” D'Alviella, Count aoe</p>
+<p>“Sanskrit Literature,”" Macdonell, 4.</p>
+<p>cord</p>
+<p>155</p>
+<p>CHAPTER VII</p>
+<p>SECTION The Development of the Science of Medicine in India: conflicting views regarding the Age of Hindu Medicine.</p>
+<p><em>Scan pages 192–204 of the <a href="https://archive.org/details/in.gov.ignca.10192">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-v-astronomy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. CHAPTER V. ASTRONOMY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. CHAPTER V. ASTRONOMY
+</div>
+</div>
+</a>
+<a href="chapter-vii-medicine.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. CHAPTER VII. MEDICINE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. CHAPTER VII. MEDICINE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
