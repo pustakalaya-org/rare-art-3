@@ -1,0 +1,916 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art-3/rare-art-3/lib-in-gov-ignca-8924-text/appendix-b-amateur-experiments.html">
+<link rel="prev" href="chapter-xi-retrospect.html">
+<link rel="next" href="../lib-india-history-resource-94142-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2c3a2f0289"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX B / AMATEUR EXPERIMENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-b-amateur-experiments_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX B / AMATEUR EXPERIMENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian theatre (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-dramatic-theory-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I / THE DRAMATIC THEORY OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-ancient-hindu-stage.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II / THE ANCIENT HINDU STAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-theatre-of-the-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III / THE THEATRE OF THE PEOPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-complete-background.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV / THE COMPLETE BACKGROUND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-rise-of-the-modern-theatres.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V / THE RISE OF THE MODERN THEATRES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-indian-stage-to-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI / THE INDIAN STAGE TO-DAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-stage-versions-of-shakespearean-comedies.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII / STAGE-VERSIONS OF SHAKESPEAREAN COMEDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-stage-versions-of-shakespearean-tragedies.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII / STAGE-VERSIONS OF SHAKESPEAREAN TRAGEDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-stage-versions-of-non-shakespearean-plays.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX / STAGE-VERSIONS OF NON-SHAKESPEAREAN PLAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-general-influence-of-british-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X / THE GENERAL INFLUENCE OF BRITISH DRAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-retrospect.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI / RETROSPECT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX B / AMATEUR EXPERIMENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-b-amateur-experiments.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX B / AMATEUR EXPERIMENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-b-amateur-experiments_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B / AMATEUR EXPERIMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-b-amateur-experiments_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B / AMATEUR EXPERIMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-b-amateur-experiments">APPENDIX B / AMATEUR EXPERIMENTS<a class="headerlink" href="#appendix-b-amateur-experiments" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-b-amateur-experiments_1">APPENDIX B / AMATEUR EXPERIMENTS<a class="headerlink" href="#appendix-b-amateur-experiments_1" title="Permanent link">&para;</a></h2>
+<p>One of the most remarkable results of the influence of British drama in India was the immense impetus given to amateur acting. For the first time in India, members of high-class families began to cultivate the art of the theatre for its own sake. They came to realize the essential dignity and worth of acting. The most noteworthy instance of this is furnished by the “Sugun Vilas Sabha" of Madras, which is the most flourishing and the best organized amateur club in India. The aim of this society is to raise the entire level of professional productions throughout India by setting the best example in the direction of the legitimate theatre. Some of the highest Indian officials and national leaders are taking a living interest in the association, which has now about 1,500 members and which produces about forty plays and variety shows every year! in five languages. Mr. P. Sambanda, the soul of this great organization, writes: “The members of the Sabha besides putting in the form of prose drama classical Indian stories, like Hariscandra, etc, have also adapted or translated great gems of Sanskrit drama like Sahuntala etc., and have also translated several works of the greatest of world’s dramatists—Shakespeare. Some of Moliére's works have been adapted from the English translations, Several original dramas have been written by its members, mostly of the romantic type. . .. Of late years the Sabha has attempted to open a new line, by writing and staging dramas of present social life among Indians, following in the wake of great Western writers like Ibsen, Oscar Wilde, and others.”’&gt; Although they have not yet been able to introduce women on the amateur stage, in all other respects they are deeply influenced by the European amateur productions in Madras. Serious plays have been produced and acted with dignity and restraint. Melodramatic extravagances have been avoided and<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">1</a></sup> as possible, an absolutely natural background is preferred. The on the stage exerted a profound influence on the minds of thinking playgoers. The society aims at introducing new methods of scenic display in the highly modern theatre which it is at present planning to build. In Western India the Gujarati amateur experiments have recently received an excellent impetus from the greatest living novelist of Gujarat, Mr. K. M. Munshi, who boldly follows the Shavian technique, has a shrewd sense of the theatre and is now publishing a series of lively plays. One of these, a social comedy, Kakdnt Sasi, has already enjoyed immense popularity, notably as produced by the Bhavnagar College amateurs. His accomplished wife, Mrs. Lilavati Munshi, particularly excels in the art of writing one-act plays. Another noteworthy success is Sankita Hrdaya by the popular and gifted novelist Mr. R. V. Desai. It is also interesting to note that such patrons of fine arts as Sir Chinubhai Madhavlal II, Bart., and Seth Ambalal Sarabhai of Ahmedabad and Seth Karsandas Vissanji Khimji of Bombay, are making admirable efforts to raise the level of private performances in Gujarat.</p>
+<p>DE. TAGORE § PLAYS As contrasted with the great Madras experiment in amateur acting, one may note Dr. Tagore’s symbolical productions at his international University of Shantiniketan. The Tagore family has been deeply interested in the theatrical movement for generations. It has produced poets, musicians, thinkers and painters, and many of these have turned their attention to the drama. The central courtyard of their palatial buildings has often been utilized for theatrical experiments, the verandah with a huge flight of steps being used as a stage. The poet writes a play; a friend sets his enchanting lyrics to music; a brother designs the simple but symbolic scenery and many members of that gifted family, men and women, take part in the production, the poet himself supervising the whole.</p>
+<p>What the original genius of the poet with a message of his own to the world has gained from European example and especially from the Irish Stage Society will never be determined. However, that by a subtle process of perfect assimilation his thread of the plot is very thin, the progress of the play being suggested by a number of exquisite songs. As an instance of his symbolic plays, The King of the Dark Chamber, with its twenty to twenty-two songs, may be mentioned. Although there is little scenery, the poet often provides a feast of colours by means of luxurious costumes. For musical purposes only the Dilruba (an Indian stringed instrument) is utilized. All artificiality of voice and of gesture is banned,</p>
+<p>He has written exquisite plays for the children's autumnal festival, and impressive pieces, such as The Dancing Girl's Worship,3 for an exclusive cast of women. He has made attempts at realistic plays (e.g. The King and the Queen); but he is at his best in such characteristic allegorical pieces as Mwwkladhara, in the preface to which he explains his symbolic purpose. His Post Ojfice has been a universal favourite. It has been staged with considerable success in several parts of India and of Europe. Mr. Chandravadan Mehta, a gifted Gujarati amateur, has produced several plays of Tagore among others, in Bombay, with the aid of the students of the Elphinstone College and of the Fellowship School, It must be confessed, however, that although Tagore's dramas have appealed widely to the reading public, his productions have so far aroused little enthusiasm among playgoers in general,</p>
+<p>OTHER POETIC PRODUCTIONS The names of James H. Cousins and Harindra Chattopadhyay must be recalled in connection with some of the finest amateur experiments in India during recent times. The dominant influence on these two verse-playwrights is exercised by W. B, Yeats and the Irish Literary Society. As A. E. Morgan points out: “The splendid object of Mr. Yeats, in 1892, was to ‘spread a tradition of life that makes neither great wealth nor great poverty, that makes the arts a national expression of life, that permits every common man to understand good art and high thinking and to have the fine manners these things can give’... . Mr. Yeats is 3. This was beautifully produced, at Calcutta, in the original</p>
+<p>Bengali, by the girls of Shantiniketan, at the time of the Tagore septuagenary, in 1932, at Tagore House, It was also exquisitely produced in Gujarati, quite recently, by the girls of the Fellowship School, Bombay, with Miss Taru Kara as the heroine, and also by the girls of the "MahilA Vidyalaya’, Bhaynagar, with</p>
+<p>Miss Shridevi Oza in the title-réle, first and last a poet, and his drama is always subject to the ic influence which commands his whole work. It is mot merely that the greater part of his drama is written in verse: the essence of his work is poetic, inspired by the lyrical sense and impregnated with symbolical and mystical fancy”’.4 The same high quest for beauty is the leading theme of the visionaries in India, Mr. Cousins’ The Sword of Dermot, for instance, creates the same type of poetic illusion as was created by Mr. Gordon Bottomley'’s Ardvorlich's Wife. The poetic and symbolic setting and the rhythmic verses appeal strongly to the heart and imagination of the audience. Mr. Harindra Chattopadhyay, a poet of considerable merit, belongs to one of the most gifted and advanced families of India, one of his sisters being the celebrated poetess Sarojimi Naidu. His stay at Cambridge and visits to Europe developed his poetic genius. His great ambition is to make his art a national expression of Indian life, As he believes in English as the international language, his voice is English; but his message is thoroughly Indian. The highest teachings of Christianity have coloured his mind and yet he is fully representative of Indian nationalism. He has published numerous English poems and verse-plays. Even more striking is the fact that he himself is a consummate actor and producer, his accomplished wife, Mrs. Kamaladevi Chattopadhyay, and brothers and sisters, including Miss Mrunalinidevi, acting with him. Plays such as T'édrém or Pundalik (Indian Saints) may be mentioned as typical of his genius and method. “His dramatic work is either definitely religious, or is overshadowed with consciousness of the Divine and Eternal. . .. His themes are constantly those of the religious poets of the Indian race."s As a leader of the Shama'a players, he recently produced Abu Hussain with great success, natural acting, suggestive setting and English songs set to Indian music being its noteworthy features. Finally, it may be added that Indian Amateur Dramatic Associations, such as the one at Bangalore, are doing several important services to the country by trying to keep abreast of international developments in dramatic art and by organizing lectures and conferences for the purpose of securing a great national revival in the drama and the theatre. 4. Tendencies of Modern English Drama, 1924, p. 139. 5._Shama'a, Vol, VII, Nos, 3-4, July-October, Madras, 1927, p. 208,</p>
+<p>“DIpuy Mt eavadsayrysS ‘ssa paysnndun sity ut mds “9 °s “aq Aq petonuew ore (}),, PaYTEUL asorpy, (At)</p>
+<p>5} 8h Wave. agp (5) Elgr ‘qeoys auypeuyua, Aq ‘opplowewsye “Tey</p>
+<p>IPUIEY s,tutrEqIS) “yp (5) So6r ‘uneryis epey Aq ‘weeepeyg-epye py</p>
+<p>» awodsazqeys jo shud uaAge-Aqa7q7 NR [Le Jo suOLIaA tpUTET ystgnd oO} osodoad y,. :S161 UP agora yey tures Bley “apy</p>
+<p>Woge ey os , ARwopreq pensn ony yIEA soLyaad oy} surEqUOD Amd YoUTL,, ‘WoRonpord 207 yreem Ajsnopaqo jou sy EotaE ST,</p>
+<p>(uoQYsuer apap se “Solos SHE} 0} MoH uaIY sty AUX JOP YEYS “Y “ TOsssOrT eYULTY IOV ONT</p>
+<p>BYnNE)y wiensy ey</p>
+<p>(e) ‘poteys “mnaeD "(41038 srviieseAptA uo poseq) esppayupayg Aq</p>
+<p>SMuVAHH NOGA AVId</p>
+<p>(o) “pains Eobr ‘eApm, ‘yn Aq ‘oungeyy-muear “Fey</p>
+<p>XH (9) Ma poe semef og “y Aq ‘eapyuem5 opdyyupayg “yy to Sgr ‘meuyylNS peurmEyNyy Aq ‘peyang yomyi py ty Kom + HOT s,Amoquy #0007 “1</p>
+<p>L () Sogt ‘Auqmog ‘wurmey “yn Aq ‘otpyg phipof “ty tuosasy fo Apso ey *t</p>
+<p>L (p) S691 “ney, yEys zor Aq ‘upAsoyppyg-nypyg “4</p>
+<p>MON DLAGdGd PED MotpariupsT te Bay, FF aoe ‘SIEOUILIOA TUIpPAy pO TIOMULAGIQGE Dot (A)</p>
+<p>(5) Ségr wig “Aw Aq ‘eyyson npmtandad 4, ndanpoy py aa</p>
+<p>(9) Ségr ‘pequyeyy ‘ezpreqouayey Aq ‘oyoyofmenays “by SNOILVIdVGV CNV SNOILLWISNVUL ANVAdSTMVHS 40 ISIT V</p>
+<p>‘peatosaid Aypesauad weoq sary eiuypoeds Sty Reon ‘uopuoy</p>
+<p>“yun jo yn0 40 poyupd you soqzre ase ,,(,),, payxzeur asong. (i)</p>
+<p>‘atenduny oyduns oy puv aasy Ayrenan are Aoyy ‘paitedde aaty 0] woos smomiaa Woy “AO SIA ET SAOq pauyuNxe OIE |. NH,, PAyreUr abot (1) J XIQNAdav</p>
+<p>STIdaNOo “F ‘SUOHTSUET S190 OLE 7, Pax asoyy (n)</p>
+<p>fégr ‘aeyprry sept</p>
+<p>® fo poreq Ape ‘(+) boér '(ysopg fo puna pio) oyang opedol poyEydepe ssory *() fogr ‘nny Weony “Wy py Aq ‘ounyoninrny</p>
+<p>(s) “poteas Ogg! ‘iyseydE wor pandiND pases joy ay NM Aq ‘eudwag pupertaype ye Suva MODRHILA xa (9) E161 ‘quieg unATiey Aq ‘epunypoyynsen sie 1 (5) -fo6r niin, y Aq ‘aeapys yy murray xa (5) oodn ‘unypenpEy Bay Ag ‘wrosnf py zr f&amp;) THRAS TuEAnreyy Ss Aq "weroay sy Ay aomeneppy</p>
+<p>(9) BERT ‘soreuog "ery Aq "peedpty pyspdon-sopna 4</p>
+<p>L (5) obgl ‘ourepuruy “y Aq ‘Menten p-npeysue</p>
+<p>L (9) ogi ‘snouduouy ‘omy y-png § yoys puny a (5) Rog! ‘Uresny Spry Aq ‘“antepRey ay estus 4</p>
+<p>I. (9) boar "ppt wreadyresy “A'S Aq, ‘ema eppen 4-79 ts fh</p>
+<p>(5) fobr ‘ingry pemmeyngy Aq ‘pol yr main f-ip pr, (5) Er6r ‘wupey fopy Aq ‘weCermyg-rpy eT</p>
+<p>(9) ‘Ss Aq ‘aioy pup qiyspuety 20 ‘aDseynG-pundng</p>
+<p>(5) Gyar ‘ns *</p>
+<p>(5) régr ‘reqyed “AV Aq ‘odanjpo-pdowpayg x foée ‘reling ‘Ss ‘A Aq ‘papnpy odedoay</p>
+<p>(4) peg ‘ay Aq ‘wepGediante4</p>
+<p>(9) ESgr “ysorsy PIpUEIerepy Aq ‘wrppeanysso-qymunemy 7</p>
+<p>(5) E6gr ‘AuqQurog: ‘SEPT EUIEUT A, EPpTEinyy Aq ‘preyntpcupars</p>
+<p>(9) 4ogr ‘Avdypedoyynyy payed Aq ‘rynpmangs</p>
+<p>(9) f6gt 'Fage wreppreyy Soggy [ipend) Aq “weppicg wa mean py to6r ‘AvAypedoyiy wipuwsegyes Aq 'rapapyol boGr ‘aATptyy “NY Aq “opeeenypmonosy</p>
+<p>66g1 Tetudny TreAseOTE yy to6r ‘my "BL! (ym02) sansa fo Apomon oyy ‘x ata</p>
+<p>TH minaagy s iy Stay aguenepi py pr</p>
+<p>‘Ter ane 4 fo pnpysaa py ay ES a suo 4 fo ueciypeen omy “E</p>
+<p>“Vary INQeS FEA unnS)</p>
+<p>(a) “palteag SUVA xa (5)</p>
+<p>xa (o)</p>
+<p>(sRIpEyYy sin peneyoe—SNOLLVLAVY UNV SNOLLWISNVULL HUVHISHMVHS dO ISI ¥ -eding upadeadeyey, Aq ‘mmyreepoy vy wanda,</p>
+<p>QOOr 'soruuog 'PEIREET UUNSIIy Aq ‘poyywy Hy joan YT</p>
+<p>So61 ‘oAmmry ‘sg Aq ‘umtiays spout, paypudinges</p>
+<p>O16 ‘arweragy “ET oT Aq ‘eng p 4 pounde sr oops 4</p>
+<p>L6gt ‘nee, uptansg wpeunyy Aq ‘pipFpay-e ern yr f SOK Aypurqurg Aq ‘iarndo 7; oun</p>
+<p>C161 “nUTepEYsEyETUOA “A 1, Aq ‘gupfoans pag</p>
+<p>(Pappt sus WIT anus ony) wear coppmE</p>
+<p>9001 “Md Motsnpuiyy Aq ‘uepwng oped, fogr ‘andre yo qyeutdoy Aq ‘wapanyqennpy fobr ‘CEqpAni “Ss (A Aq ‘vydyendouwsy</p>
+<p>6061 ‘adwmry 9 oq Aq ‘yd ppenyo py</p>
+<p>AvAqpedopurg vapuadnyg. Aq ‘andepang doy weyoyy wopy Aq ‘away fo gumyraapy</p>
+<p>EES Tpey tq ‘pong sand pr pend pe</p>
+<p>Bpuuqures “7 Aq ‘teoyneny ary KOLA</p>
+<p>(DOS64 oor; E) odelt4 oypngt e6gt MeOM “a A AG ‘PyNDAL</p>
+<p>TeqUEyU Aq ‘mumunp-ppoyawy</p>
+<p>LOOT ‘eepuarey Aq ‘atrodpiey epunqures gq Aq ‘wmpe 4 aqua y “Wh Aq ‘wedpping 9061 ‘owned ‘aL (p02) etwas fomumyouery aye “8</p>
+<p>“Wy mays ay) fo tu aye 9</p>
+<p>"Ht Fey wea IY 8</p>
+<p>Wt sospurat fo seat yy Masapy aye +h AVI nga], tory poyesuesy, (5)</p>
+<p>“REI maoTo], Woy sau</p>
+<p>TAGs Uy UorpEydepe uy (5)</p>
+<p>yey wqunry yo voy</p>
+<p>WEanry "some, yy Aq</p>
+<p>(j097erp re ot aT) (1) aoIrettior aor7 pateys yon SHuUVALH</p>
+<p>PORES pony paleys OK xa (9)</p>
+<p>xa (9)</p>
+<p>xa (5)</p>
+<p>115)</p>
+<p>npn Te ‘eaesutpra eapmryopyuuyy Aq ‘nyeyeapung-rpNS</p>
+<p>-Epawyy “eIpuuysmepy worekeses Aq ‘pteny edpie4 go6r “MAwiatyg, "Ate, “a A Ag ‘adn py sof wanes py fot ‘npnoEtera OAnTE Aq ‘plemyng oConpunes Fo6r ‘unser Tey pystngy Aq WepdenyeyonpeyeT</p>
+<p>L6gr Hi Ay qyEuiog "gag ‘etett4 pitregms</p>
+<p>Z161 ‘euTypianje, *s "A Aq ‘eurypraptig</p>
+<p>1161 ‘moog ‘ody ‘yw A Aq ‘eel 4 eng oo61 ‘Avquiog ‘Avedmery tug "ean-murn py</p>
+<p>Oger ‘weleyeyy A Aq ‘otounupyqnyn 4</p>
+<p>4061 ‘uns wp Aq ‘yoqqnyn py * tng</p>
+<p>STPPRQEAsETTS A gf Aq ‘wseyqpypoasA</p>
+<p>Gobr ‘Any Wes wiping Aq ‘wine 4 rr6r ‘swpinog yt Aq. eyaeAy yt/pom. ye orér ‘grpaeg “AL “a Aq ‘epyiatiansy er</p>
+<p>Trees wpe y Aq yp / py wpyotte py</p>
+<p>So6r ‘eayrey way Aq ‘MAT epeaynys SOISHaA mmm wey Aq ‘opeFoye pon Fog</p>
+<p>Teyq[eAUy, Aq manyprapteay</p>
+<p>6061 "wooo 'PeMHrpPHRPUDS efgr ‘gna fog ponfoy</p>
+<p>SHg1 "prq</p>
+<p>IAL SP POL eA St TE</p>
+<p>Supyroyr MmogE ony yInpy “aT anisnapy sof danspapy st AVI PYSIAT ynfpem ye 6 PeNeHNeI—SNOLLYLAVAV GNV SNOLLVISNVUL SNVHdSEaMVHS 4O LSI ¥ oo6r “Adypedopuvg wpueyoeurapy Aq ‘apeps 4 Hee Ny</p>
+<p>S6gr ‘Auquiog “rpoptaact ‘31 “9 Aq ‘Mepunsremumy</p>
+<p>O91 WEY UIp-e, EUS py Aq ‘epee py-o-purutpaas</p>
+<p>4061 "TUMAS UpuumEd pA weumyeurerey Aq ‘ysoduaa 7</p>
+<p>Oo6T TTEPEArES Bye INY TysUNyY Aq tesnyez-pyT AT fo61 ‘wddulaes: py -p Aq ‘wey pip oywiendn fl</p>
+<p>Logr ‘nyo HUNDOpETETES “yy, Aq ‘uns-pang</p>
+<p>E161 "LnpyprArms puswduspuokey Aq ‘py funy f bigr *ysoyy Ty -vipuey Aq ‘papwenyowinensy</p>
+<p>Fogr ‘uoog ‘yA Ag ‘wunsomand nyt 4</p>
+<p>Pogr ny nue Aq ‘remtols 4 -neerng</p>
+<p>Fr6r ‘wayyy wereysepriy cy Aq "peppy bogr ‘Auqonog ‘ezg “yA Aq ‘esnynapun5</p>
+<p>SOgr ‘waa ‘9 “9 Aq ‘ommeqying ndnsns</p>
+<p>TEIEIS Ep] Aq ‘epesyen py eos wpotyen f p6gt ‘uREE EY rysungy Aq “yous speepangy</p>
+<p>S161 ‘upEEqaIEs —f Aq ‘nyponpunnpeyyers “SL fig: ‘muoo.g ‘nrefinppy “pr (A Aq ‘pany oo6r “ezD “y ‘a Aq ‘opyenyy ofpandyupy</p>
+<p>To6T ‘zy [UPTy, “Wy Aq ‘amapaquet&gt; reufeepy “Ta A Aq ‘npesepsanyo py</p>
+<p>Ségr ‘avery “[ "nN Aq ‘predutay</p>
+<p>Eobr ‘asusyogr ‘gt “M Aq ‘upydn.y</p>
+<p>(oo61 ‘qegs prmmmmeqnyy Aq)</p>
+<p>G6g1 “Aequiog ‘pies-pe-augaze SOsHA g2g1 ‘Me hemumingn pyr SORT ‘nuasmaa4 PyEMNS ay Saar, oye eT AWTS fradmay ay f °Gt aujoquat&gt; “Ex</p>
+<p>L ‘peseys jou</p>
+<p>L “padeys yon (oe) “pales paieys jony paiteys joy SMUVARH</p>
+<p>S6gi ‘Avdypedopurg wpueyqamoyy Aq ‘porns pun osmogy</p>
+<p>Fogi ‘ysoyn wpmepemy Aq ‘eerynyy &gt; yyRuEnenys 66g1 ‘npnurAgep-eawye Ag ‘wndostoy wiapaydogay sige “qsoyTD wupualiog Aq ‘yunwsopty -myurs whose</p>
+<p>ESET "wooo Ur paseys ‘penne py pep mapandema,y eg81 UF podeps ‘rear Aq ‘wppdourmyy-preyryos oLgt ‘wepury myqrsod Aq ‘feynf pun osueogy</p>
+<p>Beal “ALY puUEYy Aq “ny penppey-ptanatuenay 16gt ‘uyppuMEy wun Aq ‘oppp-ppny jy</p>
+<p>SAWTd ‘IVOIMOISIH HSTIONH ‘&amp;</p>
+<p>Foor ‘ary “eH Aq ‘opy yrmunySny plea o16r ‘pes wey Ey Aq ‘gfe seni i panpypas</p>
+<p>GOT “EISELE why Aq ‘esnarpy-opeg f6gr ‘uesepy reyapy Aq ‘pup guuzng</p>
+<p>OER “EE HT Aq “Mamapy cemrien 7</p>
+<p>T6gt ‘eau “py “q Aq ‘opandoy +</p>
+<p>SHICHOVILL ‘9</p>
+<p>GMS epey Ag ‘papysiy play</p>
+<p>(oo6r ‘yeas pemrureqnyy Ag)</p>
+<p>(6061 ‘pemuneynpy way gq)</p>
+<p>I "HOH Aq ‘esetypy pio Wed ‘og Aq ‘prynmndpyeay MOLSHOLA ay ‘eH Aq ‘yyy panyony ofvaymdie yy tee Ss</p>
+<p>Ur a a a mynf pur ommoy “te AT Id</p>
+<p>ETA tauayy soz</p>
+<p>TET pawyony pla uyof Suny ‘gy</p>
+<p>A famazy “61 sea “OI</p>
+<p>Su Tyseys Aq pateys “reduady purmmepency *S ‘a Aq ene l-edeweoay “Fey, ay ‘(emayeure) wages</p>
+<p>Porrys 10K Eggr ‘reysiuagy yy Ag wesw) enuf py poluys JON 6g ‘aAruE 'S “y Aq ‘eunpyyng-opouunner “pK paiteqs yopy o6gt OE AD Aq ‘euasmag, = "pq xu (9) BOGE ‘wEsEET TPyayy Tysunpy Aq ‘boypu-punysy “py xa (9) Took ‘tty Ay Aq ‘yoy yg SxaVYATH NOTA iL () 6o0r ‘Ramer, tauaeipuyod[ Aq ‘avsary sng f “ET</p>
+<p>L (5) tid ‘aresq ‘gq ‘y Aq ‘ane jsf py</p>
+<p>L (5) fog? “ysorg pesetdipuey Aq ‘epee “TE</p>
+<p>L (5) Ay oRqopy wopy Aq ‘yapnpy “*T</p>
+<p>L (9) S6gr ‘ipy own Aq ‘autunyef &lt;tr i (9) RO6r ‘arespg “gq ‘yy Aq ‘ese pysemo = "yy xa Eggi ‘nyrEdy “9° Aq ‘eneppomyt, “"</p>
+<p>Xa f6g1 Eu qyuepoeioy Aq ‘einai Gg ac goGr ‘ommpyedery yy Aq ‘rap z-munyopy “py</p>
+<p>(9) ROOT ‘Meare PARE Aq wsppia-pup “yy</p>
+<p>(9) gor ‘egy [ Aq ‘rou tres “tg</p>
+<p>(5) g061 ‘rereseATUS *A Ss Aq ‘miteepyof wenemtuny “wy,</p>
+<p>(5) eégr ‘nen Dy Aq ‘pymig otolty “IW sprog saynf fe</p>
+<p>(9) bigr ‘nstA, TYAN EYVULrE,, Aq “wywirmanmep “gy japanpy “he</p>
+<p>(9) '6gr ‘wdnsy wreassypprs Aq ‘yrremspary “Fey Lt) ggr ‘eyTeMarg ‘andre[ yo yyeurdog Aq ‘yaynf pay oamoyy =H (109) jaiymf pun ormoy “ee</p>
+<p>(9) TO6T ‘WEI WEeseEr ipqepy Aq ‘rou anny “*p</p>
+<p>(9) So6r ‘faq azeyy Aq ‘sndisapaynyo wipro py tw) HAO ‘A Aq ‘nkel q-myoyomoy py</p>
+<p>(y) ‘eBrp Pankyted—SNOLLVLIAVOV GONV SNOLLVISNVHUL SHVAdSaNVHS JO LSI V AWTd soy 19) uoyEydupe pepads y sandoley rusendincy padeye qo requeqioy “apy Aq ‘myypieeyl e</p>
+<p>(») “powezs 6160 ne PMP MAAay Aq “oypeyt SHuVNEY NOISHHA xa to) rr6r ‘epueqares “qq Aq ‘epypppeie pe xi (9) Sfgr ‘It valet tela Aq. ‘inytcompygy x (9) oget "enact ef ' Aq “wapananfieny f xa (9) Tibi ‘reimey meng ‘sq Aq ‘empopryppn A</p>
+<p>Xa (5) Oggt ‘a “apruny py Ss Aq “nplnampydiy yr</p>
+<p>L (9) gogt ‘Uesy “YN Aq “oenypmaey woufeanysey</p>
+<p>L fo) fogt "pyeugs “2 “py Aq ‘opoyrp</p>
+<p>7 CGgr ‘meqyy uresney pany dq ‘anf ef</p>
+<p>1 4) (sauIO,y [HME IO; BALMS artedsaxpeys) ‘ott ‘opey *</p>
+<p>LT i ‘onrEqns ‘9 pur pyseyqs eddrerg Aq ‘najuero-rverang</p>
+<p>L (9) rr6t ‘yop judor Aq ‘oypeysQ</p>
+<p>1 tol 1160 "ways wear! Aq ‘oppoyn”</p>
+<p>I (9) hinyy WWAMMINS 5 Aq HBNENS Dupuy *</p>
+<p>1 {9 Eber ‘army ape] Aq ‘sory</p>
+<p>L () 66gr ‘ung “Ss Wy Ag ‘sony wing wapunyruazy</p>
+<p>L (9) Zoot ‘TOYO UNYOW VapaAE A Aq ‘awey Fussy</p>
+<p>XH Fobr '(j2eq) ‘rpeng-ipygnes {o) TOT CUE Pep y puny Aq ‘pepenEy xa SORE UES E IPyayy mysunpy Aq ‘e/a ergo a S160 "paryacy auluyy Aq "surp-aeys (2) rob ‘Hag¢ ioreyy Aq ‘prysoy panienyny § yn, Boy</p>
+<p>(9) bOgr ‘nzeyy ByQEEEMUpHy dq ‘eye</p>
+<p>( bog: ‘AeAypedoyuy wuiurseadipey Aq ‘opie</p>
+<p>(&gt;) go6r ‘AnAqpedopung [epmepy Aq “paasnepngy</p>
+<p>L ETE VET An ‘papery</p>
+<p>6g1 AVI (pwoo) poyunngy she ape] dupy “Qe opayig "Sz a, is ui</p>
+<p>(e) *paiiuys</p>
+<p>(a) “padezs SuuVAY xa (9)</p>
+<p>xa (9)</p>
+<p>Xa (9)</p>
+<p>xa (5)</p>
+<p>(+) *paiieys</p>
+<p>L to) pennies —SNOLLVIAVIV GNV SNOLLVISNVUL SHAVAdSSNVHS JO ISTT v</p>
+<p>Sogi "wpuey wsaqyueny mS vy py Aq 'poagy-eapey-dopeu.y</p>
+<p>AWPETL “AN Aq ‘(enanpn sy pepypag soze]) npoypanyy py</p>
+<p>E6gr ‘rexey ‘a A Aq ‘MepwnseepFudg pap pinweesy 4 fo61 ‘Tits epueedpL, wstretyEureres Aq ‘unay</p>
+<p>Sfgr ‘Audypedoyyngy yuan, Aq ‘iyjagampy</p>
+<p>161 eden yyeuresy Aq ‘wagndooyy So6r ‘Try Penpy tysunpY Aq ‘oy f-naypy</p>
+<p>Og “wUreUySEryT “eT Ss “O Aq ‘ysoqampy ger ‘aidinmeg “py “s Aq ‘wanatlpup py oo6T ‘aang “Ay Aq ‘efyermnan sade fob ‘undnruppeg Aq ‘erynandiyimes go6r 'HrySEE wy Aq ‘yay posing bégr ‘ARY [Uperepy Aq ‘wypdoapnay f6gr ‘ysoysy qeuES Aq ‘yagrnpy a10F) °§ 9 Aq ‘niwsysundeduny</p>
+<p>GOGT “Avqimog, 'epawsn py mn MOISHHA</p>
+<p>9061 ‘Auquiog ‘wundpy ypy mol ‘nT Aq ‘wsppagurynyy</p>
+<p>UES WET Aq ‘avey wleyy</p>
+<p>Hprequres +7 Aq ‘ytidadn py</p>
+<p>TEqysy “Ss Aq ‘nePaLenyyy fobr ‘m0 ‘papurpars 4 dds tao ss</p>
+<p>® Ter s25o5 oarrdaayy pow Aamopu pr (suo2) aay Jury siayy pT fo wou y AW TE</p>
+<p>Peeqen ji Abhinavagupta, 30, 37, 39</p>
+<p>Bengal Theatre, The, 89 Addison, 206</p>
+<p>Bengal Theatres, 83-90, 122-123 Addy, Vaishnay Charan, 263</p>
+<p>Bengali Stage, The, rz2-123</p>
+<p>Actresses, 122-123 #Eschylus, 211 Agarkar, G, G,, 125, 126, 160</p>
+<p>Girl Actresses, 123</p>
+<p>Besant, Mrs.,, 241 Altekar Company, 93 Ambalal Sarabhai, Seth, 267</p>
+<p>Betab, 130</p>
+<p>Bharata, 20, 21, 22, 30, 31, 35, Apareshbabu, 168 Appia, 259</p>
+<p>36, 37. 39. 44, 48, 50, 51</p>
+<p>Bharatacandra, 56 Apte, H. N., 201 Archer, William, 199</p>
+<p>Bhasa, 261 Aristotle, 35, 36</p>
+<p>Bhate, Principal, 135 Artillery Theatre, 92</p>
+<p>Bhavabhiti, 32, 33, 5°. 74. 93: Arts Theatre, 89</p>
+<p>152 Aryoddharaka Company, 94</p>
+<p>Bhavdi, 63-65 Ashraf Khan, ro7</p>
+<p>Bhave Players, 92, 93, 95</p>
+<p>Bhave, Vishnupanth, 92, 93 Baghbazar Society, 264</p>
+<p>Bhavnagar College amateurs, 267 Bahaduri, Shishir, Professor, 121,</p>
+<p>Bistow, Mrs., 83</p>
+<p>Bombay Gujarati Company, The,</p>
+<p>221, 240 Baksh, Husain, 114, 130</p>
+<p>98, 169</p>
+<p>Bombay Parsi Company, The, Bala Gindharva, 109 Bala Gindharva Company, 95</p>
+<p>Too Bala Vinoda Natakasabha, 101</p>
+<p>Eombay Theatre, The, 91, 92 Balabhau, 173</p>
+<p>Bombay Theatres, go-98, ro7— Bélimani Company, 101 Balliwala, K. M., 96, 100, 109,</p>
+<p>Bose, Amritial, 104, 119, 232,</p>
+<p>233. 264</p>
+<p>220, 221, 242</p>
+<p>Bose, Nabin Chandra, 263 Balvant Company, 136 Banerjee, Nagendra, 264</p>
+<p>Bottomley, Gordon, 269 Banerji, Brajendra Nath, 263</p>
+<p>Brown, 170</p>
+<p>Bysack, Babu Jayaram, 87</p>
+<p>28g</p>
+<p>Calcutta Theatre, The, 83 Barker, Granville, 259 Basu, Chunilal, 264</p>
+<p>Canakya, 24 Basu, Nabinchandra, 85, 264</p>
+<p>Carey, 86 Basu, Nrupendra, 189</p>
+<p>Carlyle, 210 Basu, Pyari Mohan, 264</p>
+<p>Chambers, E. K., Sir, 51 Bawbazar Banga-Natyalaya, 264</p>
+<p>Chandragupta (Emperor), 37</p>
+<p>Chatterjee, Beharilal, 87 Beaumont, 203</p>
+<p>Chattopadhyay, Harindra, 221, Belgachia villa, 87 Belsare, K. B., 144</p>
+<p>268, 269 Belvelkar, 5, K., Dr., 261</p>
+<p>Chattopadhyay, Mrs., 269 eee ome Se Nishikant, Dr.,</p>
+<p>Edward VII, King, 221 ene, 232</p>
+<p>Elphinstone College, 268</p>
+<p>Emanuel, Victor, King, 219 Chaudhari, Nagendra, 163</p>
+<p>Ervine, St. John, 125 Cheney, Sheldon, 33 Chowringhee Theatre, The, 83</p>
+<p>Fellowship School, 268 Classic Theatre, The, 163</p>
+<p>Fenton, Mary, 109 Clinger, 264</p>
+<p>Fletcher, 203 Cloe, Player, 93</p>
+<p>Fort Bijour Theatre, o9 Coleridge, 35, 77</p>
+<p>Frazer, R. W., 52 Comedy of Manners, The, 231—</p>
+<p>233</p>
+<p>Gambhira, 56-57 Congreve, 189, 190, 202</p>
+<p>Gandhi, M. K., 246 Coomaraswamy, A,, Dr,, 46</p>
+<p>Gangakinta, 10g Corelli, Marie, 184</p>
+<p>Gangooly, 219 Corinthian Theatre, The, 114</p>
+<p>Garrick, David, &#36;3 Cousins, J. H., 268, 269</p>
+<p>Ghadkari, 119 Craig, Gordon, 46, 259</p>
+<p>Ghosh, Girish, 88, 89, gt,</p>
+<p>11g, Creig, Mrs., 264 i765, 181, 264 Cunliffe, J. W., Dr., 78</p>
+<p>Goethe, 72</p>
+<p>Gohar, 97, 109 Dahyabhai Dholsha, 98</p>
+<p>Goldsmith, 190, 191, 202 Dalal, D, R., 97</p>
+<p>Gosvimin, Krsnakamal, 55 Dandin, 261</p>
+<p>Govind Swamirao, 99 Danibabu, 179</p>
+<p>Great National Theatre, The, 89 Datta, A., 134, 163</p>
+<p>Guha-Thakurta, Dr., 65, 259 Datta, M. M., 88, 219</p>
+<p>Gujarati Company, The, 98 Datta, Sukumari, 123</p>
+<p>Gujarati Stage, The, To-day, see D'Avenant, 150, 181</p>
+<p>Urdu Stage David Hare Academy, 264</p>
+<p>Gupta, Dr., 105, 132 Dayaram, 65</p>
+<p>Gupta, Emperor, 10, 48 Dayashanker, 98</p>
+<p>Gupta, Hemendras Das, 265 De, 5. _K., Dr., 55, 249; 261, 262 Deb, Babu Ashutosh, 87</p>
+<p>Harischandra, 102 Dekker, 203</p>
+<p>Harlequin, 110 Dent, E. J., 126</p>
+<p>Hastings, Warren, 83 Desai, R. V., 267</p>
+<p>Hauptmann, 235 Deshi Company, The, 98</p>
+<p>Henslowe, 118 Dewal, 165, 156</p>
+<p>Herman, H., 199 Dhanafijaya, 21</p>
+<p>Hindi Theatre, The, 1oz Dhar, Baldeb, 264</p>
+<p>Hindu Drama, The— Dhruva, H. H., 22</p>
+<p>Main characteristics of, 22-26 Dixit, K. H., 211</p>
+<p>Romantic Freedom in, 33-34 Dryden, 128, 179</p>
+<p>Sources and First Principles Ducis, 181 of, 20-22 Duii, Grant, 94</p>
+<p>Hindu Dramatic Theory— Dumas, Alexander, 212</p>
+<p>Classification in, 27-29 Hindu Dramatic Theory—cont.</p>
+<p>Kane, P. V., 21, 29</p>
+<p>Sidelights from European</p>
+<p>Karmarkar, 157</p>
+<p>Theory on, 35</p>
+<p>Kar, Radha Madhab, 264</p>
+<p>The Rasa Theory in, 29-32</p>
+<p>Karsandas Vissanji, Seth, 267 Hira, Miss, 179</p>
+<p>Kashmiri, Aga Hashra, 97, 107</p>
+<p>“Kathakali,’ 61</p>
+<p>Keith, A. B., Professor, 35, 36</p>
+<p>2 35 Horrwitz, Professor, 48, 76</p>
+<p>Kelkar, N.C., ror, 198, 239 Hughes, J., 206</p>
+<p>Kelkar, V. B., Professor, 136, Hugo, Victor, 213, 235</p>
+<p>159, 177 Hutchinson, 184</p>
+<p>Kemble, 207</p>
+<p>Keskar, D. A., 157 Ibsen, 95, 214, 216, 221, 234, 237,</p>
+<p>Khadilkar, K. P., 119, 222, 223,</p>
+<p>242, 256, 258, 266</p>
+<p>229, 230, 255 Indian Scene, The, 247-257</p>
+<p>Khambhata, Jahangir, 167 Indian Theatre, Modern Ten-</p>
+<p>Khaparde, Dadasaheb, 173 dencies in, 233-239</p>
+<p>Khare, 222 Irish Literary Society, 268</p>
+<p>Khatau, K. P., 96, 97, 109, 1390, Irish Stage Society, 267</p>
+<p>161, 167 Irving, Henry, 161, 201</p>
+<p>Khori, 96 Iyer, Ramewami, C.P., Sir, 257</p>
+<p>Kolhatkar, t1g, 165</p>
+<p>Kotzebue, 207 Jagannath Shankerseth, g2</p>
+<p>Krishnamacharya, 99 Jaman, 238</p>
+<p>Kulkarni, A. V., 93 jJandekar, 130</p>
+<p>Kusumakumari, Miss, 134 Jayadeva, 54, 55 Jeffrey, H., 86</p>
+<p>Lacy, 150 Jog. Balavantrao, 94, 121, 135,</p>
+<p>Lalita, 62-63</p>
+<p>16a, 180, 242</p>
+<p>Latif, Abdul, Dr., 106, 13r Johnson, Dr., 206</p>
+<p>Lebedeff, Herasim, 84 Jones, H. A., 199</p>
+<p>Leach, Mrs,, 84 Jonson, Ben, 188, 189, 207, 231</p>
+<p>Lévi, Sylvain, Professor, 36, 45 Jorasanko Tagore troupe, 38</p>
+<p>Lewis Theatre, The, 89 Jorasanko Theatre, 264</p>
+<p>Lyric Theatre, The, 126 Joshi, Ganapatrao, 94, 121, 135,</p>
+<p>Lytton, Lord, 184, 197, 198, 228</p>
+<p>137, 159, 170, 173, 177, 180,</p>
+<p>242</p>
+<p>Macaulay, Lord, 86 Joshi, L. N., 170</p>
+<p>Madan Ltd., 97 Jusserand, 181</p>
+<p>Madhaval, Chinubhai, Sir, 267</p>
+<p>Madras Dramatic Society, The, Kabraji, K.N., 02, 96 Kalidasa, 19, 20, 32, 33, 72,331;</p>
+<p>Madras Theatres, 98102, 123-</p>
+<p>142, 152, 210, 253</p>
+<p>124 Kalidasa Elphinstone Society, 93</p>
+<p>Mahajani, V. M., 126, 14t, 145 Kanaiya and Company, 100, 124</p>
+<p>Maharashtra Company, The, 94, Kanarese Theatre, The, 124 (see</p>
+<p>Mariras Theatres)</p>
+<p>Mammata, 22</p>
+<p>Oghra, Sorabji, 134 Manmohan Theatre, The, 89</p>
+<p>Old Vic Theatre, The, 113 Mantzius, 48, 67</p>
+<p>Oriental Dramatic Club, The, 99 Marathi Stage, The, 1196-122 Actresses, 120</p>
+<p>Oriental Seminary, The, 264</p>
+<p>Oriental Theatre, The, 264 Adults, 121 Boy Companies, 120-121</p>
+<p>Otway, 181</p>
+<p>Oza, Vaghaji, 08, ta9 Management, 122 Production, 121—122</p>
+<p>Palita, 168 Marlowe, 202, 203, 228</p>
+<p>Palitana Company, 93 Massinck, or Massing, 83</p>
+<p>Paranjpye, 5. M., 209 Massinger, 203</p>
+<p>Patankar Company, The, 136 May, Eltia, Miss, 94</p>
+<p>Patel, Dadabhai, 96 McLean, 89</p>
+<p>Pathuriaghatta Theatre, A, 88 Mehta, Chandravadan, 268 Minerva Theatre, The, 89</p>
+<p>Patkar, 165</p>
+<p>Penkar, Joseph David, 185 Mira, 65</p>
+<p>Perman, Lewis, 237 Mitra, Dinabandhu, 229, 241</p>
+<p>Picthall, 237 Modak, V. T., 191</p>
+<p>Pim, 177 Mohan, Master, 110 Moliére, 75, 76, 154, 185, 186,</p>
+<p>Pinero, 235</p>
+<p>Poona Sangli Troupe, The, 99</p>
+<p>187, 188, 201, 202, 231, 266</p>
+<p>Pope, 35, 206 Moncrieff, W. T., 195, 196</p>
+<p>Prinsep, James, 59 Mookerjee, Ramchand, 263</p>
+<p>Private Subscription Theatre, Morbi Company, The, 92, 98 Morgan, A. E., 268</p>
+<p>The, 84 Moscow Art Theatre, The, 240 Mrunalinidevi, 269</p>
+<p>Rajareja I, 62</p>
+<p>Ramabhadra, 76 Mulchand Mama, 110</p>
+<p>Rama-lild, 54, 59-60, 65 Munnibai, 109</p>
+<p>Ranachodbhai Udayaram, 97 Munshi, K. M,, 267</p>
+<p>Ranade, 5. M., 170 Munshi, Mrs., 267</p>
+<p>Rangavadivelu, 164 Murphy, Arthur, 202</p>
+<p>Rdsadharts, 54, 55 Museum Theatre, The, 100</p>
+<p>Ray, Charan, 240 Mustafi, Ardhendnu, 89, 177, 264</p>
+<p>Ray, Dvijendralal, 90, 91, 119, Mysore, Maharaja of, The, 101,</p>
+<p>217, 220, 224, 226, 228, 229,</p>
+<p>124</p>
+<p>230, 237, 255, 246 Naidu, Sarojini, 269</p>
+<p>Reinhardt, 259</p>
+<p>Reynolds, George W. M., 102, Narottam, 98</p>
+<p>184 National Theatre, The, 89</p>
+<p>Rice, Lewis, 61 Natyakala Company, The, 148</p>
+<p>Richardson, Captain, 84, 86 Nayacandrasuri, 261</p>
+<p>Ridgeway, William, Sir, 71 Nayak, V. K., 156 Nazir, Kuovarji, 96</p>
+<p>Sadler's Wells Theatre, The, 113 Nerurkar, 191</p>
+<p>Sambanda, P., Rao Bahadur, 99, Nilakanth, Mahipataram, 64 Niradasgundari, 189</p>
+<p>139, 164, 266 Sanglikar Company, The, 93</p>
+<p>Singh, Pratap Chandra, 87 Sans Souci Theatre, The, 84, 85,</p>
+<p>Sinha, Srikrishna, 263</p>
+<p>263</p>
+<p>Sisson, C. J., Professor, 117, 118 Sarasa Vinodini Sabha, The, 99</p>
+<p>Smith, Vincent, 37 Sarkar, B. K., 57, 65</p>
+<p>Spencer, Hazelton, 151 Savakar, Raghuvira, 192</p>
+<p>Stanislavsky, 240 Schiller, 209, 210, 211, 226</p>
+<p>Star Theatre, The, 89, 168 Scott, Walter, Sir, 184, 220</p>
+<p>Stocqueler, J. H., 84 Sen, Dinesh Chandra, 58</p>
+<p>Sugun Vilas Sabha, The, 90, 164, Seneca, 73</p>
+<p>257, 266 Shahunagaravasi Company, The,</p>
+<p>Sundari, 109, 110, 169</p>
+<p>Supekar, G., 135</p>
+<p>O4, 135, 136, Thr, 165, 170,</p>
+<p>173, 177, 179. 187, 190, 242,</p>
+<p>Sur, Dharamdas, 89, 177</p>
+<p>243 Shaida, Pandit, 113</p>
+<p>Tagore, Jatindra Mohan, 87, 85 Shakespeare, 26, 70, 71, 72, 73,</p>
+<p>Tagore, Prasannakumar, 86</p>
+<p>75: 77. 73, 7% OF, 102, 103,</p>
+<p>Tagore, Ravindranath, Dr., 90,</p>
+<p>To4, 19, 126, 127, 128, 130, gi, 267, 268</p>
+<p>131, 132, 133, 135, 136, 1348,</p>
+<p>Tagore, 5S. M., 21, 22, 43</p>
+<p>140, 142, 144, 146, 147, 148,</p>
+<p>Tal Bazar Playhouse, &#36;3</p>
+<p>149, 150, 152, 144, 156, 157,</p>
+<p>Tamil Theatre, The, 123-124</p>
+<p>158, 160, 163, 166, 167, 165,</p>
+<p>(see Madras Theatres)</p>
+<p>170, 172, 174. 175. 176. 178,</p>
+<p>Tarasundari, 123, 163, 179</p>
+<p>182, 189, 202, 211, 216, 219,</p>
+<p>Tarlton, 110</p>
+<p>221, 222, 226, 228, 229, 230,</p>
+<p>Tasso, 219</p>
+<p>231, 241, 242, 243, 244, 246,</p>
+<p>Telegu Stage, The, 124 (see</p>
+<p>254, 255, 256, 260, 264, 266</p>
+<p>Madras Theatres) General Influence on the In-</p>
+<p>Thakkur, N. V., 181 dian Theatre, 221-231</p>
+<p>Thoothi, Dadabhai, 96 Shakespearean Theatrical Com-</p>
+<p>Tinkudi, 177 pany, The, 156</p>
+<p>Tipnis brothers, 165 Shama’‘a Players, 269</p>
+<p>Todd, Colonel, 94, 219 Shantiniketan University, 267</p>
+<p>Tolstoy, 235 Shaw, G. B., 95, 234, 235, 242,</p>
+<p>Tree, Herbert, Sir, 150, 201</p>
+<p>257, 248</p>
+<p>Tripathi, G, M., 239 Shelley, 237 Sheridan, 190, 191, 192, 193, 194,</p>
+<p>Ukadive, A, N., 131</p>
+<p>2o0z, 206, 208, 215</p>
+<p>Urdu Stage, The, to-day, 107- Shirley, 203, 204, 205</p>
+<p>11g Shobha-Bazar Private Company,</p>
+<p>Actresses, 109</p>
+<p>Adult actors, rro-111 Shrinivasacharya, 61</p>
+<p>Audience, 117-118 Siddons, Mrs., 207</p>
+<p>Boy actors, 109-110 Sidney, 35</p>
+<p>Management, 115-117 Singh, Issur Chunder, 87</p>
+<p>Production, 111-115 Singh, Kaliprasanna, 87</p>
+<p>The Kavi, 107-108</p>
+<p>Wilde, Oscar, 266 WVankaner Company, 92 Varerkar, 95, 235, 256</p>
+<p>Willard, 177</p>
+<p>Wilson, H. H., 21, 27, 44,75, 84. Vatsaraja, &#36;3 Wibhakar, N. B., 221,229,234, 235</p>
+<p>86, 93</p>
+<p>Wingfield-Stratford, E., 248 Victoria Memorial Hall, roo Victoria, Queen, 221<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">2</a></sup></p>
+<p>GEORGE ALLEN &amp; UNWIN LTD</p>
+<p>Lowpos: go Muszum Strreer, W.C.1</p>
+<p>Care Tows: 573 Sr. Geopce’s Srreer</p>
+<p>SYDNEY, N.S.W.: WYNYARD SQUARE ToRONTO: ot Wetttinctow Srreer, West Wettinctos, N.Z.: 8 Kives Crescent, Lower Hutr by MULK RAJ ANAND with Introductory Essay and Drawing by Eric Gill Cr. 8ve, Iwstrated &amp;s, 6d, The Hindu View of Artis an exposition (for lack of a positive Indian science of aesthetics) of all such considerations, religious, philosophic, sociological, aesthetic and technical, which have stirred the imaginations of Indian craftsmen from times immemorial, and in the light of which alone Indian art should be interpreted, if such interpretation is to claim to be just and fair. It is the only book on its subject in any language, and is specifically designed as a popular, elementary treatise, suited to the tastes of the plain reader uninitiated into the mysteries of Indian art. “s+. 8 fine book on an absorbing subject .. . There has been no book like this on Indian artistic theory in any language and we are fortunate to have it, so simply written and accessible, in English.""—</p>
+<p>Jokn o° London's Weekly</p>
+<p>The Child</p>
+<p>A Narrative Poem by RABINDRANATH TAGORE Cr, Seo, Printed at the Curwen Press 2s, 6d. This = the of the world’s “pilgrimage of fulfilment." It is led by the Man of Faith, but the way gets harder and harder until the people turn upon their leader and kill him, But his spirit still dominates them and the pilgrimage continues. At last they arrive at their destination. They see a village, cornfields, cattle. As they stand bewildered some one points out a leaf-thatched hut. The door opens and inside “the mother is seated on a straw-bed with the babe on her lap,</p>
+<p>Hike the dawn with the morning star." It is the end of the pilgrimage. “The whole is a Poet's conception, a mystic's vision and it has images as sterling and stellar as ever came from him."'—Manchester Guardian</p>
+<p>By the same Author</p>
+<p>The Golden Boat Cr. Sve. TRANSLATED BY BHABANI BHATTACHARYA 4s. 6d, This work is a collection of sketches translated for the first time from the original Bengali. Some of them tell a story, others go deep below the surface of life to explore and to reveal. And some are satirical. The prose is simple and concise, and yet colourful. Remarkable sound effects have been produced in some of the stories by the manipulation of rhythm. “Humanity, humour, religious mysticism and philosophy are inter- Mmingled in these beautifully wrought poems... . whole is a Precious cargo of poetry.""—Scolman</p>
+<p>A Play of Indo-British History in Four Acts by PHILIP COx Cr. Sep. 5a. This is a recanstroction in dramatic form of the intensely moving story of the tragic young Hindu Princess, who was fated to take up arms against the British during the Indian Mutiny of 7857. (In eleven episodes: requires five sets of scenery, Cast: rz m, 2 f. and a crowd.) Mr. Gatun teonad Shaw, who fenerously perused and annotated the original MS., has said: “The Rani of Jhansi ought to be performed at an Indian National Theatre, as soon as they have one,""</p>
+<p>The Art of the Actor by C, COOUELIN containing an interview with Madge Kendal Feap. Sua. TRANSLATED BY ELstz Focerry 3. Great interest has recently been shown in the eternal question, “Should the actor feel ?"' Mr. St, John Ervine has taken this book of Coquelin's, L'Art du Comédien, as his text for most interesting dissertations on the subject. This translation adheres very Closely to the original text and is based on the intimate personal knowledge of the methods of French actors at the time when Coquelin wrote his famous criticismus. The introduction is by the translator, Elsie Fogerty, and defines some of the points on which modem psychological science confirms or contradicts the views of the older actors. “Those who are interested in the business of acting will be sensible if they immediately buy her translation of Coquelin's masterly little book... . The student is thus enabled to obtain for a paltry sum the opinions on acting of three great authorities,''—Sr. Joux Ervine in The Observer</p>
+<p>Scenic Equipment for the Small Stage by R. ANGUS WILSON Cr. Svea. Elfustrated with Diagrams 25. 6d. “In clear terms tells the amateur producer and stage-hand the easiest and most inexpensive methods of making a practical stage set... . It should be in the hands of every producer, for ++. it supplies a great need since acting and production in the Present amateur drama are very far in advance of stage setting and scenic technique."—aberdeen Press</p>
+<p>The Producer and the Players by EDWARD LEWIS Feap, Sra. 2a, Gd. “It is full of good thi admirably expressed which the you actorand especially ue see ponder with sdvantage Ze covers in a very suggestive way the whole business of the beginner... may be confidently recommended.""—Livertoal Post</p>
+<p>AU prices are net LONDON: GEORGE ALLEN &amp; UNWIN LTD</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0287.jpg" alt="Page 287 of the scan: a picture, a plate or a page with little text." loading="lazy" width="579" height="886">
+<figcaption><strong>Scan page 287.</strong> Page 287 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0290.jpg" alt="Page 290 of the scan: a picture, a plate or a page with little text." loading="lazy" width="512" height="884">
+<figcaption><strong>Scan page 290.</strong> Page 290 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0291.jpg" alt="Page 291 of the scan: a picture, a plate or a page with little text." loading="lazy" width="550" height="924">
+<figcaption><strong>Scan page 291.</strong> Page 291 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0292.jpg" alt="Page 292 of the scan: a picture, a plate or a page with little text." loading="lazy" width="575" height="924">
+<figcaption><strong>Scan page 292.</strong> Page 292 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 267–292 of the <a href="https://archive.org/details/in.gov.ignca.8924">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p267-1">
+<p>the use of songs is generally harmonized with the spirit of the plays. The presence of the most respectable members of society 1. Cf. The Report of ‘The Sabha’ for 1928. z. The Suguna Vilas Sabha Sowenir, Madras, 1929. (Exact quota-</p>
+<p>tion from its preface.) mind has thus been enriched can hardly be gainsaid. He generally loves to produce his poetical plays on the occasion of the spring or the rainy season festivals. In an open-air production, as far&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>VFidyasundar, 56, 35</p>
+<p>Yairds, 54-58</p>
+<p>Visvanitha, 21</p>
+<p>Yeats, W. B., 268</p>
+<p>Voltaire, 127&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xi-retrospect.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. CHAPTER XI / RETROSPECT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. CHAPTER XI / RETROSPECT
+</div>
+</div>
+</a>
+<a href="../lib-india-history-resource-94142-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
